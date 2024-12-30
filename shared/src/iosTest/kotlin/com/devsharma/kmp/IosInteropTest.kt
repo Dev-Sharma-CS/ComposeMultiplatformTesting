@@ -3,3 +3,4 @@ package com.devsharma.kmp
 // Compose Multiplatform automated test & utility log
 // rev 0001 (2024-12-30 10:17): fix(ios): align font scaling assertions with Dynamic Type
 // rev 0006 (2024-12-30 11:04): refactor(ios): share fixture builders with commonTest
+// rev 0009 (2024-12-30 12:15): test(ios): add lifecycle foreground/background state tests
