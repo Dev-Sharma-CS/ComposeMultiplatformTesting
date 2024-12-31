@@ -7,3 +7,4 @@ package com.devsharma.kmp
 // rev 0024 (2024-12-31 11:36): perf(player): avoid redundant progress emissions when hidden
 // rev 0025 (2024-12-31 11:56): refactor(player): extract aspect ratio layout calculator
 // rev 0026 (2024-12-31 12:37): fix(player): guard zero-duration streams against NaN progress
+// rev 0027 (2024-12-31 12:46): test(player): add boundary checks for 10s skip accumulation
