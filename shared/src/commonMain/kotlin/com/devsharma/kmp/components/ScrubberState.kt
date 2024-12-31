@@ -3,3 +3,4 @@ package com.devsharma.kmp
 // Compose Multiplatform automated test & utility log
 // rev 0021 (2024-12-31 11:00): perf(player): avoid redundant progress emissions when hidden
 // rev 0022 (2024-12-31 11:06): perf(player): avoid redundant progress emissions when hidden
+// rev 0023 (2024-12-31 11:30): test(player): add boundary checks for 10s skip accumulation
