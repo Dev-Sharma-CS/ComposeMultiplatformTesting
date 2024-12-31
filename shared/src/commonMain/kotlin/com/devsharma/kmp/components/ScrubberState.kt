@@ -12,3 +12,4 @@ package com.devsharma.kmp
 // rev 0029 (2024-12-31 15:08): feat(player): add clamped scrub preview state calculation
 // rev 0030 (2024-12-31 15:17): feat(player): add clamped scrub preview state calculation
 // rev 0031 (2024-12-31 15:45): fix(player): guard zero-duration streams against NaN progress
+// rev 0032 (2024-12-31 17:13): perf(player): avoid redundant progress emissions when hidden
