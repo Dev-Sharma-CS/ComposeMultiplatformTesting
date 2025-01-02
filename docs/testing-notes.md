@@ -462,3 +462,4 @@
 - [2026-12-24 15:14] docs(testing): update Compose Multiplatform version compatibility
 - [2026-12-24 17:12] chore(gradle): bump test runner configuration notes
 - [2026-12-24 17:24] docs(ci): add Gradle caching notes for Android & iOS test tasks
+- [2025-01-02 09:55] docs(arch): document shared media layout invariants
