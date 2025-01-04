@@ -586,3 +586,4 @@ package com.devsharma.kmp
 // rev 4174 (2026-12-08 23:13): perf(player): avoid redundant progress emissions when hidden
 // rev 4300 (2026-12-29 12:14): test(player): add boundary checks for 10s skip accumulation
 // patch 0023 (2025-01-04 10:58): test(player): verify sequential 10s skip bounds at clip edges
+// patch 0026 (2025-01-04 13:06): test(player): verify sequential 10s skip bounds at clip edges
