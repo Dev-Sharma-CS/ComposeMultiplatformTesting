@@ -541,3 +541,4 @@ package com.devsharma.kmp
 // rev 4297 (2026-12-25 17:00): test(state): cover pagination edge cases on empty last page
 // rev 4298 (2026-12-25 17:09): refactor(state): simplify mock repository fixtures
 // rev 4299 (2026-12-25 17:43): refactor(state): simplify mock repository fixtures
+// patch 0021 (2025-01-04 10:40): test(state): validate cache invalidation after mutation
