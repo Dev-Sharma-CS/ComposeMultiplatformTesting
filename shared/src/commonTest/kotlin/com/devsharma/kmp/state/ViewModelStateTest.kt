@@ -543,3 +543,4 @@ package com.devsharma.kmp
 // rev 4299 (2026-12-25 17:43): refactor(state): simplify mock repository fixtures
 // patch 0021 (2025-01-04 10:40): test(state): validate cache invalidation after mutation
 // patch 0022 (2025-01-04 10:51): test(state): assert retry backoff resets after recovery
+// patch 0024 (2025-01-04 12:19): feat(state): add coroutine test dispatcher rule for KMP
