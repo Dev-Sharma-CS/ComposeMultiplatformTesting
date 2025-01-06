@@ -555,3 +555,4 @@ package com.devsharma.kmp
 // rev 4288 (2026-12-24 18:09): fix(ios): align font scaling assertions with Dynamic Type
 // patch 0025 (2025-01-04 13:01): fix(ios): align gesture recognizer priority with swipe-back
 // patch 0031 (2025-01-04 21:15): refactor(ios): extract shared accessibility assertion helpers
+// patch 0033 (2025-01-06 09:53): test(ios): check foreground resume playback state consistency
