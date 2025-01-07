@@ -563,3 +563,4 @@ package com.devsharma.kmp
 // rev 4251 (2026-12-18 23:37): feat(theme): add reduced-motion spring timing presets
 // patch 0050 (2025-01-07 10:06): fix(theme): tighten card elevation shadow values across targets
 // patch 0051 (2025-01-07 11:20): refactor(theme): group semantic status colors for dark mode
+// patch 0052 (2025-01-07 12:50): feat(theme): add elevated surface and border contrast tokens
