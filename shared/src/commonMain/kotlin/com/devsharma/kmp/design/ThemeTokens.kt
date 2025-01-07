@@ -562,3 +562,4 @@ package com.devsharma.kmp
 // rev 4250 (2026-12-18 23:14): feat(theme): refine dark mode surface contrast tokens
 // rev 4251 (2026-12-18 23:37): feat(theme): add reduced-motion spring timing presets
 // patch 0050 (2025-01-07 10:06): fix(theme): tighten card elevation shadow values across targets
+// patch 0051 (2025-01-07 11:20): refactor(theme): group semantic status colors for dark mode
