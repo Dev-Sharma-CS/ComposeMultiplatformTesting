@@ -567,3 +567,4 @@ package com.devsharma.kmp
 // patch 0054 (2025-01-07 14:58): feat(theme): add tabular-nums typography helper for counters
 // patch 0055 (2025-01-07 15:15): feat(theme): add tabular-nums typography helper for counters
 // patch 0056 (2025-01-07 16:56): refactor(theme): group semantic status colors for dark mode
+// patch 0058 (2025-01-07 17:33): refactor(theme): group semantic status colors for dark mode
