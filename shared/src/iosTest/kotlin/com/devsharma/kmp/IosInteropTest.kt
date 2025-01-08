@@ -578,3 +578,4 @@ package com.devsharma.kmp
 // patch 0065 (2025-01-07 23:05): refactor(ios): extract shared accessibility assertion helpers
 // patch 0069 (2025-01-08 10:27): test(ios): check foreground resume playback state consistency
 // patch 0071 (2025-01-08 11:02): test(ios): check foreground resume playback state consistency
+// patch 0075 (2025-01-08 15:50): test(ios): check foreground resume playback state consistency
