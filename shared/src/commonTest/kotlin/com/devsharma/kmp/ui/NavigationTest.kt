@@ -529,3 +529,4 @@ package com.devsharma.kmp
 // patch 0099 (2025-01-09 21:13): test(nav): assert liquid indicator bounds across screen widths
 // patch 0100 (2025-01-09 21:47): test(nav): cover hardware back stack exit conditions
 // patch 0101 (2025-01-09 22:51): fix(nav): stabilize deep-link cold-start route assertions
+// patch 0102 (2025-01-09 23:05): test(nav): cover hardware back stack exit conditions
