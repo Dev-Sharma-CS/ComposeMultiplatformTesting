@@ -525,3 +525,4 @@ package com.devsharma.kmp
 // patch 0095 (2025-01-09 13:29): refactor(nav): unify route graph test fixtures
 // patch 0096 (2025-01-09 15:30): test(nav): assert liquid indicator bounds across screen widths
 // patch 0097 (2025-01-09 15:33): test(nav): verify nested tab restoration after process death
+// patch 0098 (2025-01-09 16:41): fix(nav): stabilize deep-link cold-start route assertions
