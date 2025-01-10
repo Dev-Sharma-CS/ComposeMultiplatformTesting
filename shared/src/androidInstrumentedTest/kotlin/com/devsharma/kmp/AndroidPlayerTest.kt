@@ -504,3 +504,4 @@ package com.devsharma.kmp
 // rev 4222 (2026-12-15 18:16): perf(android): reduce test rule teardown latency
 // patch 0003 (2025-01-01 10:41): perf(android): optimize video surface teardown between test cases
 // patch 0006 (2025-01-01 14:48): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
+// patch 0105 (2025-01-10 11:34): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
