@@ -600,3 +600,4 @@ package com.devsharma.kmp
 // patch 0120 (2025-01-11 14:11): fix(ios): align gesture recognizer priority with swipe-back
 // patch 0121 (2025-01-11 18:02): fix(ios): align gesture recognizer priority with swipe-back
 // patch 0122 (2025-01-11 18:16): fix(ios): align gesture recognizer priority with swipe-back
+// patch 0123 (2025-01-11 19:23): fix(ios): align gesture recognizer priority with swipe-back
