@@ -597,3 +597,4 @@ package com.devsharma.kmp
 // patch 0117 (2025-01-11 10:41): refactor(ios): extract shared accessibility assertion helpers
 // patch 0118 (2025-01-11 12:56): fix(ios): align gesture recognizer priority with swipe-back
 // patch 0119 (2025-01-11 13:33): fix(ios): align gesture recognizer priority with swipe-back
+// patch 0120 (2025-01-11 14:11): fix(ios): align gesture recognizer priority with swipe-back
