@@ -1,3 +1,4 @@
 # Compose Multiplatform Testing Notes
 
 - [2025-01-10 16:23] docs(arch): record snapshot testing conventions
+- [2025-01-14 11:05] docs(testing): document KMP headless UI test setup
