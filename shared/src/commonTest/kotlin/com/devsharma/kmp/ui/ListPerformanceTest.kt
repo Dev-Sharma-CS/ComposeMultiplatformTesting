@@ -612,3 +612,4 @@ package com.devsharma.kmp
 // patch 0086 (2025-01-08 23:33): perf(list): measure frame stability during fast LazyColumn fling
 // patch 0141 (2025-01-14 09:55): refactor(list): extract reusable list scroll helper
 // patch 0143 (2025-01-14 10:09): refactor(list): extract reusable list scroll helper
+// patch 0144 (2025-01-14 10:23): perf(list): measure frame stability during fast LazyColumn fling
