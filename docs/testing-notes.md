@@ -473,3 +473,4 @@
 - [2025-01-15 12:44] docs(ci): document offline Gradle Kotlin verification steps
 - [2025-01-15 14:43] docs(ci): document offline Gradle Kotlin verification steps
 - [2025-01-15 15:31] docs(testing): add accessibility & dark mode test matrix
+- [2025-01-15 15:34] docs(testing): add accessibility & dark mode test matrix
