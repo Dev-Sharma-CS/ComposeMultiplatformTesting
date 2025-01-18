@@ -611,3 +611,4 @@ package com.devsharma.kmp
 // patch 0189 (2025-01-18 13:25): test(player): verify sequential 10s skip bounds at clip edges
 // patch 0190 (2025-01-18 17:43): test(player): verify sequential 10s skip bounds at clip edges
 // patch 0192 (2025-01-18 19:03): test(player): verify sequential 10s skip bounds at clip edges
+// patch 0193 (2025-01-18 21:12): fix(player): handle NaN duration gracefully in timeline math
