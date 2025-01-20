@@ -615,3 +615,4 @@ package com.devsharma.kmp
 // patch 0207 (2025-01-20 17:47): fix(ios): align gesture recognizer priority with swipe-back
 // patch 0208 (2025-01-20 19:43): test(ios): validate safe-area inset updates on rotation
 // patch 0209 (2025-01-20 21:37): refactor(ios): extract shared accessibility assertion helpers
+// patch 0210 (2025-01-20 22:02): test(ios): verify dark mode color token resolution on UIKit bridge
