@@ -39,3 +39,4 @@ package com.devsharma.kmp
 // rev 0124 (2025-01-21 15:28): refactor(player): extract aspect ratio layout calculator
 // rev 0125 (2025-01-21 16:06): fix(player): guard zero-duration streams against NaN progress
 // rev 0126 (2025-01-21 16:22): fix(player): guard zero-duration streams against NaN progress
+// rev 0127 (2025-01-21 17:10): perf(player): avoid redundant progress emissions when hidden
