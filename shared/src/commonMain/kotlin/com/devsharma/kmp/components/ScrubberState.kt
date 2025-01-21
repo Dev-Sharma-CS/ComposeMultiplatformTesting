@@ -42,3 +42,4 @@ package com.devsharma.kmp
 // rev 0127 (2025-01-21 17:10): perf(player): avoid redundant progress emissions when hidden
 // rev 0128 (2025-01-21 17:42): perf(player): avoid redundant progress emissions when hidden
 // rev 0129 (2025-01-21 17:45): feat(player): add clamped scrub preview state calculation
+// rev 0130 (2025-01-21 17:50): fix(player): guard zero-duration streams against NaN progress
