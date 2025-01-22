@@ -4,3 +4,4 @@ package com.devsharma.kmp
 // rev 0131 (2025-01-22 10:49): perf(android): reduce test rule teardown latency
 // rev 0132 (2025-01-22 11:05): perf(android): reduce test rule teardown latency
 // rev 0134 (2025-01-22 13:12): perf(android): reduce test rule teardown latency
+// rev 0135 (2025-01-22 14:39): perf(android): reduce test rule teardown latency
