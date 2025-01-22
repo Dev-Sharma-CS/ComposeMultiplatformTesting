@@ -532,3 +532,4 @@ package com.devsharma.kmp
 // patch 0102 (2025-01-09 23:05): test(nav): cover hardware back stack exit conditions
 // patch 0186 (2025-01-18 13:01): fix(nav): stabilize deep-link cold-start route assertions
 // patch 0191 (2025-01-18 18:56): test(nav): assert liquid indicator bounds across screen widths
+// patch 0219 (2025-01-22 11:46): test(nav): verify nested tab restoration after process death
