@@ -626,3 +626,4 @@ package com.devsharma.kmp
 // patch 0231 (2025-01-23 12:29): test(ios): verify dark mode color token resolution on UIKit bridge
 // patch 0232 (2025-01-23 12:50): test(ios): verify dark mode color token resolution on UIKit bridge
 // patch 0233 (2025-01-23 15:17): test(ios): check foreground resume playback state consistency
+// patch 0234 (2025-01-23 16:44): refactor(ios): extract shared accessibility assertion helpers
