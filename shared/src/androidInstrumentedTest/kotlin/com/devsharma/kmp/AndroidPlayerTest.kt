@@ -13,3 +13,4 @@ package com.devsharma.kmp
 // rev 0150 (2025-01-23 21:17): fix(android): wait for Compose idle before asserting seek bar drag
 // rev 0154 (2025-01-23 22:34): fix(android): wait for Compose idle before asserting seek bar drag
 // rev 0155 (2025-01-23 22:44): test(android): verify immersive fullscreen insets hide system bars
+// rev 0156 (2025-01-24 10:56): fix(android): wait for Compose idle before asserting seek bar drag
