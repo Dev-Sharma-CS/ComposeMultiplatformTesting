@@ -11,3 +11,4 @@ package com.devsharma.kmp
 // rev 0082 (2025-01-09 12:40): test(nav): verify back-stack state restoration across tabs
 // rev 0086 (2025-01-10 12:12): test(nav): assert bottom bar selection indicator bounds
 // rev 0163 (2025-01-24 21:09): refactor(nav): extract shared test harness for route graphs
+// rev 0164 (2025-01-24 23:04): fix(nav): stabilize transition timing assertions on multiplatform
