@@ -599,3 +599,4 @@ package com.devsharma.kmp
 // patch 0236 (2025-01-24 12:37): feat(theme): add tabular-nums typography helper for counters
 // patch 0238 (2025-01-25 11:33): fix(theme): align splash backdrop token with native launch theme
 // patch 0239 (2025-01-25 11:42): fix(theme): align splash backdrop token with native launch theme
+// patch 0240 (2025-01-25 11:48): refactor(theme): group semantic status colors for dark mode
