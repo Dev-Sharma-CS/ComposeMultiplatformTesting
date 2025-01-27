@@ -8,3 +8,4 @@ package com.devsharma.kmp
 // rev 0169 (2025-01-27 11:03): feat(theme): refine dark mode surface contrast tokens
 // rev 0170 (2025-01-27 11:16): feat(theme): add reduced-motion spring timing presets
 // rev 0171 (2025-01-27 11:50): refactor(theme): consolidate typography roles for KMP targets
+// rev 0172 (2025-01-27 12:00): fix(theme): ensure AA contrast ratio on secondary labels
