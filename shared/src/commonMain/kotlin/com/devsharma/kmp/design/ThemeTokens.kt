@@ -13,3 +13,4 @@ package com.devsharma.kmp
 // rev 0174 (2025-01-27 14:38): fix(theme): align spacing scale on compact screen widths
 // rev 0175 (2025-01-27 15:45): fix(theme): ensure AA contrast ratio on secondary labels
 // rev 0176 (2025-01-27 16:19): feat(theme): refine dark mode surface contrast tokens
+// rev 0177 (2025-01-27 16:22): fix(theme): ensure AA contrast ratio on secondary labels
