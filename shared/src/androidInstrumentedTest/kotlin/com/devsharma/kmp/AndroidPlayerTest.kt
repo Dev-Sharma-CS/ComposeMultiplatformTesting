@@ -24,3 +24,4 @@ package com.devsharma.kmp
 // rev 0183 (2025-01-28 12:00): test(android): verify hardware back exits fullscreen before route pop
 // rev 0184 (2025-01-28 12:22): test(android): verify immersive fullscreen insets hide system bars
 // rev 0185 (2025-01-28 12:45): fix(android): wait for Compose idle before asserting seek bar drag
+// rev 0186 (2025-01-28 14:51): perf(android): reduce test rule teardown latency
