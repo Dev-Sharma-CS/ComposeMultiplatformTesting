@@ -39,3 +39,4 @@ package com.devsharma.kmp
 // rev 0198 (2025-01-29 17:24): test(android): validate 16:9 portrait frame layout for vertical clips
 // rev 0199 (2025-01-29 17:53): fix(android): wait for Compose idle before asserting seek bar drag
 // rev 0200 (2025-01-29 18:31): perf(android): reduce test rule teardown latency
+// rev 0201 (2025-01-29 19:08): fix(android): wait for Compose idle before asserting seek bar drag
