@@ -555,3 +555,4 @@ package com.devsharma.kmp
 // patch 0272 (2025-01-31 11:17): feat(state): add coroutine test dispatcher rule for KMP
 // patch 0274 (2025-01-31 11:58): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 0280 (2025-01-31 18:14): feat(state): add coroutine test dispatcher rule for KMP
+// patch 0283 (2025-02-01 12:20): fix(state): prevent duplicate emissions on rapid tab switches
