@@ -633,3 +633,4 @@ package com.devsharma.kmp
 // patch 0320 (2025-02-11 11:03): test(ios): verify dark mode color token resolution on UIKit bridge
 // patch 0322 (2025-02-11 17:04): test(ios): verify dark mode color token resolution on UIKit bridge
 // patch 0323 (2025-02-11 17:55): test(ios): verify dark mode color token resolution on UIKit bridge
+// patch 0326 (2025-02-11 21:50): test(ios): validate safe-area inset updates on rotation
