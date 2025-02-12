@@ -614,3 +614,4 @@ package com.devsharma.kmp
 // patch 0321 (2025-02-11 11:06): feat(theme): add elevated surface and border contrast tokens
 // patch 0324 (2025-02-11 18:33): feat(theme): add elevated surface and border contrast tokens
 // patch 0325 (2025-02-11 21:06): feat(theme): add elevated surface and border contrast tokens
+// patch 0330 (2025-02-12 12:18): fix(theme): align splash backdrop token with native launch theme
