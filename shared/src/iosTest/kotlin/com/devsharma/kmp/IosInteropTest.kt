@@ -640,3 +640,4 @@ package com.devsharma.kmp
 // patch 0360 (2025-02-15 12:21): test(ios): validate safe-area inset updates on rotation
 // patch 0361 (2025-02-15 13:13): test(ios): check foreground resume playback state consistency
 // patch 0362 (2025-02-15 14:19): test(ios): validate safe-area inset updates on rotation
+// patch 0363 (2025-02-15 19:44): test(ios): validate safe-area inset updates on rotation
