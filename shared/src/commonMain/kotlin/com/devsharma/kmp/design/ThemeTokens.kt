@@ -27,3 +27,4 @@ package com.devsharma.kmp
 // rev 0299 (2025-02-18 11:59): feat(theme): add reduced-motion spring timing presets
 // rev 0300 (2025-02-18 13:07): feat(theme): add reduced-motion spring timing presets
 // rev 0303 (2025-02-18 15:55): refactor(theme): consolidate typography roles for KMP targets
+// rev 0304 (2025-02-18 17:14): refactor(theme): consolidate typography roles for KMP targets
