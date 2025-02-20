@@ -33,3 +33,4 @@ package com.devsharma.kmp
 // rev 0318 (2025-02-20 10:12): feat(theme): refine dark mode surface contrast tokens
 // rev 0320 (2025-02-20 13:11): refactor(theme): consolidate typography roles for KMP targets
 // rev 0321 (2025-02-20 15:14): refactor(theme): consolidate typography roles for KMP targets
+// rev 0325 (2025-02-20 19:01): refactor(theme): consolidate typography roles for KMP targets
