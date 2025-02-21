@@ -21,3 +21,4 @@ package com.devsharma.kmp
 // rev 0294 (2025-02-17 16:40): test(nav): verify back-stack state restoration across tabs
 // rev 0295 (2025-02-17 16:56): test(nav): verify back-stack state restoration across tabs
 // rev 0331 (2025-02-21 10:15): refactor(nav): extract shared test harness for route graphs
+// rev 0332 (2025-02-21 11:52): test(nav): verify back-stack state restoration across tabs
