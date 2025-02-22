@@ -637,3 +637,4 @@ package com.devsharma.kmp
 // patch 0340 (2025-02-12 18:15): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 0365 (2025-02-22 10:46): refactor(list): extract reusable list scroll helper
 // patch 0370 (2025-02-22 19:44): perf(list): measure frame stability during fast LazyColumn fling
+// patch 0374 (2025-02-22 21:40): fix(list): adjust viewport padding checks on compact screens
