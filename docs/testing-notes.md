@@ -496,3 +496,4 @@
 - [2025-02-12 16:40] docs(testing): add accessibility & dark mode test matrix
 - [2025-02-14 11:08] docs(testing): expand multiplatform UI benchmark checklist
 - [2025-02-24 10:38] docs(testing): expand multiplatform UI benchmark checklist
+- [2025-02-24 15:32] docs(ci): document offline Gradle Kotlin verification steps
