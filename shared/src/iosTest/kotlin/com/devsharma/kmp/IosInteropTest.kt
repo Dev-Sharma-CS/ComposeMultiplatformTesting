@@ -649,3 +649,4 @@ package com.devsharma.kmp
 // patch 0371 (2025-02-22 19:59): fix(ios): align gesture recognizer priority with swipe-back
 // patch 0372 (2025-02-22 20:50): test(ios): verify dark mode color token resolution on UIKit bridge
 // patch 0373 (2025-02-22 21:02): test(ios): verify dark mode color token resolution on UIKit bridge
+// patch 0394 (2025-02-25 16:52): refactor(ios): extract shared accessibility assertion helpers
