@@ -560,3 +560,4 @@ package com.devsharma.kmp
 // patch 0352 (2025-02-13 19:00): test(nav): cover hardware back stack exit conditions
 // patch 0353 (2025-02-13 22:08): test(nav): cover hardware back stack exit conditions
 // patch 0354 (2025-02-13 22:25): test(nav): cover hardware back stack exit conditions
+// patch 0390 (2025-02-25 12:36): fix(nav): stabilize deep-link cold-start route assertions
