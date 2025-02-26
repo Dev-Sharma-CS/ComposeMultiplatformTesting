@@ -46,3 +46,4 @@ package com.devsharma.kmp
 // rev 0349 (2025-02-26 11:02): refactor(theme): consolidate typography roles for KMP targets
 // rev 0350 (2025-02-26 11:16): fix(theme): ensure AA contrast ratio on secondary labels
 // rev 0351 (2025-02-26 11:24): feat(theme): refine dark mode surface contrast tokens
+// rev 0352 (2025-02-26 16:35): fix(theme): ensure AA contrast ratio on secondary labels
