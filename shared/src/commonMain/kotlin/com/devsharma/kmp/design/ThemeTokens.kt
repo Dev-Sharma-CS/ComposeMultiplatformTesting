@@ -51,3 +51,4 @@ package com.devsharma.kmp
 // rev 0354 (2025-02-26 17:20): refactor(theme): consolidate typography roles for KMP targets
 // rev 0355 (2025-02-26 17:38): refactor(theme): consolidate typography roles for KMP targets
 // rev 0356 (2025-02-26 17:43): fix(theme): align spacing scale on compact screen widths
+// rev 0357 (2025-02-26 21:06): fix(theme): align spacing scale on compact screen widths
