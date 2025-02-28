@@ -537,3 +537,4 @@ package com.devsharma.kmp
 // patch 0403 (2025-02-28 11:24): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
 // patch 0404 (2025-02-28 12:47): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
 // patch 0405 (2025-02-28 12:52): test(android): verify slim scrubber drag precision and preview chip
+// patch 0406 (2025-02-28 15:48): perf(android): optimize video surface teardown between test cases
