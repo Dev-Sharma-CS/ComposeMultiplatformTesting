@@ -54,3 +54,4 @@ package com.devsharma.kmp
 // rev 0271 (2025-02-10 22:26): perf(list): benchmark LazyColumn recomposition counts
 // rev 0273 (2025-02-11 11:40): test(list): add pull-to-refresh state transition checks
 // rev 0386 (2025-03-04 11:55): test(list): verify stable item keys prevent flicker on prepend
+// rev 0396 (2025-03-04 18:06): perf(list): benchmark LazyColumn recomposition counts
