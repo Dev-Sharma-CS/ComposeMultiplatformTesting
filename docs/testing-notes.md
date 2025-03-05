@@ -509,3 +509,4 @@
 - [2025-03-05 17:29] chore(gradle): refine test parallelism configuration notes
 - [2025-03-05 17:56] docs(ci): document offline Gradle Kotlin verification steps
 - [2025-03-05 18:35] docs(testing): add accessibility & dark mode test matrix
+- [2025-03-05 19:31] docs(testing): add accessibility & dark mode test matrix
