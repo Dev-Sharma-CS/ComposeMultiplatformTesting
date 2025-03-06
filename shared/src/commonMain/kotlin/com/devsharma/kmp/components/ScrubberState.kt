@@ -640,3 +640,4 @@ package com.devsharma.kmp
 // patch 0429 (2025-03-03 12:39): test(player): verify sequential 10s skip bounds at clip edges
 // patch 0430 (2025-03-03 13:24): fix(player): handle NaN duration gracefully in timeline math
 // patch 0431 (2025-03-03 21:55): perf(player): throttle progress UI commits while controls hidden
+// patch 0454 (2025-03-06 18:49): perf(player): throttle progress UI commits while controls hidden
