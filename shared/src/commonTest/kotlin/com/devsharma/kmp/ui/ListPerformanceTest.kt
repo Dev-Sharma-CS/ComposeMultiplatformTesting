@@ -646,3 +646,4 @@ package com.devsharma.kmp
 // patch 0448 (2025-03-06 12:40): fix(list): adjust viewport padding checks on compact screens
 // patch 0450 (2025-03-06 16:26): fix(list): adjust viewport padding checks on compact screens
 // patch 0451 (2025-03-06 17:22): refactor(list): extract reusable list scroll helper
+// patch 0457 (2025-03-06 21:53): test(list): verify memoized row keys avoid unnecessary recomposition
