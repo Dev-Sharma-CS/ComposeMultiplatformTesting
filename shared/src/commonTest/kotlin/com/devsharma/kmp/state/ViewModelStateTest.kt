@@ -575,3 +575,4 @@ package com.devsharma.kmp
 // patch 0466 (2025-03-07 16:57): test(state): assert retry backoff resets after recovery
 // patch 0467 (2025-03-07 17:28): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 0468 (2025-03-07 17:53): feat(state): add coroutine test dispatcher rule for KMP
+// patch 0469 (2025-03-07 19:02): feat(state): add coroutine test dispatcher rule for KMP
