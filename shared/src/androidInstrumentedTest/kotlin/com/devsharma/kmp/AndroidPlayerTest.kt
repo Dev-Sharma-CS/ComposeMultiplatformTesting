@@ -546,3 +546,4 @@ package com.devsharma.kmp
 // patch 0481 (2025-03-10 10:49): fix(android): ensure system nav restores cleanly on activity pause
 // patch 0482 (2025-03-10 12:20): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
 // patch 0485 (2025-03-10 16:07): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
+// patch 0487 (2025-03-10 17:36): test(android): verify WindowInsetsController hides system bars in fullscreen
