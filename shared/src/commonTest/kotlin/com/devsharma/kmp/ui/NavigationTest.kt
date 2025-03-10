@@ -570,3 +570,4 @@ package com.devsharma.kmp
 // patch 0456 (2025-03-06 21:48): test(nav): assert liquid indicator bounds across screen widths
 // patch 0473 (2025-03-08 11:30): test(nav): assert liquid indicator bounds across screen widths
 // patch 0480 (2025-03-08 20:22): test(nav): cover hardware back stack exit conditions
+// patch 0484 (2025-03-10 15:41): test(nav): assert liquid indicator bounds across screen widths
