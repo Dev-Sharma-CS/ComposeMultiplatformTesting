@@ -74,3 +74,4 @@ package com.devsharma.kmp
 // rev 0410 (2025-03-16 19:25): feat(theme): add reduced-motion spring timing presets
 // rev 0414 (2025-03-18 17:03): fix(theme): ensure AA contrast ratio on secondary labels
 // rev 0416 (2025-03-18 17:57): refactor(theme): consolidate typography roles for KMP targets
+// rev 0417 (2025-03-18 18:13): fix(theme): align spacing scale on compact screen widths
