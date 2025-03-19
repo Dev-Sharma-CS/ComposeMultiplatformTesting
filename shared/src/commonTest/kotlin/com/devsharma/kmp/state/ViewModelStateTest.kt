@@ -593,3 +593,4 @@ package com.devsharma.kmp
 // patch 0571 (2025-03-19 10:44): feat(state): add coroutine test dispatcher rule for KMP
 // patch 0572 (2025-03-19 13:20): test(state): assert retry backoff resets after recovery
 // patch 0573 (2025-03-19 15:46): feat(state): add coroutine test dispatcher rule for KMP
+// patch 0574 (2025-03-19 18:02): feat(state): add coroutine test dispatcher rule for KMP
