@@ -36,3 +36,4 @@
 - [2025-03-20 11:25] docs(ci): add Gradle caching notes for Android & iOS test tasks
 - [2025-03-20 11:39] docs(arch): record snapshot testing conventions
 - [2025-03-20 11:59] docs(arch): record snapshot testing conventions
+- [2025-03-20 15:51] docs(arch): record snapshot testing conventions
