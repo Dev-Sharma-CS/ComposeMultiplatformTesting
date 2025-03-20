@@ -42,3 +42,4 @@
 - [2025-03-20 18:19] docs(ci): add Gradle caching notes for Android & iOS test tasks
 - [2025-03-20 21:31] docs(ci): add Gradle caching notes for Android & iOS test tasks
 - [2025-03-20 23:10] docs(testing): document KMP headless UI test setup
+- [2025-03-20 23:15] docs(testing): update Compose Multiplatform version compatibility
