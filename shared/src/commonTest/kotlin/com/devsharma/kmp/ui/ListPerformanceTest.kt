@@ -653,3 +653,4 @@ package com.devsharma.kmp
 // patch 0540 (2025-03-14 18:06): refactor(list): extract reusable list scroll helper
 // patch 0543 (2025-03-14 23:45): fix(list): adjust viewport padding checks on compact screens
 // patch 0569 (2025-03-18 22:00): perf(list): measure frame stability during fast LazyColumn fling
+// patch 0580 (2025-03-21 12:45): test(list): cover empty-to-populated state transitions
