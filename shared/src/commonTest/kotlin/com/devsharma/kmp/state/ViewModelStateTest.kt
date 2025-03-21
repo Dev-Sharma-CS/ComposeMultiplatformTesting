@@ -72,3 +72,4 @@ package com.devsharma.kmp
 // rev 0446 (2025-03-21 17:31): refactor(state): simplify mock repository fixtures
 // rev 0447 (2025-03-21 21:16): feat(state): add reusable Turbine flow assertion helpers
 // rev 0448 (2025-03-21 21:21): fix(state): cancel stale coroutine scope in retry scenario test
+// rev 0449 (2025-03-21 22:26): test(state): cover pagination edge cases on empty last page
