@@ -45,3 +45,4 @@ package com.devsharma.kmp
 // rev 0458 (2025-03-24 13:07): test(nav): cover deep-link route resolution in commonTest
 // rev 0459 (2025-03-24 15:28): test(nav): assert bottom bar selection indicator bounds
 // rev 0460 (2025-03-24 15:40): fix(nav): stabilize transition timing assertions on multiplatform
+// rev 0461 (2025-03-24 16:01): refactor(nav): extract shared test harness for route graphs
