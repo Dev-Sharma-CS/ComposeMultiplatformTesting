@@ -66,3 +66,4 @@ package com.devsharma.kmp
 // rev 0475 (2025-03-25 13:23): refactor(list): parameterize viewport sizes in UI tests
 // rev 0476 (2025-03-25 13:34): test(list): verify stable item keys prevent flicker on prepend
 // rev 0477 (2025-03-25 15:25): perf(list): benchmark LazyColumn recomposition counts
+// rev 0478 (2025-03-25 15:32): fix(list): resolve scroll offset assertion flakiness
