@@ -658,3 +658,4 @@ package com.devsharma.kmp
 // patch 0588 (2025-03-22 17:38): test(player): verify sequential 10s skip bounds at clip edges
 // patch 0589 (2025-03-22 17:43): fix(player): handle NaN duration gracefully in timeline math
 // patch 0590 (2025-03-22 20:28): test(player): verify sequential 10s skip bounds at clip edges
+// patch 0600 (2025-03-26 16:54): refactor(player): separate aspect ratio lock from fullscreen sizing
