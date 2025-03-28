@@ -53,3 +53,4 @@ package com.devsharma.kmp
 // rev 0466 (2025-03-24 19:15): test(nav): cover deep-link route resolution in commonTest
 // rev 0505 (2025-03-28 11:24): test(nav): assert bottom bar selection indicator bounds
 // rev 0507 (2025-03-28 12:49): test(nav): assert bottom bar selection indicator bounds
+// rev 0509 (2025-03-28 18:27): test(nav): cover deep-link route resolution in commonTest
