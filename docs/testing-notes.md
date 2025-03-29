@@ -539,3 +539,4 @@
 - [2025-03-29 13:56] chore(gradle): refine test parallelism configuration notes
 - [2025-03-29 16:50] docs(ci): document offline Gradle Kotlin verification steps
 - [2025-03-29 17:14] chore(gradle): refine test parallelism configuration notes
+- [2025-03-29 18:47] docs(ci): document offline Gradle Kotlin verification steps
