@@ -89,3 +89,4 @@ package com.devsharma.kmp
 // rev 0521 (2025-03-31 14:35): refactor(state): simplify mock repository fixtures
 // rev 0522 (2025-03-31 14:40): fix(state): cancel stale coroutine scope in retry scenario test
 // rev 0523 (2025-03-31 15:35): test(state): verify StateFlow debounce under rapid user input
+// rev 0524 (2025-03-31 16:59): test(state): verify StateFlow debounce under rapid user input
