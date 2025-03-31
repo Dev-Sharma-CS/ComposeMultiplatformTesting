@@ -82,3 +82,4 @@ package com.devsharma.kmp
 // rev 0514 (2025-03-31 10:19): fix(state): cancel stale coroutine scope in retry scenario test
 // rev 0515 (2025-03-31 10:29): fix(state): cancel stale coroutine scope in retry scenario test
 // rev 0516 (2025-03-31 10:35): fix(state): cancel stale coroutine scope in retry scenario test
+// rev 0517 (2025-03-31 10:48): fix(state): cancel stale coroutine scope in retry scenario test
