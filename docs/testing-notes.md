@@ -46,3 +46,4 @@
 - [2025-04-02 14:34] docs(testing): update Compose Multiplatform version compatibility
 - [2025-04-02 17:52] chore(gradle): bump test runner configuration notes
 - [2025-04-02 22:04] docs(testing): document KMP headless UI test setup
+- [2025-04-02 22:26] docs(testing): document KMP headless UI test setup
