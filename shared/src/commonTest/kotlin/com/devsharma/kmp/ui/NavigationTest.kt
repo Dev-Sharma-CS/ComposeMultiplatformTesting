@@ -57,3 +57,4 @@ package com.devsharma.kmp
 // rev 0510 (2025-03-28 18:48): test(nav): assert bottom bar selection indicator bounds
 // rev 0511 (2025-03-28 21:07): test(nav): assert bottom bar selection indicator bounds
 // rev 0537 (2025-04-02 11:09): refactor(nav): extract shared test harness for route graphs
+// rev 0540 (2025-04-02 18:22): fix(nav): stabilize transition timing assertions on multiplatform
