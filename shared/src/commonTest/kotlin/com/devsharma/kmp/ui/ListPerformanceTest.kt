@@ -656,3 +656,4 @@ package com.devsharma.kmp
 // patch 0580 (2025-03-21 12:45): test(list): cover empty-to-populated state transitions
 // patch 0640 (2025-04-04 09:59): fix(list): adjust viewport padding checks on compact screens
 // patch 0641 (2025-04-04 10:51): fix(list): adjust viewport padding checks on compact screens
+// patch 0642 (2025-04-04 14:48): perf(list): measure frame stability during fast LazyColumn fling
