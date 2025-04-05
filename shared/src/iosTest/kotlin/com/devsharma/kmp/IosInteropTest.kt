@@ -689,3 +689,4 @@ package com.devsharma.kmp
 // patch 0649 (2025-04-05 13:40): refactor(ios): extract shared accessibility assertion helpers
 // patch 0651 (2025-04-05 16:47): test(ios): verify dark mode color token resolution on UIKit bridge
 // patch 0653 (2025-04-05 18:02): test(ios): validate safe-area inset updates on rotation
+// patch 0655 (2025-04-05 18:23): test(ios): validate safe-area inset updates on rotation
