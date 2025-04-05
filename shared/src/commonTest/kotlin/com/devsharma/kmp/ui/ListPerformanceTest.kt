@@ -662,3 +662,4 @@ package com.devsharma.kmp
 // patch 0645 (2025-04-04 18:58): perf(list): measure frame stability during fast LazyColumn fling
 // patch 0646 (2025-04-04 22:22): fix(list): adjust viewport padding checks on compact screens
 // patch 0647 (2025-04-04 22:52): refactor(list): extract reusable list scroll helper
+// patch 0650 (2025-04-05 13:46): refactor(list): extract reusable list scroll helper
