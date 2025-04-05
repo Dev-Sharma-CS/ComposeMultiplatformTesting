@@ -664,3 +664,4 @@ package com.devsharma.kmp
 // patch 0647 (2025-04-04 22:52): refactor(list): extract reusable list scroll helper
 // patch 0650 (2025-04-05 13:46): refactor(list): extract reusable list scroll helper
 // patch 0652 (2025-04-05 17:42): refactor(list): extract reusable list scroll helper
+// patch 0658 (2025-04-05 21:52): refactor(list): extract reusable list scroll helper
