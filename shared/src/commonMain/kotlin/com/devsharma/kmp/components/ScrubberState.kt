@@ -64,3 +64,4 @@ package com.devsharma.kmp
 // rev 0556 (2025-04-04 12:55): test(player): add boundary checks for 10s skip accumulation
 // rev 0559 (2025-04-04 22:46): fix(player): guard zero-duration streams against NaN progress
 // rev 0560 (2025-04-04 23:19): refactor(player): extract aspect ratio layout calculator
+// rev 0566 (2025-04-07 11:07): fix(player): guard zero-duration streams against NaN progress
