@@ -83,3 +83,4 @@ package com.devsharma.kmp
 // rev 0583 (2025-04-08 11:31): test(list): add pull-to-refresh state transition checks
 // rev 0584 (2025-04-08 11:57): fix(list): resolve scroll offset assertion flakiness
 // rev 0591 (2025-04-08 16:16): refactor(list): parameterize viewport sizes in UI tests
+// rev 0592 (2025-04-08 16:56): perf(list): benchmark LazyColumn recomposition counts
