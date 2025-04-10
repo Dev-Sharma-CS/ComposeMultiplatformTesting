@@ -92,3 +92,4 @@ package com.devsharma.kmp
 // rev 0605 (2025-04-09 18:24): test(list): add pull-to-refresh state transition checks
 // rev 0606 (2025-04-09 18:36): fix(list): resolve scroll offset assertion flakiness
 // rev 0607 (2025-04-10 10:03): test(list): verify stable item keys prevent flicker on prepend
+// rev 0611 (2025-04-10 11:07): fix(list): resolve scroll offset assertion flakiness
