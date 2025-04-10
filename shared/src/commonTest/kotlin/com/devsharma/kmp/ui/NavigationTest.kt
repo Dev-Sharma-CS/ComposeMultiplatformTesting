@@ -65,3 +65,4 @@ package com.devsharma.kmp
 // rev 0557 (2025-04-04 17:41): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 0558 (2025-04-04 21:14): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 0609 (2025-04-10 10:32): fix(nav): stabilize transition timing assertions on multiplatform
+// rev 0610 (2025-04-10 10:58): test(nav): verify back-stack state restoration across tabs
