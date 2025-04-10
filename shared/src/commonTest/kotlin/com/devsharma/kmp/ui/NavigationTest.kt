@@ -70,3 +70,4 @@ package com.devsharma.kmp
 // rev 0620 (2025-04-10 15:10): test(nav): verify back-stack state restoration across tabs
 // rev 0621 (2025-04-10 15:28): test(nav): cover deep-link route resolution in commonTest
 // rev 0625 (2025-04-10 17:18): test(nav): cover deep-link route resolution in commonTest
+// rev 0626 (2025-04-10 19:07): test(nav): verify back-stack state restoration across tabs
