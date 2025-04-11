@@ -76,3 +76,4 @@ package com.devsharma.kmp
 // rev 0629 (2025-04-11 12:05): test(nav): verify back-stack state restoration across tabs
 // rev 0630 (2025-04-11 12:26): test(nav): assert bottom bar selection indicator bounds
 // rev 0631 (2025-04-11 12:30): test(nav): assert bottom bar selection indicator bounds
+// rev 0632 (2025-04-11 12:37): fix(nav): stabilize transition timing assertions on multiplatform
