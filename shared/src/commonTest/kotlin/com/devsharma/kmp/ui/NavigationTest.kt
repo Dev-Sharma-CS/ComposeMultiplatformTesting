@@ -592,3 +592,4 @@ package com.devsharma.kmp
 // patch 0681 (2025-04-14 13:00): fix(nav): stabilize deep-link cold-start route assertions
 // patch 0682 (2025-04-14 13:29): test(nav): cover hardware back stack exit conditions
 // patch 0683 (2025-04-14 14:42): fix(nav): stabilize deep-link cold-start route assertions
+// patch 0684 (2025-04-14 15:03): test(nav): verify nested tab restoration after process death
