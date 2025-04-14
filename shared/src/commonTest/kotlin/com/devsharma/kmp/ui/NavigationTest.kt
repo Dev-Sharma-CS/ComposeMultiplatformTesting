@@ -590,3 +590,4 @@ package com.devsharma.kmp
 // patch 0679 (2025-04-14 12:30): test(nav): verify nested tab restoration after process death
 // patch 0680 (2025-04-14 12:43): test(nav): verify nested tab restoration after process death
 // patch 0681 (2025-04-14 13:00): fix(nav): stabilize deep-link cold-start route assertions
+// patch 0682 (2025-04-14 13:29): test(nav): cover hardware back stack exit conditions
