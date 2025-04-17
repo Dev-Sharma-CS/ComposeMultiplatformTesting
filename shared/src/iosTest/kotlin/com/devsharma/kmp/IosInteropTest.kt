@@ -694,3 +694,4 @@ package com.devsharma.kmp
 // patch 0673 (2025-04-12 21:01): test(ios): check foreground resume playback state consistency
 // patch 0716 (2025-04-17 11:15): test(ios): check foreground resume playback state consistency
 // patch 0717 (2025-04-17 11:25): test(ios): verify dark mode color token resolution on UIKit bridge
+// patch 0718 (2025-04-17 11:40): test(ios): validate safe-area inset updates on rotation
