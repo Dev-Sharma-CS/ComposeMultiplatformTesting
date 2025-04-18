@@ -615,3 +615,4 @@ package com.devsharma.kmp
 // patch 0739 (2025-04-18 18:17): refactor(state): simplify pagination cursor assertions
 // patch 0740 (2025-04-18 18:24): refactor(state): simplify pagination cursor assertions
 // patch 0741 (2025-04-18 18:53): test(state): assert retry backoff resets after recovery
+// patch 0742 (2025-04-18 19:12): test(state): assert retry backoff resets after recovery
