@@ -84,3 +84,4 @@ package com.devsharma.kmp
 // rev 0683 (2025-05-01 18:11): test(ios): validate swipe-back gesture state persistence
 // rev 0684 (2025-05-01 19:05): test(ios): add lifecycle foreground/background state tests
 // rev 0685 (2025-05-01 22:03): test(ios): validate swipe-back gesture state persistence
+// rev 0701 (2025-05-07 11:06): test(ios): validate swipe-back gesture state persistence
