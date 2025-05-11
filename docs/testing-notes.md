@@ -569,3 +569,4 @@
 - [2025-05-11 11:21] docs(arch): document shared media layout invariants
 - [2025-05-11 13:17] docs(arch): document shared media layout invariants
 - [2025-05-11 13:24] docs(testing): add accessibility & dark mode test matrix
+- [2025-05-11 16:59] docs(arch): document shared media layout invariants
