@@ -84,3 +84,4 @@ package com.devsharma.kmp
 // rev 0695 (2025-05-05 21:49): fix(player): guard zero-duration streams against NaN progress
 // rev 0709 (2025-05-08 16:39): fix(player): guard zero-duration streams against NaN progress
 // rev 0710 (2025-05-08 18:05): fix(player): guard zero-duration streams against NaN progress
+// rev 0727 (2025-05-13 10:07): fix(player): guard zero-duration streams against NaN progress
