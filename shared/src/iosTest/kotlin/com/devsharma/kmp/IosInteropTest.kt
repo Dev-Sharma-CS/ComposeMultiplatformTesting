@@ -100,3 +100,4 @@ package com.devsharma.kmp
 // rev 0754 (2025-05-19 18:20): refactor(ios): share fixture builders with commonTest
 // rev 0755 (2025-05-19 21:27): test(ios): add lifecycle foreground/background state tests
 // rev 0756 (2025-05-20 15:19): test(ios): verify safe-area inset propagation in ComposeUIViewController
+// rev 0759 (2025-05-20 21:01): test(ios): verify safe-area inset propagation in ComposeUIViewController
