@@ -685,3 +685,4 @@ package com.devsharma.kmp
 // patch 0863 (2025-05-17 22:44): perf(list): measure frame stability during fast LazyColumn fling
 // patch 0865 (2025-05-19 10:35): test(list): cover empty-to-populated state transitions
 // patch 0871 (2025-05-20 10:16): test(list): cover empty-to-populated state transitions
+// patch 0886 (2025-05-24 16:58): test(list): verify memoized row keys avoid unnecessary recomposition
