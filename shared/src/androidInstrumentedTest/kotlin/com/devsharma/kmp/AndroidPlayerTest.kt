@@ -116,3 +116,4 @@ package com.devsharma.kmp
 // rev 0807 (2025-05-26 16:25): test(android): validate 16:9 portrait frame layout for vertical clips
 // rev 0808 (2025-05-26 18:01): test(android): validate 16:9 portrait frame layout for vertical clips
 // rev 0809 (2025-05-26 18:12): test(android): verify immersive fullscreen insets hide system bars
+// rev 0810 (2025-05-26 18:41): test(android): validate 16:9 portrait frame layout for vertical clips
