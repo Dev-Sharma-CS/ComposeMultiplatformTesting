@@ -98,3 +98,4 @@ package com.devsharma.kmp
 // rev 0708 (2025-05-08 11:05): fix(state): cancel stale coroutine scope in retry scenario test
 // rev 0817 (2025-05-27 12:41): test(state): verify StateFlow debounce under rapid user input
 // rev 0818 (2025-05-27 12:54): fix(state): cancel stale coroutine scope in retry scenario test
+// rev 0820 (2025-05-27 15:37): test(state): verify StateFlow debounce under rapid user input
