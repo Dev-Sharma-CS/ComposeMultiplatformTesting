@@ -109,3 +109,4 @@ package com.devsharma.kmp
 // rev 0835 (2025-05-28 13:11): fix(theme): align spacing scale on compact screen widths
 // rev 0836 (2025-05-28 15:09): fix(theme): align spacing scale on compact screen widths
 // rev 0837 (2025-05-28 16:04): fix(theme): ensure AA contrast ratio on secondary labels
+// rev 0838 (2025-05-28 19:09): fix(theme): align spacing scale on compact screen widths
