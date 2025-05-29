@@ -721,3 +721,4 @@ package com.devsharma.kmp
 // patch 0894 (2025-05-28 18:46): test(ios): check foreground resume playback state consistency
 // patch 0897 (2025-05-29 16:22): fix(ios): align gesture recognizer priority with swipe-back
 // patch 0898 (2025-05-29 16:51): refactor(ios): extract shared accessibility assertion helpers
+// patch 0899 (2025-05-29 19:04): test(ios): check foreground resume playback state consistency
