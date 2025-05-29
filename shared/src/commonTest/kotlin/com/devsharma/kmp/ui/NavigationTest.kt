@@ -100,3 +100,4 @@ package com.devsharma.kmp
 // rev 0786 (2025-05-22 15:01): test(nav): cover deep-link route resolution in commonTest
 // rev 0787 (2025-05-22 16:45): test(nav): verify back-stack state restoration across tabs
 // rev 0789 (2025-05-22 23:27): refactor(nav): extract shared test harness for route graphs
+// rev 0840 (2025-05-29 12:10): test(nav): verify back-stack state restoration across tabs
