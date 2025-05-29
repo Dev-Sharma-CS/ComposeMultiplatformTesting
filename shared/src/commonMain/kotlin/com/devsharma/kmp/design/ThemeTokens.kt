@@ -112,3 +112,4 @@ package com.devsharma.kmp
 // rev 0838 (2025-05-28 19:09): fix(theme): align spacing scale on compact screen widths
 // rev 0841 (2025-05-29 12:15): fix(theme): align spacing scale on compact screen widths
 // rev 0842 (2025-05-29 13:03): fix(theme): align spacing scale on compact screen widths
+// rev 0843 (2025-05-29 13:06): feat(theme): add reduced-motion spring timing presets
