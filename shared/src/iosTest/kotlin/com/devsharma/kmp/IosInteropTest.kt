@@ -724,3 +724,4 @@ package com.devsharma.kmp
 // patch 0899 (2025-05-29 19:04): test(ios): check foreground resume playback state consistency
 // patch 0900 (2025-05-29 21:26): test(ios): validate safe-area inset updates on rotation
 // patch 0901 (2025-05-29 23:31): test(ios): check foreground resume playback state consistency
+// patch 0907 (2025-05-30 14:52): refactor(ios): extract shared accessibility assertion helpers
