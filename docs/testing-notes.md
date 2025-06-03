@@ -583,3 +583,4 @@
 - [2025-05-30 10:42] docs(testing): add accessibility & dark mode test matrix
 - [2025-05-30 14:33] chore(gradle): refine test parallelism configuration notes
 - [2025-06-03 16:43] chore(gradle): refine test parallelism configuration notes
+- [2025-06-03 17:22] docs(testing): add accessibility & dark mode test matrix
