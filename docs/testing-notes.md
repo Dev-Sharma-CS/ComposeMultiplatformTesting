@@ -69,3 +69,4 @@
 - [2025-05-14 18:17] docs(testing): update Compose Multiplatform version compatibility
 - [2025-05-15 21:23] docs(arch): record snapshot testing conventions
 - [2025-05-15 21:48] docs(arch): record snapshot testing conventions
+- [2025-06-04 10:14] docs(ci): add Gradle caching notes for Android & iOS test tasks
