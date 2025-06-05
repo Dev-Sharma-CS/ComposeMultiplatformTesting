@@ -586,3 +586,4 @@
 - [2025-06-03 17:22] docs(testing): add accessibility & dark mode test matrix
 - [2025-06-05 11:32] docs(ci): document offline Gradle Kotlin verification steps
 - [2025-06-05 11:45] docs(arch): document shared media layout invariants
+- [2025-06-05 12:54] chore(gradle): refine test parallelism configuration notes
