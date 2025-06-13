@@ -120,3 +120,4 @@ package com.devsharma.kmp
 // rev 0914 (2025-06-11 22:39): feat(state): add reusable Turbine flow assertion helpers
 // rev 0925 (2025-06-13 11:41): fix(state): cancel stale coroutine scope in retry scenario test
 // rev 0927 (2025-06-13 14:31): feat(state): add reusable Turbine flow assertion helpers
+// rev 0928 (2025-06-13 15:16): test(state): verify StateFlow debounce under rapid user input
