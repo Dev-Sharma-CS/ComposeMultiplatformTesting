@@ -137,3 +137,4 @@ package com.devsharma.kmp
 // rev 0937 (2025-06-16 10:45): test(android): verify hardware back exits fullscreen before route pop
 // rev 0941 (2025-06-16 16:24): fix(android): wait for Compose idle before asserting seek bar drag
 // rev 0942 (2025-06-16 17:47): test(android): validate 16:9 portrait frame layout for vertical clips
+// rev 0943 (2025-06-16 18:16): test(android): validate 16:9 portrait frame layout for vertical clips
