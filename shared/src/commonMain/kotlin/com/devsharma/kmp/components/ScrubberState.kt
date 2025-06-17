@@ -124,3 +124,4 @@ package com.devsharma.kmp
 // rev 0946 (2025-06-17 11:28): refactor(player): extract aspect ratio layout calculator
 // rev 0947 (2025-06-17 14:50): refactor(player): extract aspect ratio layout calculator
 // rev 0948 (2025-06-17 15:04): feat(player): add clamped scrub preview state calculation
+// rev 0949 (2025-06-17 17:48): fix(player): guard zero-duration streams against NaN progress
