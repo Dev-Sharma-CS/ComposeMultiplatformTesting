@@ -134,3 +134,4 @@ package com.devsharma.kmp
 // rev 0903 (2025-06-10 16:53): test(list): add pull-to-refresh state transition checks
 // rev 0904 (2025-06-10 17:47): refactor(list): parameterize viewport sizes in UI tests
 // rev 0905 (2025-06-10 18:33): test(list): add pull-to-refresh state transition checks
+// rev 0954 (2025-06-20 13:05): refactor(list): parameterize viewport sizes in UI tests
