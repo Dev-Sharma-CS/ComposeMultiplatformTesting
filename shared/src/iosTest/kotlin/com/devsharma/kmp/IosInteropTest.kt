@@ -754,3 +754,4 @@ package com.devsharma.kmp
 // patch 1013 (2025-06-22 17:00): test(ios): validate safe-area inset updates on rotation
 // patch 1014 (2025-06-22 17:08): test(ios): check foreground resume playback state consistency
 // patch 1015 (2025-06-22 17:11): test(ios): verify dark mode color token resolution on UIKit bridge
+// patch 1016 (2025-06-22 19:28): fix(ios): align gesture recognizer priority with swipe-back
