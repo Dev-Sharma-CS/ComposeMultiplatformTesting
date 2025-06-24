@@ -707,3 +707,4 @@ package com.devsharma.kmp
 // patch 1041 (2025-06-24 10:03): feat(player): support smooth scrub preview clamping at edges
 // patch 1044 (2025-06-24 11:30): test(player): verify sequential 10s skip bounds at clip edges
 // patch 1048 (2025-06-24 13:25): perf(player): throttle progress UI commits while controls hidden
+// patch 1049 (2025-06-24 14:32): refactor(player): separate aspect ratio lock from fullscreen sizing
