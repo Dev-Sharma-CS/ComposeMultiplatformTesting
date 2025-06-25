@@ -665,3 +665,4 @@ package com.devsharma.kmp
 // patch 1060 (2025-06-25 09:49): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
 // patch 1062 (2025-06-25 15:08): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
 // patch 1063 (2025-06-25 16:38): fix(android): ensure system nav restores cleanly on activity pause
+// patch 1064 (2025-06-25 16:49): perf(android): optimize video surface teardown between test cases
