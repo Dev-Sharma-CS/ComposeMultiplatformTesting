@@ -124,3 +124,4 @@ package com.devsharma.kmp
 // rev 0929 (2025-06-13 18:37): test(state): cover pagination edge cases on empty last page
 // rev 0955 (2025-06-25 11:20): fix(state): cancel stale coroutine scope in retry scenario test
 // rev 0956 (2025-06-25 12:23): fix(state): cancel stale coroutine scope in retry scenario test
+// rev 0957 (2025-06-25 13:20): test(state): verify StateFlow debounce under rapid user input
