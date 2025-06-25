@@ -653,3 +653,4 @@ package com.devsharma.kmp
 // patch 1052 (2025-06-24 18:06): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 1053 (2025-06-24 18:17): test(state): validate cache invalidation after mutation
 // patch 1059 (2025-06-24 23:43): test(state): validate cache invalidation after mutation
+// patch 1061 (2025-06-25 11:58): refactor(state): simplify pagination cursor assertions
