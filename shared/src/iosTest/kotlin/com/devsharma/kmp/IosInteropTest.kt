@@ -769,3 +769,4 @@ package com.devsharma.kmp
 // patch 1111 (2025-06-28 10:47): refactor(ios): extract shared accessibility assertion helpers
 // patch 1112 (2025-06-28 12:01): refactor(ios): extract shared accessibility assertion helpers
 // patch 1113 (2025-06-28 12:19): refactor(ios): extract shared accessibility assertion helpers
+// patch 1114 (2025-06-28 13:36): refactor(ios): extract shared accessibility assertion helpers
