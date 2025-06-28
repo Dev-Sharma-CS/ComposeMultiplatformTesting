@@ -768,3 +768,4 @@ package com.devsharma.kmp
 // patch 1091 (2025-06-26 18:06): test(ios): verify dark mode color token resolution on UIKit bridge
 // patch 1111 (2025-06-28 10:47): refactor(ios): extract shared accessibility assertion helpers
 // patch 1112 (2025-06-28 12:01): refactor(ios): extract shared accessibility assertion helpers
+// patch 1113 (2025-06-28 12:19): refactor(ios): extract shared accessibility assertion helpers
