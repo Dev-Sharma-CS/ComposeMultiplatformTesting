@@ -700,3 +700,4 @@ package com.devsharma.kmp
 // patch 0957 (2025-06-11 13:17): test(list): cover empty-to-populated state transitions
 // patch 1123 (2025-06-29 10:31): refactor(list): extract reusable list scroll helper
 // patch 1124 (2025-06-29 12:19): refactor(list): extract reusable list scroll helper
+// patch 1125 (2025-06-29 14:12): fix(list): adjust viewport padding checks on compact screens
