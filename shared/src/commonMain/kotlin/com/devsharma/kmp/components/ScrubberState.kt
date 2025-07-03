@@ -719,3 +719,4 @@ package com.devsharma.kmp
 // patch 1162 (2025-07-03 12:17): perf(player): throttle progress UI commits while controls hidden
 // patch 1163 (2025-07-03 16:12): test(player): verify sequential 10s skip bounds at clip edges
 // patch 1164 (2025-07-03 18:01): test(player): verify sequential 10s skip bounds at clip edges
+// patch 1165 (2025-07-03 23:42): refactor(player): separate aspect ratio lock from fullscreen sizing
