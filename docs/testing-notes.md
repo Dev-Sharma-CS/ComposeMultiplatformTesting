@@ -87,3 +87,4 @@
 - [2025-06-05 18:37] docs(arch): record snapshot testing conventions
 - [2025-07-03 10:34] docs(arch): record snapshot testing conventions
 - [2025-07-03 11:12] docs(testing): update Compose Multiplatform version compatibility
+- [2025-07-03 15:57] docs(arch): record snapshot testing conventions
