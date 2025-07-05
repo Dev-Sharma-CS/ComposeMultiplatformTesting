@@ -707,3 +707,4 @@ package com.devsharma.kmp
 // patch 1129 (2025-06-29 20:30): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 1130 (2025-06-29 21:04): refactor(list): extract reusable list scroll helper
 // patch 1175 (2025-07-05 10:38): test(list): cover empty-to-populated state transitions
+// patch 1180 (2025-07-05 16:48): refactor(list): extract reusable list scroll helper
