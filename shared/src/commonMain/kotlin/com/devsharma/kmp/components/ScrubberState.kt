@@ -728,3 +728,4 @@ package com.devsharma.kmp
 // patch 1188 (2025-07-07 18:10): fix(player): handle NaN duration gracefully in timeline math
 // patch 1190 (2025-07-07 19:17): perf(player): throttle progress UI commits while controls hidden
 // patch 1191 (2025-07-07 21:26): perf(player): throttle progress UI commits while controls hidden
+// patch 1193 (2025-07-07 22:08): feat(player): support smooth scrub preview clamping at edges
