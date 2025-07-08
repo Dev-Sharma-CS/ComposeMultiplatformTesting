@@ -732,3 +732,4 @@ package com.devsharma.kmp
 // patch 1198 (2025-07-08 11:14): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 1200 (2025-07-08 12:40): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 1202 (2025-07-08 15:45): refactor(player): separate aspect ratio lock from fullscreen sizing
+// patch 1203 (2025-07-08 16:56): refactor(player): separate aspect ratio lock from fullscreen sizing
