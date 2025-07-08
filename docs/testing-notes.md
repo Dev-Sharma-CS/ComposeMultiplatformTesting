@@ -89,3 +89,4 @@
 - [2025-07-03 11:12] docs(testing): update Compose Multiplatform version compatibility
 - [2025-07-03 15:57] docs(arch): record snapshot testing conventions
 - [2025-07-03 19:00] chore(gradle): bump test runner configuration notes
+- [2025-07-08 17:45] docs(testing): update Compose Multiplatform version compatibility
