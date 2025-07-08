@@ -677,3 +677,4 @@ package com.devsharma.kmp
 // patch 1192 (2025-07-07 21:50): refactor(theme): group semantic status colors for dark mode
 // patch 1194 (2025-07-07 22:23): refactor(theme): group semantic status colors for dark mode
 // patch 1195 (2025-07-07 23:33): fix(theme): align splash backdrop token with native launch theme
+// patch 1196 (2025-07-08 09:46): feat(theme): add elevated surface and border contrast tokens
