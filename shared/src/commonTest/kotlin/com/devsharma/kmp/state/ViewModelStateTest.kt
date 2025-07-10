@@ -153,3 +153,4 @@ package com.devsharma.kmp
 // rev 1017 (2025-07-10 18:49): fix(state): cancel stale coroutine scope in retry scenario test
 // rev 1018 (2025-07-10 19:16): refactor(state): simplify mock repository fixtures
 // rev 1021 (2025-07-10 23:16): refactor(state): simplify mock repository fixtures
+// rev 1022 (2025-07-10 23:35): fix(state): cancel stale coroutine scope in retry scenario test
