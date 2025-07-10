@@ -147,3 +147,4 @@ package com.devsharma.kmp
 // rev 1009 (2025-07-09 23:26): refactor(state): simplify mock repository fixtures
 // rev 1010 (2025-07-10 10:13): feat(state): add reusable Turbine flow assertion helpers
 // rev 1011 (2025-07-10 11:37): refactor(state): simplify mock repository fixtures
+// rev 1012 (2025-07-10 12:55): feat(state): add reusable Turbine flow assertion helpers
