@@ -680,3 +680,4 @@ package com.devsharma.kmp
 // patch 1196 (2025-07-08 09:46): feat(theme): add elevated surface and border contrast tokens
 // patch 1197 (2025-07-08 09:51): feat(theme): add tabular-nums typography helper for counters
 // patch 1199 (2025-07-08 11:43): refactor(theme): group semantic status colors for dark mode
+// patch 1207 (2025-07-11 10:04): fix(theme): tighten card elevation shadow values across targets
