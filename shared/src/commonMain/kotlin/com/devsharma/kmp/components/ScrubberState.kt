@@ -135,3 +135,4 @@ package com.devsharma.kmp
 // rev 0974 (2025-07-02 19:11): test(player): add boundary checks for 10s skip accumulation
 // rev 1056 (2025-07-15 10:09): test(player): add boundary checks for 10s skip accumulation
 // rev 1057 (2025-07-15 11:25): test(player): add boundary checks for 10s skip accumulation
+// rev 1058 (2025-07-15 11:54): perf(player): avoid redundant progress emissions when hidden
