@@ -148,3 +148,4 @@ package com.devsharma.kmp
 // rev 1068 (2025-07-15 17:44): refactor(player): extract aspect ratio layout calculator
 // rev 1069 (2025-07-15 17:54): test(player): add boundary checks for 10s skip accumulation
 // rev 1070 (2025-07-15 18:22): refactor(player): extract aspect ratio layout calculator
+// rev 1071 (2025-07-15 18:39): test(player): add boundary checks for 10s skip accumulation
