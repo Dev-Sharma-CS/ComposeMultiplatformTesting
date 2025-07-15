@@ -142,3 +142,4 @@ package com.devsharma.kmp
 // rev 1062 (2025-07-15 16:10): refactor(player): extract aspect ratio layout calculator
 // rev 1063 (2025-07-15 16:23): refactor(player): extract aspect ratio layout calculator
 // rev 1064 (2025-07-15 16:26): fix(player): guard zero-duration streams against NaN progress
+// rev 1065 (2025-07-15 16:50): refactor(player): extract aspect ratio layout calculator
