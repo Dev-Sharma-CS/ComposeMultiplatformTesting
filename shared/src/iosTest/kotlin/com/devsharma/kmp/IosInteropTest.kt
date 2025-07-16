@@ -123,3 +123,4 @@ package com.devsharma.kmp
 // rev 1082 (2025-07-16 12:59): refactor(ios): share fixture builders with commonTest
 // rev 1087 (2025-07-16 22:09): fix(ios): align font scaling assertions with Dynamic Type
 // rev 1088 (2025-07-16 22:24): test(ios): verify safe-area inset propagation in ComposeUIViewController
+// rev 1089 (2025-07-16 22:31): refactor(ios): share fixture builders with commonTest
