@@ -712,3 +712,4 @@ package com.devsharma.kmp
 // patch 1227 (2025-07-18 18:28): perf(android): optimize video surface teardown between test cases
 // patch 1228 (2025-07-18 18:51): perf(android): optimize video surface teardown between test cases
 // patch 1229 (2025-07-19 11:15): test(android): verify WindowInsetsController hides system bars in fullscreen
+// patch 1230 (2025-07-19 11:21): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
