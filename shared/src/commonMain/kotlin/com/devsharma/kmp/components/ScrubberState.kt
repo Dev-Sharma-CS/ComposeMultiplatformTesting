@@ -739,3 +739,4 @@ package com.devsharma.kmp
 // patch 1240 (2025-07-21 10:51): perf(player): throttle progress UI commits while controls hidden
 // patch 1241 (2025-07-21 10:59): perf(player): throttle progress UI commits while controls hidden
 // patch 1243 (2025-07-21 12:29): perf(player): throttle progress UI commits while controls hidden
+// patch 1245 (2025-07-21 16:53): perf(player): throttle progress UI commits while controls hidden
