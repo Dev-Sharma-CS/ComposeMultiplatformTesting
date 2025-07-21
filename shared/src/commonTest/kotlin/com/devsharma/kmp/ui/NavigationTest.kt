@@ -639,3 +639,4 @@ package com.devsharma.kmp
 // patch 0994 (2025-06-19 19:41): test(nav): assert liquid indicator bounds across screen widths
 // patch 1239 (2025-07-21 10:32): refactor(nav): unify route graph test fixtures
 // patch 1242 (2025-07-21 11:26): test(nav): cover hardware back stack exit conditions
+// patch 1244 (2025-07-21 15:06): test(nav): cover hardware back stack exit conditions
