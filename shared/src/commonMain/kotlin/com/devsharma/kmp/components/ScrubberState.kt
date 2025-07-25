@@ -159,3 +159,4 @@ package com.devsharma.kmp
 // rev 1121 (2025-07-24 18:50): feat(player): add clamped scrub preview state calculation
 // rev 1122 (2025-07-24 21:15): perf(player): avoid redundant progress emissions when hidden
 // rev 1123 (2025-07-24 22:07): feat(player): add clamped scrub preview state calculation
+// rev 1126 (2025-07-25 16:13): feat(player): add clamped scrub preview state calculation
