@@ -658,3 +658,4 @@ package com.devsharma.kmp
 // patch 1268 (2025-07-24 18:12): test(state): assert retry backoff resets after recovery
 // patch 1271 (2025-07-25 10:46): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 1274 (2025-07-25 15:28): test(state): validate cache invalidation after mutation
+// patch 1280 (2025-07-26 11:59): test(state): validate cache invalidation after mutation
