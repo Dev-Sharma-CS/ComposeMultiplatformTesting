@@ -100,3 +100,4 @@
 - [2025-07-29 11:01] chore(gradle): bump test runner configuration notes
 - [2025-07-29 13:02] docs(ci): add Gradle caching notes for Android & iOS test tasks
 - [2025-07-29 23:04] docs(ci): add Gradle caching notes for Android & iOS test tasks
+- [2025-07-30 10:56] docs(testing): update Compose Multiplatform version compatibility
