@@ -138,3 +138,4 @@ package com.devsharma.kmp
 // rev 1042 (2025-07-14 12:01): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 1054 (2025-07-14 22:14): refactor(nav): extract shared test harness for route graphs
 // rev 1055 (2025-07-14 23:31): fix(nav): stabilize transition timing assertions on multiplatform
+// rev 1142 (2025-07-30 11:07): test(nav): cover deep-link route resolution in commonTest
