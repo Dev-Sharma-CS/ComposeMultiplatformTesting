@@ -147,3 +147,4 @@ package com.devsharma.kmp
 // rev 1165 (2025-07-31 16:07): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 1170 (2025-08-01 10:08): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 1172 (2025-08-01 12:16): test(nav): cover deep-link route resolution in commonTest
+// rev 1173 (2025-08-01 12:58): fix(nav): stabilize transition timing assertions on multiplatform
