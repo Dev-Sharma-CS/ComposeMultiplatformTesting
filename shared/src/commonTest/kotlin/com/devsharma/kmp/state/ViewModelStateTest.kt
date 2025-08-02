@@ -178,3 +178,4 @@ package com.devsharma.kmp
 // rev 1162 (2025-07-31 15:29): feat(state): add reusable Turbine flow assertion helpers
 // rev 1163 (2025-07-31 15:35): refactor(state): simplify mock repository fixtures
 // rev 1168 (2025-07-31 18:45): test(state): verify StateFlow debounce under rapid user input
+// rev 1184 (2025-08-02 11:24): refactor(state): simplify mock repository fixtures
