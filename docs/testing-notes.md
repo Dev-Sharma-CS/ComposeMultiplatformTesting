@@ -112,3 +112,4 @@
 - [2025-07-30 22:01] docs(testing): update Compose Multiplatform version compatibility
 - [2025-07-30 22:52] docs(testing): update Compose Multiplatform version compatibility
 - [2025-08-02 11:15] docs(testing): update Compose Multiplatform version compatibility
+- [2025-08-02 11:21] docs(testing): update Compose Multiplatform version compatibility
