@@ -667,3 +667,4 @@ package com.devsharma.kmp
 // patch 1291 (2025-07-28 23:00): test(state): assert retry backoff resets after recovery
 // patch 1308 (2025-08-07 09:56): test(state): assert retry backoff resets after recovery
 // patch 1309 (2025-08-07 10:13): test(state): assert retry backoff resets after recovery
+// patch 1310 (2025-08-07 10:22): test(state): assert retry backoff resets after recovery
