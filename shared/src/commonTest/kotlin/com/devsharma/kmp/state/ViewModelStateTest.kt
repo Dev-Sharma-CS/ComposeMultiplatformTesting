@@ -669,3 +669,4 @@ package com.devsharma.kmp
 // patch 1309 (2025-08-07 10:13): test(state): assert retry backoff resets after recovery
 // patch 1310 (2025-08-07 10:22): test(state): assert retry backoff resets after recovery
 // patch 1311 (2025-08-07 11:40): test(state): validate cache invalidation after mutation
+// patch 1312 (2025-08-07 16:59): refactor(state): simplify pagination cursor assertions
