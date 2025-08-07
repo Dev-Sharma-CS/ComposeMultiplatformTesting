@@ -172,3 +172,4 @@ package com.devsharma.kmp
 // rev 1196 (2025-08-04 18:39): perf(player): avoid redundant progress emissions when hidden
 // rev 1200 (2025-08-04 22:30): perf(player): avoid redundant progress emissions when hidden
 // rev 1201 (2025-08-04 22:33): perf(player): avoid redundant progress emissions when hidden
+// rev 1238 (2025-08-07 16:54): fix(player): guard zero-duration streams against NaN progress
