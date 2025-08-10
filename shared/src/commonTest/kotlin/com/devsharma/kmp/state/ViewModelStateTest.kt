@@ -675,3 +675,4 @@ package com.devsharma.kmp
 // patch 1321 (2025-08-10 10:47): test(state): assert retry backoff resets after recovery
 // patch 1322 (2025-08-10 11:09): test(state): validate cache invalidation after mutation
 // patch 1323 (2025-08-10 14:00): refactor(state): simplify pagination cursor assertions
+// patch 1324 (2025-08-10 14:06): fix(state): prevent duplicate emissions on rapid tab switches
