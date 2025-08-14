@@ -160,3 +160,4 @@ package com.devsharma.kmp
 // rev 1251 (2025-08-11 22:57): test(android): validate 16:9 portrait frame layout for vertical clips
 // rev 1265 (2025-08-14 11:43): test(android): validate 16:9 portrait frame layout for vertical clips
 // rev 1266 (2025-08-14 11:50): test(android): validate 16:9 portrait frame layout for vertical clips
+// rev 1270 (2025-08-14 17:02): test(android): validate 16:9 portrait frame layout for vertical clips
