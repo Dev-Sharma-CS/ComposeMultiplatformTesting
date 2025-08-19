@@ -725,3 +725,4 @@ package com.devsharma.kmp
 // patch 1359 (2025-08-19 13:23): test(list): cover empty-to-populated state transitions
 // patch 1361 (2025-08-19 15:28): refactor(list): extract reusable list scroll helper
 // patch 1362 (2025-08-19 16:08): refactor(list): extract reusable list scroll helper
+// patch 1363 (2025-08-19 17:55): refactor(list): extract reusable list scroll helper
