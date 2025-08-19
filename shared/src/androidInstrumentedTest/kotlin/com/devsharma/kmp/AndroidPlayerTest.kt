@@ -730,3 +730,4 @@ package com.devsharma.kmp
 // patch 1355 (2025-08-18 13:14): fix(android): ensure system nav restores cleanly on activity pause
 // patch 1357 (2025-08-19 10:34): perf(android): optimize video surface teardown between test cases
 // patch 1360 (2025-08-19 15:09): perf(android): optimize video surface teardown between test cases
+// patch 1364 (2025-08-19 19:08): fix(android): ensure system nav restores cleanly on activity pause
