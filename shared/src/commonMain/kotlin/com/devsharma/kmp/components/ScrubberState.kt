@@ -760,3 +760,4 @@ package com.devsharma.kmp
 // patch 1334 (2025-08-11 12:14): feat(player): support smooth scrub preview clamping at edges
 // patch 1337 (2025-08-11 18:32): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 1369 (2025-08-22 13:27): feat(player): support smooth scrub preview clamping at edges
+// patch 1370 (2025-08-22 15:14): test(player): verify sequential 10s skip bounds at clip edges
