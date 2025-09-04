@@ -167,3 +167,4 @@ package com.devsharma.kmp
 // rev 1404 (2025-09-04 12:55): refactor(nav): extract shared test harness for route graphs
 // rev 1405 (2025-09-04 15:26): refactor(nav): extract shared test harness for route graphs
 // rev 1406 (2025-09-04 16:52): refactor(nav): extract shared test harness for route graphs
+// rev 1407 (2025-09-04 21:25): fix(nav): stabilize transition timing assertions on multiplatform
