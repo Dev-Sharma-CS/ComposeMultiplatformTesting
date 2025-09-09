@@ -695,3 +695,4 @@ package com.devsharma.kmp
 // patch 1454 (2025-09-09 16:28): test(state): assert retry backoff resets after recovery
 // patch 1455 (2025-09-09 17:13): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 1456 (2025-09-09 18:21): refactor(state): simplify pagination cursor assertions
+// patch 1457 (2025-09-09 19:08): test(state): assert retry backoff resets after recovery
