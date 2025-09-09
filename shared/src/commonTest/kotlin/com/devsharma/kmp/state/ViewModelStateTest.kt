@@ -692,3 +692,4 @@ package com.devsharma.kmp
 // patch 1451 (2025-09-09 11:48): test(state): validate cache invalidation after mutation
 // patch 1452 (2025-09-09 11:54): feat(state): add coroutine test dispatcher rule for KMP
 // patch 1453 (2025-09-09 12:48): refactor(state): simplify pagination cursor assertions
+// patch 1454 (2025-09-09 16:28): test(state): assert retry backoff resets after recovery
