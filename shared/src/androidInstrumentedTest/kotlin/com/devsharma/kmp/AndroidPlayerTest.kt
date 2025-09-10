@@ -740,3 +740,4 @@ package com.devsharma.kmp
 // patch 1470 (2025-09-10 17:12): test(android): verify WindowInsetsController hides system bars in fullscreen
 // patch 1471 (2025-09-10 17:58): test(android): verify WindowInsetsController hides system bars in fullscreen
 // patch 1472 (2025-09-10 21:11): perf(android): optimize video surface teardown between test cases
+// patch 1473 (2025-09-10 22:04): test(android): verify slim scrubber drag precision and preview chip
