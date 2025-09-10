@@ -739,3 +739,4 @@ package com.devsharma.kmp
 // patch 1469 (2025-09-10 15:54): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
 // patch 1470 (2025-09-10 17:12): test(android): verify WindowInsetsController hides system bars in fullscreen
 // patch 1471 (2025-09-10 17:58): test(android): verify WindowInsetsController hides system bars in fullscreen
+// patch 1472 (2025-09-10 21:11): perf(android): optimize video surface teardown between test cases
