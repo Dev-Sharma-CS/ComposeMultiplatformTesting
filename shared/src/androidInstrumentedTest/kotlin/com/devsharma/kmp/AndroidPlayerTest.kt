@@ -175,3 +175,4 @@ package com.devsharma.kmp
 // rev 1460 (2025-09-15 12:15): test(android): validate 16:9 portrait frame layout for vertical clips
 // rev 1462 (2025-09-15 13:08): test(android): validate 16:9 portrait frame layout for vertical clips
 // rev 1464 (2025-09-15 16:43): perf(android): reduce test rule teardown latency
+// rev 1467 (2025-09-15 18:14): perf(android): reduce test rule teardown latency
