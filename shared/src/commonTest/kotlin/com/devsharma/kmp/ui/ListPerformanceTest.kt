@@ -734,3 +734,4 @@ package com.devsharma.kmp
 // patch 1391 (2025-08-26 14:54): fix(list): adjust viewport padding checks on compact screens
 // patch 1392 (2025-08-26 19:19): fix(list): adjust viewport padding checks on compact screens
 // patch 1415 (2025-08-30 17:58): fix(list): adjust viewport padding checks on compact screens
+// patch 1509 (2025-09-17 17:39): test(list): cover empty-to-populated state transitions
