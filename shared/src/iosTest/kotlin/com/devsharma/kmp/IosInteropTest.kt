@@ -847,3 +847,4 @@ package com.devsharma.kmp
 // patch 1561 (2025-09-26 15:31): test(ios): validate safe-area inset updates on rotation
 // patch 1563 (2025-09-26 16:44): fix(ios): align gesture recognizer priority with swipe-back
 // patch 1564 (2025-09-26 18:19): test(ios): check foreground resume playback state consistency
+// patch 1565 (2025-09-26 18:36): refactor(ios): extract shared accessibility assertion helpers
