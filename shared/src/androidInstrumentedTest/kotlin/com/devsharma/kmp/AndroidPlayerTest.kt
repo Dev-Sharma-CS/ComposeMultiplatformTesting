@@ -183,3 +183,4 @@ package com.devsharma.kmp
 // rev 1534 (2025-09-28 11:01): test(android): validate 16:9 portrait frame layout for vertical clips
 // rev 1535 (2025-09-28 11:09): test(android): verify hardware back exits fullscreen before route pop
 // rev 1536 (2025-09-28 13:33): test(android): verify hardware back exits fullscreen before route pop
+// rev 1537 (2025-09-28 19:24): test(android): validate 16:9 portrait frame layout for vertical clips
