@@ -163,3 +163,4 @@ package com.devsharma.kmp
 // rev 1532 (2025-09-25 18:38): refactor(theme): consolidate typography roles for KMP targets
 // rev 1533 (2025-09-25 19:14): refactor(theme): consolidate typography roles for KMP targets
 // rev 1571 (2025-10-01 10:23): refactor(theme): consolidate typography roles for KMP targets
+// rev 1572 (2025-10-01 11:09): refactor(theme): consolidate typography roles for KMP targets
