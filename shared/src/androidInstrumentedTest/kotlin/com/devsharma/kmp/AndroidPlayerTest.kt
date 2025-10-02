@@ -190,3 +190,4 @@ package com.devsharma.kmp
 // rev 1592 (2025-10-02 13:07): test(android): verify immersive fullscreen insets hide system bars
 // rev 1593 (2025-10-02 15:10): fix(android): wait for Compose idle before asserting seek bar drag
 // rev 1597 (2025-10-02 17:23): test(android): validate 16:9 portrait frame layout for vertical clips
+// rev 1598 (2025-10-02 18:33): perf(android): reduce test rule teardown latency
