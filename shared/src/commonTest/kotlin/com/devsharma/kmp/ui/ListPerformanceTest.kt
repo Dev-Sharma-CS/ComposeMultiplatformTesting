@@ -739,3 +739,4 @@ package com.devsharma.kmp
 // patch 1554 (2025-09-23 22:06): perf(list): measure frame stability during fast LazyColumn fling
 // patch 1583 (2025-10-03 18:11): test(list): cover empty-to-populated state transitions
 // patch 1585 (2025-10-03 21:16): perf(list): measure frame stability during fast LazyColumn fling
+// patch 1586 (2025-10-03 22:44): fix(list): adjust viewport padding checks on compact screens
