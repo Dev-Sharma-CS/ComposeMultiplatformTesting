@@ -206,3 +206,4 @@ package com.devsharma.kmp
 // rev 1665 (2025-10-09 16:46): perf(android): reduce test rule teardown latency
 // rev 1669 (2025-10-09 18:32): test(android): verify hardware back exits fullscreen before route pop
 // rev 1670 (2025-10-09 19:14): test(android): verify hardware back exits fullscreen before route pop
+// rev 1672 (2025-10-09 22:28): fix(android): wait for Compose idle before asserting seek bar drag
