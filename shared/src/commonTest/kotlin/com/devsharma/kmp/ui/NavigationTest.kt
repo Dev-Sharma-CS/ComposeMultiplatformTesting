@@ -185,3 +185,4 @@ package com.devsharma.kmp
 // rev 1673 (2025-10-10 10:39): test(nav): assert bottom bar selection indicator bounds
 // rev 1674 (2025-10-10 11:00): test(nav): assert bottom bar selection indicator bounds
 // rev 1675 (2025-10-10 12:40): fix(nav): stabilize transition timing assertions on multiplatform
+// rev 1676 (2025-10-10 14:56): fix(nav): stabilize transition timing assertions on multiplatform
