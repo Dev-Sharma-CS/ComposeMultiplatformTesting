@@ -152,3 +152,4 @@
 - [2025-10-13 10:46] docs(ci): add Gradle caching notes for Android & iOS test tasks
 - [2025-10-13 11:13] docs(testing): update Compose Multiplatform version compatibility
 - [2025-10-13 11:17] docs(ci): add Gradle caching notes for Android & iOS test tasks
+- [2025-10-13 13:18] docs(testing): update Compose Multiplatform version compatibility
