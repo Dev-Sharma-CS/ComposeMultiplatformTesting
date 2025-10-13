@@ -193,3 +193,4 @@ package com.devsharma.kmp
 // rev 1681 (2025-10-10 22:10): test(nav): cover deep-link route resolution in commonTest
 // rev 1682 (2025-10-10 22:15): test(nav): cover deep-link route resolution in commonTest
 // rev 1683 (2025-10-10 22:57): test(nav): assert bottom bar selection indicator bounds
+// rev 1685 (2025-10-13 10:54): test(nav): verify back-stack state restoration across tabs
