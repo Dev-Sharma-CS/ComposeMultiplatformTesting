@@ -204,3 +204,4 @@ package com.devsharma.kmp
 // rev 1736 (2025-10-16 15:15): test(ios): add lifecycle foreground/background state tests
 // rev 1737 (2025-10-16 16:28): refactor(ios): share fixture builders with commonTest
 // rev 1738 (2025-10-16 21:05): fix(ios): align font scaling assertions with Dynamic Type
+// rev 1739 (2025-10-16 22:04): test(ios): validate swipe-back gesture state persistence
