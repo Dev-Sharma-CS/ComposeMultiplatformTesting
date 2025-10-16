@@ -201,3 +201,4 @@ package com.devsharma.kmp
 // rev 1733 (2025-10-16 12:17): fix(ios): align font scaling assertions with Dynamic Type
 // rev 1734 (2025-10-16 12:22): test(ios): verify safe-area inset propagation in ComposeUIViewController
 // rev 1735 (2025-10-16 12:42): test(ios): validate swipe-back gesture state persistence
+// rev 1736 (2025-10-16 15:15): test(ios): add lifecycle foreground/background state tests
