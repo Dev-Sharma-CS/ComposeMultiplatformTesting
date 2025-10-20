@@ -696,3 +696,4 @@ package com.devsharma.kmp
 // patch 1615 (2025-10-20 17:02): test(nav): cover hardware back stack exit conditions
 // patch 1616 (2025-10-20 19:43): test(nav): verify nested tab restoration after process death
 // patch 1617 (2025-10-20 22:13): refactor(nav): unify route graph test fixtures
+// patch 1618 (2025-10-20 22:18): refactor(nav): unify route graph test fixtures
