@@ -719,3 +719,4 @@ package com.devsharma.kmp
 // patch 1631 (2025-10-21 22:28): test(state): assert retry backoff resets after recovery
 // patch 1632 (2025-10-21 22:32): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 1633 (2025-10-21 23:07): fix(state): prevent duplicate emissions on rapid tab switches
+// patch 1634 (2025-10-21 23:30): test(state): validate cache invalidation after mutation
