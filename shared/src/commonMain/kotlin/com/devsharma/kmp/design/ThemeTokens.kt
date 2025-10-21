@@ -200,3 +200,4 @@ package com.devsharma.kmp
 // rev 1707 (2025-10-14 12:35): fix(theme): align spacing scale on compact screen widths
 // rev 1708 (2025-10-14 12:43): refactor(theme): consolidate typography roles for KMP targets
 // rev 1710 (2025-10-14 14:32): fix(theme): align spacing scale on compact screen widths
+// rev 1753 (2025-10-21 11:01): feat(theme): refine dark mode surface contrast tokens
