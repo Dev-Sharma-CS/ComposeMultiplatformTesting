@@ -273,3 +273,4 @@ package com.devsharma.kmp
 // rev 1762 (2025-10-22 13:17): feat(state): add reusable Turbine flow assertion helpers
 // rev 1763 (2025-10-22 15:35): test(state): cover pagination edge cases on empty last page
 // rev 1764 (2025-10-22 17:35): feat(state): add reusable Turbine flow assertion helpers
+// rev 1765 (2025-10-22 18:28): feat(state): add reusable Turbine flow assertion helpers
