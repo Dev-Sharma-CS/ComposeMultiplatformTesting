@@ -708,3 +708,4 @@ package com.devsharma.kmp
 // patch 1658 (2025-10-23 21:15): test(nav): cover hardware back stack exit conditions
 // patch 1659 (2025-10-23 21:28): fix(nav): stabilize deep-link cold-start route assertions
 // patch 1660 (2025-10-23 21:35): fix(nav): stabilize deep-link cold-start route assertions
+// patch 1661 (2025-10-23 22:18): fix(nav): stabilize deep-link cold-start route assertions
