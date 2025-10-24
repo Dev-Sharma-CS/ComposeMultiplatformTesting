@@ -643,3 +643,4 @@
 - [2025-10-24 12:55] docs(arch): document shared media layout invariants
 - [2025-10-24 13:03] chore(gradle): refine test parallelism configuration notes
 - [2025-10-24 13:14] docs(testing): expand multiplatform UI benchmark checklist
+- [2025-10-24 15:17] docs(ci): document offline Gradle Kotlin verification steps
