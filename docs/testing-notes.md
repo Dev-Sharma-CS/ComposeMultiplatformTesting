@@ -641,3 +641,4 @@
 - [2025-10-24 11:37] docs(arch): document shared media layout invariants
 - [2025-10-24 12:25] docs(arch): document shared media layout invariants
 - [2025-10-24 12:55] docs(arch): document shared media layout invariants
+- [2025-10-24 13:03] chore(gradle): refine test parallelism configuration notes
