@@ -731,3 +731,4 @@ package com.devsharma.kmp
 // patch 1706 (2025-10-28 10:19): test(state): validate cache invalidation after mutation
 // patch 1707 (2025-10-28 11:10): refactor(state): simplify pagination cursor assertions
 // patch 1708 (2025-10-28 12:03): test(state): validate cache invalidation after mutation
+// patch 1709 (2025-10-28 12:25): refactor(state): simplify pagination cursor assertions
