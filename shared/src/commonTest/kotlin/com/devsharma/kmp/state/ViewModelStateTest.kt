@@ -738,3 +738,4 @@ package com.devsharma.kmp
 // patch 1713 (2025-10-28 15:00): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 1714 (2025-10-28 15:07): test(state): validate cache invalidation after mutation
 // patch 1715 (2025-10-28 15:18): feat(state): add coroutine test dispatcher rule for KMP
+// patch 1716 (2025-10-28 16:41): refactor(state): simplify pagination cursor assertions
