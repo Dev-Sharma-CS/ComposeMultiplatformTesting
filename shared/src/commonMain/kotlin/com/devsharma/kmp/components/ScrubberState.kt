@@ -813,3 +813,4 @@ package com.devsharma.kmp
 // patch 1742 (2025-10-30 15:35): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 1746 (2025-10-30 21:05): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 1748 (2025-10-31 09:58): refactor(player): separate aspect ratio lock from fullscreen sizing
+// patch 1750 (2025-10-31 10:21): test(player): verify sequential 10s skip bounds at clip edges
