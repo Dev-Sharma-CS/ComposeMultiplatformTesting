@@ -812,3 +812,4 @@ package com.devsharma.kmp
 // patch 1607 (2025-10-19 13:18): perf(player): throttle progress UI commits while controls hidden
 // patch 1742 (2025-10-30 15:35): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 1746 (2025-10-30 21:05): refactor(player): separate aspect ratio lock from fullscreen sizing
+// patch 1748 (2025-10-31 09:58): refactor(player): separate aspect ratio lock from fullscreen sizing
