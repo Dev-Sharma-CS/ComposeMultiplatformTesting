@@ -779,3 +779,4 @@ package com.devsharma.kmp
 // patch 1779 (2025-11-04 12:34): test(state): assert retry backoff resets after recovery
 // patch 1780 (2025-11-04 13:20): refactor(state): simplify pagination cursor assertions
 // patch 1781 (2025-11-04 14:56): fix(state): prevent duplicate emissions on rapid tab switches
+// patch 1782 (2025-11-04 15:23): test(state): validate cache invalidation after mutation
