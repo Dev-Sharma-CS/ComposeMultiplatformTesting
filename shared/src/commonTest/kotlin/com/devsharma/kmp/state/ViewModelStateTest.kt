@@ -783,3 +783,4 @@ package com.devsharma.kmp
 // patch 1783 (2025-11-04 15:37): feat(state): add coroutine test dispatcher rule for KMP
 // patch 1784 (2025-11-04 18:18): feat(state): add coroutine test dispatcher rule for KMP
 // patch 1785 (2025-11-04 21:06): test(state): validate cache invalidation after mutation
+// patch 1786 (2025-11-04 21:37): feat(state): add coroutine test dispatcher rule for KMP
