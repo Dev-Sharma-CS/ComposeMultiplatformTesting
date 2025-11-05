@@ -216,3 +216,4 @@ package com.devsharma.kmp
 // rev 1774 (2025-10-24 21:00): feat(theme): refine dark mode surface contrast tokens
 // rev 1775 (2025-10-24 21:18): fix(theme): ensure AA contrast ratio on secondary labels
 // rev 1807 (2025-11-05 12:26): fix(theme): align spacing scale on compact screen widths
+// rev 1808 (2025-11-05 16:45): refactor(theme): consolidate typography roles for KMP targets
