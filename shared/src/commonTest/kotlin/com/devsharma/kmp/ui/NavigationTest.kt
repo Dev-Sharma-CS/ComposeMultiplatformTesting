@@ -733,3 +733,4 @@ package com.devsharma.kmp
 // patch 1818 (2025-11-07 11:32): fix(nav): stabilize deep-link cold-start route assertions
 // patch 1825 (2025-11-07 21:22): fix(nav): stabilize deep-link cold-start route assertions
 // patch 1826 (2025-11-07 22:16): test(nav): verify nested tab restoration after process death
+// patch 1828 (2025-11-08 11:18): test(nav): verify nested tab restoration after process death
