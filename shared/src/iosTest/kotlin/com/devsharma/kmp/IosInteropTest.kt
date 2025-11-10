@@ -861,3 +861,4 @@ package com.devsharma.kmp
 // patch 1838 (2025-11-09 17:01): test(ios): validate safe-area inset updates on rotation
 // patch 1840 (2025-11-09 18:25): refactor(ios): extract shared accessibility assertion helpers
 // patch 1844 (2025-11-10 10:57): test(ios): validate safe-area inset updates on rotation
+// patch 1845 (2025-11-10 11:20): test(ios): validate safe-area inset updates on rotation
