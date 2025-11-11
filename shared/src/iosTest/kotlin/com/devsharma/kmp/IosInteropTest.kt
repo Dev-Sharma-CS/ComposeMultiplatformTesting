@@ -222,3 +222,4 @@ package com.devsharma.kmp
 // rev 1821 (2025-11-11 11:45): fix(ios): align font scaling assertions with Dynamic Type
 // rev 1822 (2025-11-11 13:19): test(ios): verify safe-area inset propagation in ComposeUIViewController
 // rev 1823 (2025-11-11 14:41): fix(ios): align font scaling assertions with Dynamic Type
+// rev 1824 (2025-11-11 18:10): fix(ios): align font scaling assertions with Dynamic Type
