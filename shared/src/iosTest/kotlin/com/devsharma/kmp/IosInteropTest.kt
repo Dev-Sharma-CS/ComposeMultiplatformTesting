@@ -219,3 +219,4 @@ package com.devsharma.kmp
 // rev 1801 (2025-11-03 17:06): refactor(ios): share fixture builders with commonTest
 // rev 1819 (2025-11-11 10:20): refactor(ios): share fixture builders with commonTest
 // rev 1820 (2025-11-11 10:29): test(ios): validate swipe-back gesture state persistence
+// rev 1821 (2025-11-11 11:45): fix(ios): align font scaling assertions with Dynamic Type
