@@ -211,3 +211,4 @@ package com.devsharma.kmp
 // rev 1826 (2025-11-12 11:42): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 1827 (2025-11-12 11:53): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 1828 (2025-11-12 12:12): test(nav): cover deep-link route resolution in commonTest
+// rev 1829 (2025-11-12 12:26): test(nav): verify back-stack state restoration across tabs
