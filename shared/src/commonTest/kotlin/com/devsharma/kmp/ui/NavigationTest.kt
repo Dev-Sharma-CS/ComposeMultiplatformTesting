@@ -214,3 +214,4 @@ package com.devsharma.kmp
 // rev 1829 (2025-11-12 12:26): test(nav): verify back-stack state restoration across tabs
 // rev 1830 (2025-11-12 12:51): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 1831 (2025-11-12 13:06): test(nav): cover deep-link route resolution in commonTest
+// rev 1832 (2025-11-12 15:20): test(nav): verify back-stack state restoration across tabs
