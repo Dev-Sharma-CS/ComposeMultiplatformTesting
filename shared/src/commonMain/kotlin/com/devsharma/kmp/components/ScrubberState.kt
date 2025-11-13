@@ -830,3 +830,4 @@ package com.devsharma.kmp
 // patch 1868 (2025-11-13 10:06): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 1874 (2025-11-13 12:13): fix(player): handle NaN duration gracefully in timeline math
 // patch 1875 (2025-11-13 12:40): test(player): verify sequential 10s skip bounds at clip edges
+// patch 1877 (2025-11-13 15:54): feat(player): support smooth scrub preview clamping at edges
