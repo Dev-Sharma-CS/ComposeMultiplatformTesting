@@ -177,3 +177,4 @@
 - [2025-11-14 12:44] docs(arch): record snapshot testing conventions
 - [2025-11-14 22:29] docs(testing): document KMP headless UI test setup
 - [2025-11-17 15:29] docs(arch): record snapshot testing conventions
+- [2025-11-17 22:25] docs(arch): record snapshot testing conventions
