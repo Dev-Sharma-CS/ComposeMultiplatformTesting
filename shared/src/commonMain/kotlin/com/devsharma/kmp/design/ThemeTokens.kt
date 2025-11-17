@@ -754,3 +754,4 @@ package com.devsharma.kmp
 // patch 1887 (2025-11-14 18:57): feat(theme): add elevated surface and border contrast tokens
 // patch 1896 (2025-11-17 09:57): feat(theme): add tabular-nums typography helper for counters
 // patch 1897 (2025-11-17 13:04): feat(theme): add elevated surface and border contrast tokens
+// patch 1901 (2025-11-17 15:35): fix(theme): align splash backdrop token with native launch theme
