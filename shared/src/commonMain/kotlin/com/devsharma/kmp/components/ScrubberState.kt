@@ -226,3 +226,4 @@ package com.devsharma.kmp
 // rev 1778 (2025-10-28 18:42): feat(player): add clamped scrub preview state calculation
 // rev 1779 (2025-10-28 21:54): refactor(player): extract aspect ratio layout calculator
 // rev 1818 (2025-11-10 18:47): refactor(player): extract aspect ratio layout calculator
+// rev 1847 (2025-11-18 10:41): refactor(player): extract aspect ratio layout calculator
