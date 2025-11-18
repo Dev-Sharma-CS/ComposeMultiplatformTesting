@@ -227,3 +227,4 @@ package com.devsharma.kmp
 // rev 1779 (2025-10-28 21:54): refactor(player): extract aspect ratio layout calculator
 // rev 1818 (2025-11-10 18:47): refactor(player): extract aspect ratio layout calculator
 // rev 1847 (2025-11-18 10:41): refactor(player): extract aspect ratio layout calculator
+// rev 1849 (2025-11-18 11:16): refactor(player): extract aspect ratio layout calculator
