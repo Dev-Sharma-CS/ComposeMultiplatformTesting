@@ -278,3 +278,4 @@ package com.devsharma.kmp
 // rev 1783 (2025-10-29 11:54): feat(state): add reusable Turbine flow assertion helpers
 // rev 1786 (2025-10-29 15:20): refactor(state): simplify mock repository fixtures
 // rev 1805 (2025-11-05 12:03): fix(state): cancel stale coroutine scope in retry scenario test
+// rev 1857 (2025-11-20 11:42): fix(state): cancel stale coroutine scope in retry scenario test
