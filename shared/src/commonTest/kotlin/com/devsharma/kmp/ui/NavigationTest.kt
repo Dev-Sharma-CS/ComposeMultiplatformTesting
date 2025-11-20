@@ -742,3 +742,4 @@ package com.devsharma.kmp
 // patch 1914 (2025-11-18 22:07): test(nav): assert liquid indicator bounds across screen widths
 // patch 1929 (2025-11-20 10:22): test(nav): assert liquid indicator bounds across screen widths
 // patch 1931 (2025-11-20 12:14): test(nav): assert liquid indicator bounds across screen widths
+// patch 1934 (2025-11-20 15:12): refactor(nav): unify route graph test fixtures
