@@ -884,3 +884,4 @@ package com.devsharma.kmp
 // patch 1937 (2025-11-20 16:45): fix(ios): align gesture recognizer priority with swipe-back
 // patch 1938 (2025-11-20 18:03): test(ios): validate safe-area inset updates on rotation
 // patch 1948 (2025-11-22 12:45): fix(ios): align gesture recognizer priority with swipe-back
+// patch 1950 (2025-11-22 13:40): test(ios): validate safe-area inset updates on rotation
