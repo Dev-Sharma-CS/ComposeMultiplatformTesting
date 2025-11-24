@@ -222,3 +222,4 @@ package com.devsharma.kmp
 // rev 1837 (2025-11-13 14:52): refactor(nav): extract shared test harness for route graphs
 // rev 1858 (2025-11-20 16:00): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 1859 (2025-11-20 22:19): refactor(nav): extract shared test harness for route graphs
+// rev 1864 (2025-11-24 10:42): test(nav): assert bottom bar selection indicator bounds
