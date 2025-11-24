@@ -219,3 +219,4 @@ package com.devsharma.kmp
 // rev 1815 (2025-11-10 13:15): perf(android): reduce test rule teardown latency
 // rev 1816 (2025-11-10 15:31): fix(android): wait for Compose idle before asserting seek bar drag
 // rev 1817 (2025-11-10 15:55): test(android): validate 16:9 portrait frame layout for vertical clips
+// rev 1866 (2025-11-24 11:34): perf(android): reduce test rule teardown latency
