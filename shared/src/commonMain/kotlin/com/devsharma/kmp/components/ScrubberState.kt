@@ -842,3 +842,4 @@ package com.devsharma.kmp
 // patch 1970 (2025-11-25 10:28): fix(player): handle NaN duration gracefully in timeline math
 // patch 1971 (2025-11-25 11:10): test(player): verify sequential 10s skip bounds at clip edges
 // patch 1973 (2025-11-25 11:44): test(player): verify sequential 10s skip bounds at clip edges
+// patch 1974 (2025-11-25 12:47): feat(player): support smooth scrub preview clamping at edges
