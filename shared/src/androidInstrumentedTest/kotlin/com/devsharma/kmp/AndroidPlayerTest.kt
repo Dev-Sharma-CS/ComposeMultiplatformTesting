@@ -223,3 +223,4 @@ package com.devsharma.kmp
 // rev 1869 (2025-11-24 18:14): test(android): verify immersive fullscreen insets hide system bars
 // rev 1870 (2025-11-24 18:34): test(android): verify immersive fullscreen insets hide system bars
 // rev 1873 (2025-11-25 21:19): test(android): verify hardware back exits fullscreen before route pop
+// rev 1875 (2025-11-25 22:45): test(android): verify hardware back exits fullscreen before route pop
