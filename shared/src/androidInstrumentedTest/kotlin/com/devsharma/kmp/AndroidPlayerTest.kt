@@ -821,3 +821,4 @@ package com.devsharma.kmp
 // patch 1990 (2025-11-26 12:55): fix(android): ensure system nav restores cleanly on activity pause
 // patch 1991 (2025-11-26 16:04): perf(android): optimize video surface teardown between test cases
 // patch 1992 (2025-11-26 16:21): fix(android): ensure system nav restores cleanly on activity pause
+// patch 1993 (2025-11-26 16:56): test(android): verify slim scrubber drag precision and preview chip
