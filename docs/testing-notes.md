@@ -691,3 +691,4 @@
 - [2025-11-30 12:34] docs(arch): document shared media layout invariants
 - [2025-11-30 13:00] chore(gradle): refine test parallelism configuration notes
 - [2025-11-30 17:34] docs(testing): expand multiplatform UI benchmark checklist
+- [2025-11-30 20:24] docs(testing): expand multiplatform UI benchmark checklist
