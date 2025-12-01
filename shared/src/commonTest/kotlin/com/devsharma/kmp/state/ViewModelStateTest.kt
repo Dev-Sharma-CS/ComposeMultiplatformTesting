@@ -803,3 +803,4 @@ package com.devsharma.kmp
 // patch 2046 (2025-12-01 09:45): refactor(state): simplify pagination cursor assertions
 // patch 2048 (2025-12-01 11:31): refactor(state): simplify pagination cursor assertions
 // patch 2053 (2025-12-01 16:33): fix(state): prevent duplicate emissions on rapid tab switches
+// patch 2055 (2025-12-01 17:38): test(state): assert retry backoff resets after recovery
