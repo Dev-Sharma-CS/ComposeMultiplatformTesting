@@ -809,3 +809,4 @@ package com.devsharma.kmp
 // patch 2060 (2025-12-02 11:37): feat(state): add coroutine test dispatcher rule for KMP
 // patch 2062 (2025-12-02 12:03): test(state): assert retry backoff resets after recovery
 // patch 2064 (2025-12-02 12:20): fix(state): prevent duplicate emissions on rapid tab switches
+// patch 2066 (2025-12-02 13:09): feat(state): add coroutine test dispatcher rule for KMP
