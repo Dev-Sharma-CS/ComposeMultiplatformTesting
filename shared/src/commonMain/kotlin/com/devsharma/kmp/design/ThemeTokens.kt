@@ -783,3 +783,4 @@ package com.devsharma.kmp
 // patch 2077 (2025-12-03 10:35): fix(theme): align splash backdrop token with native launch theme
 // patch 2078 (2025-12-03 10:44): fix(theme): tighten card elevation shadow values across targets
 // patch 2082 (2025-12-03 14:37): refactor(theme): group semantic status colors for dark mode
+// patch 2083 (2025-12-03 14:58): feat(theme): add tabular-nums typography helper for counters
