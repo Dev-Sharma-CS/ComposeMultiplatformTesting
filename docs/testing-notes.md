@@ -693,3 +693,4 @@
 - [2025-11-30 17:34] docs(testing): expand multiplatform UI benchmark checklist
 - [2025-11-30 20:24] docs(testing): expand multiplatform UI benchmark checklist
 - [2025-11-30 22:41] docs(testing): expand multiplatform UI benchmark checklist
+- [2025-12-04 10:21] docs(arch): document shared media layout invariants
