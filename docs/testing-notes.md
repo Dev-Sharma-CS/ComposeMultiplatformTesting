@@ -699,3 +699,4 @@
 - [2025-12-04 12:35] docs(ci): document offline Gradle Kotlin verification steps
 - [2025-12-04 12:41] docs(ci): document offline Gradle Kotlin verification steps
 - [2025-12-04 18:46] docs(arch): document shared media layout invariants
+- [2025-12-04 21:37] docs(ci): document offline Gradle Kotlin verification steps
