@@ -701,3 +701,4 @@
 - [2025-12-04 18:46] docs(arch): document shared media layout invariants
 - [2025-12-04 21:37] docs(ci): document offline Gradle Kotlin verification steps
 - [2025-12-04 22:13] docs(ci): document offline Gradle Kotlin verification steps
+- [2025-12-04 22:23] docs(testing): add accessibility & dark mode test matrix
