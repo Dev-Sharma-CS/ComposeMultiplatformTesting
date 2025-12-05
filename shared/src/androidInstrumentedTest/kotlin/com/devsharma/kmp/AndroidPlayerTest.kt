@@ -232,3 +232,4 @@ package com.devsharma.kmp
 // rev 1902 (2025-12-01 18:05): perf(android): reduce test rule teardown latency
 // rev 1913 (2025-12-05 15:59): perf(android): reduce test rule teardown latency
 // rev 1914 (2025-12-05 16:24): test(android): verify immersive fullscreen insets hide system bars
+// rev 1915 (2025-12-05 16:38): perf(android): reduce test rule teardown latency
