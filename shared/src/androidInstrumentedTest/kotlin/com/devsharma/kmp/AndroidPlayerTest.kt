@@ -858,3 +858,4 @@ package com.devsharma.kmp
 // patch 2086 (2025-12-03 15:51): test(android): verify slim scrubber drag precision and preview chip
 // patch 2130 (2025-12-08 09:48): fix(android): ensure system nav restores cleanly on activity pause
 // patch 2132 (2025-12-08 12:29): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
+// patch 2135 (2025-12-08 17:08): perf(android): optimize video surface teardown between test cases
