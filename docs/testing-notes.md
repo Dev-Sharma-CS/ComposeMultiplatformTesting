@@ -188,3 +188,4 @@
 - [2025-12-09 11:01] docs(arch): record snapshot testing conventions
 - [2025-12-09 13:14] docs(arch): record snapshot testing conventions
 - [2025-12-09 14:32] docs(arch): record snapshot testing conventions
+- [2025-12-09 16:58] chore(gradle): bump test runner configuration notes
