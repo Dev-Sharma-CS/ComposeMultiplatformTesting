@@ -889,3 +889,4 @@ package com.devsharma.kmp
 // patch 2140 (2025-12-09 10:45): test(ios): check foreground resume playback state consistency
 // patch 2141 (2025-12-09 11:35): test(ios): check foreground resume playback state consistency
 // patch 2142 (2025-12-09 12:46): test(ios): check foreground resume playback state consistency
+// patch 2144 (2025-12-09 15:27): fix(ios): align gesture recognizer priority with swipe-back
