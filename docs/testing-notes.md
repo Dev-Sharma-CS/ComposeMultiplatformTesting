@@ -197,3 +197,4 @@
 - [2025-12-10 12:46] docs(testing): update Compose Multiplatform version compatibility
 - [2025-12-10 16:33] chore(gradle): bump test runner configuration notes
 - [2025-12-10 23:28] docs(ci): add Gradle caching notes for Android & iOS test tasks
+- [2025-12-10 23:38] docs(arch): record snapshot testing conventions
