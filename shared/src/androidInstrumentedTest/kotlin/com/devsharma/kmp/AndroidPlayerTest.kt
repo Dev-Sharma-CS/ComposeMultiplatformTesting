@@ -868,3 +868,4 @@ package com.devsharma.kmp
 // patch 2162 (2025-12-11 10:30): test(android): verify slim scrubber drag precision and preview chip
 // patch 2163 (2025-12-11 16:17): test(android): verify slim scrubber drag precision and preview chip
 // patch 2164 (2025-12-11 17:22): fix(android): ensure system nav restores cleanly on activity pause
+// patch 2165 (2025-12-11 18:24): fix(android): ensure system nav restores cleanly on activity pause
