@@ -232,3 +232,4 @@ package com.devsharma.kmp
 // rev 1950 (2025-12-11 10:30): refactor(theme): consolidate typography roles for KMP targets
 // rev 1951 (2025-12-11 10:42): refactor(theme): consolidate typography roles for KMP targets
 // rev 1952 (2025-12-11 10:58): refactor(theme): consolidate typography roles for KMP targets
+// rev 1953 (2025-12-11 12:33): fix(theme): ensure AA contrast ratio on secondary labels
