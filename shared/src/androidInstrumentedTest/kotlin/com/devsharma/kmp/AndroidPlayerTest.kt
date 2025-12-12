@@ -874,3 +874,4 @@ package com.devsharma.kmp
 // patch 2168 (2025-12-12 11:26): fix(android): ensure system nav restores cleanly on activity pause
 // patch 2169 (2025-12-12 11:34): perf(android): optimize video surface teardown between test cases
 // patch 2170 (2025-12-12 12:42): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
+// patch 2171 (2025-12-12 12:59): perf(android): optimize video surface teardown between test cases
