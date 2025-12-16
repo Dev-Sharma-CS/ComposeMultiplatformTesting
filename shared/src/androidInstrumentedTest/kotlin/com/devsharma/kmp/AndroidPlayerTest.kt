@@ -894,3 +894,4 @@ package com.devsharma.kmp
 // patch 2210 (2025-12-16 16:14): test(android): verify slim scrubber drag precision and preview chip
 // patch 2211 (2025-12-16 17:46): perf(android): optimize video surface teardown between test cases
 // patch 2212 (2025-12-16 18:20): perf(android): optimize video surface teardown between test cases
+// patch 2213 (2025-12-16 18:35): perf(android): optimize video surface teardown between test cases
