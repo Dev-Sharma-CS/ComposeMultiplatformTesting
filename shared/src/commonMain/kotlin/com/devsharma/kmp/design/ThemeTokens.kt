@@ -812,3 +812,4 @@ package com.devsharma.kmp
 // patch 2232 (2025-12-30 15:42): fix(theme): tighten card elevation shadow values across targets
 // patch 2233 (2025-12-30 15:55): feat(theme): add tabular-nums typography helper for counters
 // patch 2234 (2025-12-30 16:23): refactor(theme): group semantic status colors for dark mode
+// patch 2235 (2025-12-30 16:59): refactor(theme): group semantic status colors for dark mode
