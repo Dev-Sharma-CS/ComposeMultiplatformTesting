@@ -205,3 +205,4 @@
 - [2025-12-26 13:01] docs(arch): record snapshot testing conventions
 - [2025-12-26 15:22] docs(testing): document KMP headless UI test setup
 - [2025-12-26 15:48] docs(testing): update Compose Multiplatform version compatibility
+- [2026-01-01 12:17] chore(gradle): bump test runner configuration notes
