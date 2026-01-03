@@ -893,3 +893,4 @@ package com.devsharma.kmp
 // patch 2146 (2025-12-09 17:29): test(ios): check foreground resume playback state consistency
 // patch 2149 (2025-12-09 22:34): test(ios): check foreground resume playback state consistency
 // patch 2151 (2025-12-09 23:29): fix(ios): align gesture recognizer priority with swipe-back
+// patch 2250 (2026-01-03 10:51): test(ios): verify dark mode color token resolution on UIKit bridge
