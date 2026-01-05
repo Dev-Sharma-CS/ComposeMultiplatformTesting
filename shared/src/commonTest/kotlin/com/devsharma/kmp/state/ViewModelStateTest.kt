@@ -844,3 +844,4 @@ package com.devsharma.kmp
 // patch 2257 (2026-01-05 10:43): refactor(state): simplify pagination cursor assertions
 // patch 2258 (2026-01-05 17:19): feat(state): add coroutine test dispatcher rule for KMP
 // patch 2259 (2026-01-05 21:47): refactor(state): simplify pagination cursor assertions
+// patch 2260 (2026-01-05 23:34): feat(state): add coroutine test dispatcher rule for KMP
