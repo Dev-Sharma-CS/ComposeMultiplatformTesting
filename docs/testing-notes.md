@@ -221,3 +221,4 @@
 - [2026-01-06 21:06] docs(arch): record snapshot testing conventions
 - [2026-01-06 21:18] docs(testing): document KMP headless UI test setup
 - [2026-01-06 21:23] docs(testing): document KMP headless UI test setup
+- [2026-01-06 21:53] docs(testing): document KMP headless UI test setup
