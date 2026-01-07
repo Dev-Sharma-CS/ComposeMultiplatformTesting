@@ -222,3 +222,4 @@
 - [2026-01-06 21:18] docs(testing): document KMP headless UI test setup
 - [2026-01-06 21:23] docs(testing): document KMP headless UI test setup
 - [2026-01-06 21:53] docs(testing): document KMP headless UI test setup
+- [2026-01-07 12:43] docs(testing): update Compose Multiplatform version compatibility
