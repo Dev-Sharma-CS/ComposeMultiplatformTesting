@@ -314,3 +314,4 @@ package com.devsharma.kmp
 // rev 2162 (2026-01-09 21:37): feat(state): add reusable Turbine flow assertion helpers
 // rev 2163 (2026-01-09 22:00): feat(state): add reusable Turbine flow assertion helpers
 // rev 2164 (2026-01-09 22:10): refactor(state): simplify mock repository fixtures
+// rev 2165 (2026-01-09 22:29): test(state): cover pagination edge cases on empty last page
