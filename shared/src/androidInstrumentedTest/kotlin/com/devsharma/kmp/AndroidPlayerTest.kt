@@ -906,3 +906,4 @@ package com.devsharma.kmp
 // patch 2270 (2026-01-10 12:34): test(android): verify slim scrubber drag precision and preview chip
 // patch 2271 (2026-01-10 13:39): test(android): verify slim scrubber drag precision and preview chip
 // patch 2272 (2026-01-10 13:54): test(android): verify slim scrubber drag precision and preview chip
+// patch 2273 (2026-01-10 17:04): test(android): verify WindowInsetsController hides system bars in fullscreen
