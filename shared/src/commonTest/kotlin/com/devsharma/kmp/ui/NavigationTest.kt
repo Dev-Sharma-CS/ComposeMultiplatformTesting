@@ -256,3 +256,4 @@ package com.devsharma.kmp
 // rev 2148 (2026-01-08 17:51): refactor(nav): extract shared test harness for route graphs
 // rev 2150 (2026-01-08 21:40): test(nav): cover deep-link route resolution in commonTest
 // rev 2152 (2026-01-08 22:05): test(nav): assert bottom bar selection indicator bounds
+// rev 2168 (2026-01-12 11:35): test(nav): verify back-stack state restoration across tabs
