@@ -315,3 +315,4 @@ package com.devsharma.kmp
 // rev 2175 (2026-01-13 11:14): perf(list): benchmark LazyColumn recomposition counts
 // rev 2176 (2026-01-13 11:17): fix(list): resolve scroll offset assertion flakiness
 // rev 2179 (2026-01-13 12:38): fix(list): resolve scroll offset assertion flakiness
+// rev 2180 (2026-01-13 12:47): fix(list): resolve scroll offset assertion flakiness
