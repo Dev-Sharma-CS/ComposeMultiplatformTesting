@@ -800,3 +800,4 @@ package com.devsharma.kmp
 // patch 2317 (2026-01-16 12:25): test(list): cover empty-to-populated state transitions
 // patch 2318 (2026-01-16 12:30): test(list): cover empty-to-populated state transitions
 // patch 2319 (2026-01-16 12:51): test(list): cover empty-to-populated state transitions
+// patch 2321 (2026-01-16 15:13): fix(list): adjust viewport padding checks on compact screens
