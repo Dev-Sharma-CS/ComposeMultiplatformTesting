@@ -802,3 +802,4 @@ package com.devsharma.kmp
 // patch 2319 (2026-01-16 12:51): test(list): cover empty-to-populated state transitions
 // patch 2321 (2026-01-16 15:13): fix(list): adjust viewport padding checks on compact screens
 // patch 2323 (2026-01-16 17:18): test(list): verify memoized row keys avoid unnecessary recomposition
+// patch 2324 (2026-01-16 18:39): refactor(list): extract reusable list scroll helper
