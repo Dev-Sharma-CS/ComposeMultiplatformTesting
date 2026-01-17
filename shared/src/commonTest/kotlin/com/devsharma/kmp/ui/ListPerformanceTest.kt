@@ -803,3 +803,4 @@ package com.devsharma.kmp
 // patch 2321 (2026-01-16 15:13): fix(list): adjust viewport padding checks on compact screens
 // patch 2323 (2026-01-16 17:18): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 2324 (2026-01-16 18:39): refactor(list): extract reusable list scroll helper
+// patch 2326 (2026-01-17 11:22): test(list): verify memoized row keys avoid unnecessary recomposition
