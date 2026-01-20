@@ -820,3 +820,4 @@ package com.devsharma.kmp
 // patch 2356 (2026-01-20 10:02): refactor(list): extract reusable list scroll helper
 // patch 2357 (2026-01-20 10:13): test(list): cover empty-to-populated state transitions
 // patch 2358 (2026-01-20 11:37): refactor(list): extract reusable list scroll helper
+// patch 2359 (2026-01-20 11:41): test(list): verify memoized row keys avoid unnecessary recomposition
