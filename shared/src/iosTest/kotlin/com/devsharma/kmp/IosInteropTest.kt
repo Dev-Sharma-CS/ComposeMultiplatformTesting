@@ -282,3 +282,4 @@ package com.devsharma.kmp
 // rev 2189 (2026-01-14 15:40): refactor(ios): share fixture builders with commonTest
 // rev 2190 (2026-01-15 13:11): refactor(ios): share fixture builders with commonTest
 // rev 2192 (2026-01-20 10:20): fix(ios): align font scaling assertions with Dynamic Type
+// rev 2195 (2026-01-20 13:07): fix(ios): align font scaling assertions with Dynamic Type
