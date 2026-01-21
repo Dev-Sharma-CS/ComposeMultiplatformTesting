@@ -854,3 +854,4 @@ package com.devsharma.kmp
 // patch 2371 (2026-01-21 11:27): test(state): validate cache invalidation after mutation
 // patch 2375 (2026-01-21 14:53): feat(state): add coroutine test dispatcher rule for KMP
 // patch 2377 (2026-01-21 16:26): test(state): assert retry backoff resets after recovery
+// patch 2383 (2026-01-21 19:10): fix(state): prevent duplicate emissions on rapid tab switches
