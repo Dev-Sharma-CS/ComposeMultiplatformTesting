@@ -316,3 +316,4 @@ package com.devsharma.kmp
 // rev 2164 (2026-01-09 22:10): refactor(state): simplify mock repository fixtures
 // rev 2165 (2026-01-09 22:29): test(state): cover pagination edge cases on empty last page
 // rev 2199 (2026-01-21 16:31): test(state): cover pagination edge cases on empty last page
+// rev 2202 (2026-01-22 10:20): refactor(state): simplify mock repository fixtures
