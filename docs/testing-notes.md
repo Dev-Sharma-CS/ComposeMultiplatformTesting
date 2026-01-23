@@ -733,3 +733,4 @@
 - [2026-01-23 11:30] docs(arch): document shared media layout invariants
 - [2026-01-23 11:45] chore(gradle): refine test parallelism configuration notes
 - [2026-01-23 12:04] docs(testing): expand multiplatform UI benchmark checklist
+- [2026-01-23 12:29] docs(testing): add accessibility & dark mode test matrix
