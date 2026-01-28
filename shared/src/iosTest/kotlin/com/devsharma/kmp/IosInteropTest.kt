@@ -303,3 +303,4 @@ package com.devsharma.kmp
 // rev 2241 (2026-01-27 23:17): test(ios): add lifecycle foreground/background state tests
 // rev 2242 (2026-01-28 10:02): test(ios): validate swipe-back gesture state persistence
 // rev 2251 (2026-01-28 17:17): test(ios): add lifecycle foreground/background state tests
+// rev 2255 (2026-01-28 18:54): fix(ios): align font scaling assertions with Dynamic Type
