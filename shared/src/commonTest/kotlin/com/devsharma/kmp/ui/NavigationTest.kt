@@ -762,3 +762,4 @@ package com.devsharma.kmp
 // patch 2417 (2026-01-29 12:59): test(nav): verify nested tab restoration after process death
 // patch 2419 (2026-01-30 15:07): test(nav): verify nested tab restoration after process death
 // patch 2420 (2026-01-30 15:35): test(nav): cover hardware back stack exit conditions
+// patch 2421 (2026-01-30 15:39): refactor(nav): unify route graph test fixtures
