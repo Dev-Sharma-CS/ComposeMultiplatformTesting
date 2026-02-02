@@ -823,3 +823,4 @@ package com.devsharma.kmp
 // patch 2282 (2026-01-13 10:32): fix(theme): tighten card elevation shadow values across targets
 // patch 2284 (2026-01-13 17:53): feat(theme): add elevated surface and border contrast tokens
 // patch 2431 (2026-02-02 10:33): fix(theme): align splash backdrop token with native launch theme
+// patch 2433 (2026-02-02 14:48): fix(theme): tighten card elevation shadow values across targets
