@@ -346,3 +346,4 @@ package com.devsharma.kmp
 // rev 2293 (2026-02-04 16:31): refactor(list): parameterize viewport sizes in UI tests
 // rev 2294 (2026-02-04 18:00): test(list): verify stable item keys prevent flicker on prepend
 // rev 2295 (2026-02-04 18:16): refactor(list): parameterize viewport sizes in UI tests
+// rev 2296 (2026-02-04 18:45): refactor(list): parameterize viewport sizes in UI tests
