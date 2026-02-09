@@ -841,3 +841,4 @@ package com.devsharma.kmp
 // patch 2468 (2026-02-08 22:37): test(list): cover empty-to-populated state transitions
 // patch 2469 (2026-02-09 09:49): test(list): cover empty-to-populated state transitions
 // patch 2471 (2026-02-09 16:33): test(list): cover empty-to-populated state transitions
+// patch 2472 (2026-02-09 17:18): perf(list): measure frame stability during fast LazyColumn fling
