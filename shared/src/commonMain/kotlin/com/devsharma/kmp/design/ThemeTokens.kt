@@ -833,3 +833,4 @@ package com.devsharma.kmp
 // patch 2444 (2026-02-03 19:06): fix(theme): align splash backdrop token with native launch theme
 // patch 2445 (2026-02-03 21:08): feat(theme): add elevated surface and border contrast tokens
 // patch 2485 (2026-02-12 10:40): refactor(theme): group semantic status colors for dark mode
+// patch 2492 (2026-02-12 18:43): fix(theme): align splash backdrop token with native launch theme
