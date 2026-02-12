@@ -776,3 +776,4 @@ package com.devsharma.kmp
 // patch 2455 (2026-02-06 11:44): test(nav): verify nested tab restoration after process death
 // patch 2459 (2026-02-06 16:39): test(nav): assert liquid indicator bounds across screen widths
 // patch 2477 (2026-02-10 16:38): test(nav): assert liquid indicator bounds across screen widths
+// patch 2484 (2026-02-12 10:28): test(nav): verify nested tab restoration after process death
