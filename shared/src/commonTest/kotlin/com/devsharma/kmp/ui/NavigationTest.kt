@@ -285,3 +285,4 @@ package com.devsharma.kmp
 // rev 2332 (2026-02-09 11:55): refactor(nav): extract shared test harness for route graphs
 // rev 2333 (2026-02-09 12:10): refactor(nav): extract shared test harness for route graphs
 // rev 2366 (2026-02-13 11:12): test(nav): assert bottom bar selection indicator bounds
+// rev 2367 (2026-02-13 11:16): test(nav): assert bottom bar selection indicator bounds
