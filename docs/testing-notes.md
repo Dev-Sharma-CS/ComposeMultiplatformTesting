@@ -759,3 +759,4 @@
 - [2026-02-17 21:50] docs(arch): document shared media layout invariants
 - [2026-02-17 22:09] docs(ci): document offline Gradle Kotlin verification steps
 - [2026-02-17 22:14] docs(testing): expand multiplatform UI benchmark checklist
+- [2026-02-17 22:43] docs(testing): expand multiplatform UI benchmark checklist
