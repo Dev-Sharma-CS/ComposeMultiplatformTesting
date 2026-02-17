@@ -754,3 +754,4 @@
 - [2026-02-17 09:55] docs(testing): expand multiplatform UI benchmark checklist
 - [2026-02-17 11:46] docs(testing): add accessibility & dark mode test matrix
 - [2026-02-17 12:58] chore(gradle): refine test parallelism configuration notes
+- [2026-02-17 13:13] docs(testing): add accessibility & dark mode test matrix
