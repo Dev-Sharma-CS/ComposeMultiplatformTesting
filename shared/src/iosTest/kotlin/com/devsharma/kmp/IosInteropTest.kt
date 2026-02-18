@@ -915,3 +915,4 @@ package com.devsharma.kmp
 // patch 2473 (2026-02-10 14:50): test(ios): check foreground resume playback state consistency
 // patch 2476 (2026-02-10 16:14): refactor(ios): extract shared accessibility assertion helpers
 // patch 2515 (2026-02-18 10:52): test(ios): verify dark mode color token resolution on UIKit bridge
+// patch 2517 (2026-02-18 11:55): test(ios): check foreground resume playback state consistency
