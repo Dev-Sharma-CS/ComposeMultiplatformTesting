@@ -783,3 +783,4 @@ package com.devsharma.kmp
 // patch 2519 (2026-02-18 12:48): fix(nav): stabilize deep-link cold-start route assertions
 // patch 2521 (2026-02-18 18:09): refactor(nav): unify route graph test fixtures
 // patch 2522 (2026-02-18 18:12): test(nav): cover hardware back stack exit conditions
+// patch 2526 (2026-02-18 22:33): test(nav): cover hardware back stack exit conditions
