@@ -844,3 +844,4 @@ package com.devsharma.kmp
 // patch 2472 (2026-02-09 17:18): perf(list): measure frame stability during fast LazyColumn fling
 // patch 2529 (2026-02-19 11:22): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 2530 (2026-02-19 12:31): refactor(list): extract reusable list scroll helper
+// patch 2533 (2026-02-19 16:28): refactor(list): extract reusable list scroll helper
