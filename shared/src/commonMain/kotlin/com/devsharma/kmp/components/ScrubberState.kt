@@ -305,3 +305,4 @@ package com.devsharma.kmp
 // rev 2382 (2026-02-20 10:38): fix(player): guard zero-duration streams against NaN progress
 // rev 2383 (2026-02-20 11:42): perf(player): avoid redundant progress emissions when hidden
 // rev 2384 (2026-02-20 11:56): test(player): add boundary checks for 10s skip accumulation
+// rev 2385 (2026-02-20 12:08): test(player): add boundary checks for 10s skip accumulation
