@@ -362,3 +362,4 @@ package com.devsharma.kmp
 // rev 2378 (2026-02-17 15:32): refactor(list): parameterize viewport sizes in UI tests
 // rev 2379 (2026-02-17 16:01): refactor(list): parameterize viewport sizes in UI tests
 // rev 2380 (2026-02-17 17:27): refactor(list): parameterize viewport sizes in UI tests
+// rev 2391 (2026-02-22 11:02): refactor(list): parameterize viewport sizes in UI tests
