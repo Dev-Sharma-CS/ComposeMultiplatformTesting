@@ -770,3 +770,4 @@
 - [2026-02-23 17:49] chore(gradle): refine test parallelism configuration notes
 - [2026-02-23 18:16] chore(gradle): refine test parallelism configuration notes
 - [2026-02-23 21:22] docs(arch): document shared media layout invariants
+- [2026-02-23 21:52] chore(gradle): refine test parallelism configuration notes
