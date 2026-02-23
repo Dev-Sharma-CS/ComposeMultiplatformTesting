@@ -769,3 +769,4 @@
 - [2026-02-23 15:05] docs(testing): add accessibility & dark mode test matrix
 - [2026-02-23 17:49] chore(gradle): refine test parallelism configuration notes
 - [2026-02-23 18:16] chore(gradle): refine test parallelism configuration notes
+- [2026-02-23 21:22] docs(arch): document shared media layout invariants
