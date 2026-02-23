@@ -764,3 +764,4 @@
 - [2026-02-22 11:23] docs(testing): expand multiplatform UI benchmark checklist
 - [2026-02-23 10:30] docs(arch): document shared media layout invariants
 - [2026-02-23 10:45] docs(arch): document shared media layout invariants
+- [2026-02-23 11:02] docs(testing): expand multiplatform UI benchmark checklist
