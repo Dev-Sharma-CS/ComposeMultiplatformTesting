@@ -762,3 +762,4 @@
 - [2026-02-17 22:43] docs(testing): expand multiplatform UI benchmark checklist
 - [2026-02-17 23:32] chore(gradle): refine test parallelism configuration notes
 - [2026-02-22 11:23] docs(testing): expand multiplatform UI benchmark checklist
+- [2026-02-23 10:30] docs(arch): document shared media layout invariants
