@@ -885,3 +885,4 @@ package com.devsharma.kmp
 // patch 2559 (2026-02-22 14:24): perf(player): throttle progress UI commits while controls hidden
 // patch 2560 (2026-02-22 16:54): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 2575 (2026-02-24 13:29): feat(player): support smooth scrub preview clamping at edges
+// patch 2576 (2026-02-24 16:07): feat(player): support smooth scrub preview clamping at edges
