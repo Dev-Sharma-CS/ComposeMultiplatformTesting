@@ -846,3 +846,4 @@ package com.devsharma.kmp
 // patch 2597 (2026-02-27 11:44): feat(theme): add elevated surface and border contrast tokens
 // patch 2598 (2026-02-27 12:30): feat(theme): add elevated surface and border contrast tokens
 // patch 2599 (2026-02-27 13:11): fix(theme): tighten card elevation shadow values across targets
+// patch 2600 (2026-02-27 14:51): fix(theme): tighten card elevation shadow values across targets
