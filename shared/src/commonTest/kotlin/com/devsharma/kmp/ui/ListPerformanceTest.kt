@@ -861,3 +861,4 @@ package com.devsharma.kmp
 // patch 2610 (2026-03-02 14:40): test(list): cover empty-to-populated state transitions
 // patch 2612 (2026-03-02 21:35): perf(list): measure frame stability during fast LazyColumn fling
 // patch 2649 (2026-03-09 11:20): test(list): verify memoized row keys avoid unnecessary recomposition
+// patch 2650 (2026-03-09 11:41): test(list): verify memoized row keys avoid unnecessary recomposition
