@@ -291,3 +291,4 @@ package com.devsharma.kmp
 // rev 2374 (2026-02-13 23:26): test(nav): verify back-stack state restoration across tabs
 // rev 2436 (2026-03-02 15:05): refactor(nav): extract shared test harness for route graphs
 // rev 2437 (2026-03-02 15:16): test(nav): verify back-stack state restoration across tabs
+// rev 2462 (2026-03-09 10:25): test(nav): assert bottom bar selection indicator bounds
