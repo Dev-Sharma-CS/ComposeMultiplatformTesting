@@ -951,3 +951,4 @@ package com.devsharma.kmp
 // patch 2641 (2026-03-08 14:10): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
 // patch 2644 (2026-03-08 20:13): fix(android): ensure system nav restores cleanly on activity pause
 // patch 2655 (2026-03-10 14:31): fix(android): ensure system nav restores cleanly on activity pause
+// patch 2657 (2026-03-10 18:04): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
