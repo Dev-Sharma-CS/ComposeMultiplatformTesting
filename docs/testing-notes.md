@@ -781,3 +781,4 @@
 - [2026-03-08 21:22] docs(arch): document shared media layout invariants
 - [2026-03-11 12:20] chore(gradle): refine test parallelism configuration notes
 - [2026-03-11 19:17] docs(ci): document offline Gradle Kotlin verification steps
+- [2026-03-11 21:21] chore(gradle): refine test parallelism configuration notes
