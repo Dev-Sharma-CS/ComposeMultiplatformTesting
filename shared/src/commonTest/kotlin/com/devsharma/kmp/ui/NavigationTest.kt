@@ -787,3 +787,4 @@ package com.devsharma.kmp
 // patch 2527 (2026-02-18 23:19): test(nav): verify nested tab restoration after process death
 // patch 2697 (2026-03-15 12:13): test(nav): cover hardware back stack exit conditions
 // patch 2699 (2026-03-15 18:21): test(nav): cover hardware back stack exit conditions
+// patch 2702 (2026-03-15 21:07): test(nav): verify nested tab restoration after process death
