@@ -782,3 +782,4 @@
 - [2026-03-11 12:20] chore(gradle): refine test parallelism configuration notes
 - [2026-03-11 19:17] docs(ci): document offline Gradle Kotlin verification steps
 - [2026-03-11 21:21] chore(gradle): refine test parallelism configuration notes
+- [2026-03-15 11:27] docs(testing): add accessibility & dark mode test matrix
