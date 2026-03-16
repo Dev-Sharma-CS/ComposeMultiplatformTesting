@@ -270,3 +270,4 @@ package com.devsharma.kmp
 // rev 2487 (2026-03-16 10:20): fix(theme): align spacing scale on compact screen widths
 // rev 2488 (2026-03-16 11:03): feat(theme): refine dark mode surface contrast tokens
 // rev 2489 (2026-03-16 12:07): feat(theme): refine dark mode surface contrast tokens
+// rev 2491 (2026-03-16 15:00): fix(theme): align spacing scale on compact screen widths
