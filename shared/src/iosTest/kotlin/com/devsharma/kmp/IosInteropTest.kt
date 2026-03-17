@@ -948,3 +948,4 @@ package com.devsharma.kmp
 // patch 2675 (2026-03-12 18:28): refactor(ios): extract shared accessibility assertion helpers
 // patch 2693 (2026-03-14 17:49): fix(ios): align gesture recognizer priority with swipe-back
 // patch 2709 (2026-03-17 14:40): fix(ios): align gesture recognizer priority with swipe-back
+// patch 2710 (2026-03-17 17:17): test(ios): validate safe-area inset updates on rotation
