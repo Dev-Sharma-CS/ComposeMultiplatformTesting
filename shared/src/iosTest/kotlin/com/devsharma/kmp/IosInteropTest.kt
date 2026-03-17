@@ -950,3 +950,4 @@ package com.devsharma.kmp
 // patch 2709 (2026-03-17 14:40): fix(ios): align gesture recognizer priority with swipe-back
 // patch 2710 (2026-03-17 17:17): test(ios): validate safe-area inset updates on rotation
 // patch 2711 (2026-03-17 18:22): test(ios): check foreground resume playback state consistency
+// patch 2712 (2026-03-17 23:37): test(ios): validate safe-area inset updates on rotation
