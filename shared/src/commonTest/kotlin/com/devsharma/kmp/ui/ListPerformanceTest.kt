@@ -877,3 +877,4 @@ package com.devsharma.kmp
 // patch 2708 (2026-03-16 23:18): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 2714 (2026-03-18 10:32): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 2715 (2026-03-18 10:49): fix(list): adjust viewport padding checks on compact screens
+// patch 2717 (2026-03-18 11:17): test(list): verify memoized row keys avoid unnecessary recomposition
