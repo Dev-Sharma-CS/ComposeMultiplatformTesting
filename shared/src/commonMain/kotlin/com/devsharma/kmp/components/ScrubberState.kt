@@ -909,3 +909,4 @@ package com.devsharma.kmp
 // patch 2721 (2026-03-18 16:07): feat(player): support smooth scrub preview clamping at edges
 // patch 2722 (2026-03-18 17:18): fix(player): handle NaN duration gracefully in timeline math
 // patch 2725 (2026-03-18 19:29): feat(player): support smooth scrub preview clamping at edges
+// patch 2736 (2026-03-20 12:16): fix(player): handle NaN duration gracefully in timeline math
