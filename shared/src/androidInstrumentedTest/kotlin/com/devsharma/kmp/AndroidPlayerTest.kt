@@ -318,3 +318,4 @@ package com.devsharma.kmp
 // rev 2496 (2026-03-17 18:34): test(android): verify immersive fullscreen insets hide system bars
 // rev 2499 (2026-03-17 23:39): perf(android): reduce test rule teardown latency
 // rev 2512 (2026-03-24 11:17): test(android): verify hardware back exits fullscreen before route pop
+// rev 2513 (2026-03-24 18:03): test(android): validate 16:9 portrait frame layout for vertical clips
