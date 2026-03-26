@@ -804,3 +804,4 @@ package com.devsharma.kmp
 // patch 2778 (2026-03-26 10:05): test(nav): cover hardware back stack exit conditions
 // patch 2779 (2026-03-26 10:31): refactor(nav): unify route graph test fixtures
 // patch 2780 (2026-03-26 11:51): test(nav): cover hardware back stack exit conditions
+// patch 2781 (2026-03-26 12:51): test(nav): cover hardware back stack exit conditions
