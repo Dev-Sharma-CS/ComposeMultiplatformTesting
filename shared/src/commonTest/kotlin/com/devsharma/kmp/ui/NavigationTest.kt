@@ -813,3 +813,4 @@ package com.devsharma.kmp
 // patch 2787 (2026-03-26 18:30): test(nav): assert liquid indicator bounds across screen widths
 // patch 2788 (2026-03-26 19:08): refactor(nav): unify route graph test fixtures
 // patch 2789 (2026-03-26 21:14): fix(nav): stabilize deep-link cold-start route assertions
+// patch 2790 (2026-03-26 21:40): test(nav): assert liquid indicator bounds across screen widths
