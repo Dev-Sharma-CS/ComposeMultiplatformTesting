@@ -793,3 +793,4 @@
 - [2026-03-20 16:49] docs(testing): add accessibility & dark mode test matrix
 - [2026-03-20 21:50] docs(arch): document shared media layout invariants
 - [2026-03-20 22:31] docs(testing): expand multiplatform UI benchmark checklist
+- [2026-03-27 09:48] docs(testing): expand multiplatform UI benchmark checklist
