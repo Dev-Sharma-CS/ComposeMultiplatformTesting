@@ -821,3 +821,4 @@ package com.devsharma.kmp
 // patch 2808 (2026-03-28 11:55): refactor(nav): unify route graph test fixtures
 // patch 2810 (2026-03-28 12:16): fix(nav): stabilize deep-link cold-start route assertions
 // patch 2811 (2026-03-28 13:18): fix(nav): stabilize deep-link cold-start route assertions
+// patch 2814 (2026-03-28 20:37): refactor(nav): unify route graph test fixtures
