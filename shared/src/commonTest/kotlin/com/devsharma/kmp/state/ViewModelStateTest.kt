@@ -884,3 +884,4 @@ package com.devsharma.kmp
 // patch 2643 (2026-03-08 20:03): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 2700 (2026-03-15 19:09): refactor(state): simplify pagination cursor assertions
 // patch 2705 (2026-03-16 22:34): refactor(state): simplify pagination cursor assertions
+// patch 2809 (2026-03-28 12:03): fix(state): prevent duplicate emissions on rapid tab switches
