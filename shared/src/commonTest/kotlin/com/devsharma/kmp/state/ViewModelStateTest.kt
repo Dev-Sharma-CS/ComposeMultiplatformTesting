@@ -886,3 +886,4 @@ package com.devsharma.kmp
 // patch 2705 (2026-03-16 22:34): refactor(state): simplify pagination cursor assertions
 // patch 2809 (2026-03-28 12:03): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 2812 (2026-03-28 18:36): refactor(state): simplify pagination cursor assertions
+// patch 2813 (2026-03-28 19:45): feat(state): add coroutine test dispatcher rule for KMP
