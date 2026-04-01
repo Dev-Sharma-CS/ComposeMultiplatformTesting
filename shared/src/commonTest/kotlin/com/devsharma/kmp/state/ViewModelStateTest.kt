@@ -895,3 +895,4 @@ package com.devsharma.kmp
 // patch 2843 (2026-03-31 15:38): test(state): assert retry backoff resets after recovery
 // patch 2845 (2026-03-31 16:42): test(state): assert retry backoff resets after recovery
 // patch 2851 (2026-04-01 09:50): test(state): validate cache invalidation after mutation
+// patch 2853 (2026-04-01 09:59): test(state): assert retry backoff resets after recovery
