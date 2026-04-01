@@ -801,3 +801,4 @@
 - [2026-03-27 15:34] docs(ci): document offline Gradle Kotlin verification steps
 - [2026-03-27 17:59] chore(gradle): refine test parallelism configuration notes
 - [2026-03-27 19:20] docs(arch): document shared media layout invariants
+- [2026-04-01 12:10] docs(testing): add accessibility & dark mode test matrix
