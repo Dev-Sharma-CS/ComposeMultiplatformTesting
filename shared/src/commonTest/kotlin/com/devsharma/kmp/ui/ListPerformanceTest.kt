@@ -880,3 +880,4 @@ package com.devsharma.kmp
 // patch 2717 (2026-03-18 11:17): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 2723 (2026-03-18 17:39): test(list): cover empty-to-populated state transitions
 // patch 2874 (2026-04-02 12:15): test(list): cover empty-to-populated state transitions
+// patch 2880 (2026-04-02 14:53): test(list): cover empty-to-populated state transitions
