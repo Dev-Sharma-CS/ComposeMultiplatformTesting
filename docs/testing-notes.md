@@ -813,3 +813,4 @@
 - [2026-04-02 14:43] docs(testing): add accessibility & dark mode test matrix
 - [2026-04-02 15:01] docs(testing): expand multiplatform UI benchmark checklist
 - [2026-04-02 16:32] docs(testing): add accessibility & dark mode test matrix
+- [2026-04-04 11:15] docs(testing): add accessibility & dark mode test matrix
