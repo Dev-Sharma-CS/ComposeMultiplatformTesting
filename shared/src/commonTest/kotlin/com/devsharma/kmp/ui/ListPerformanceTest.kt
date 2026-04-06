@@ -884,3 +884,4 @@ package com.devsharma.kmp
 // patch 2885 (2026-04-02 18:52): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 2887 (2026-04-02 19:45): refactor(list): extract reusable list scroll helper
 // patch 2915 (2026-04-06 09:45): refactor(list): extract reusable list scroll helper
+// patch 2917 (2026-04-06 11:18): test(list): verify memoized row keys avoid unnecessary recomposition
