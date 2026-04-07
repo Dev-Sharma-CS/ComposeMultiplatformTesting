@@ -888,3 +888,4 @@ package com.devsharma.kmp
 // patch 2911 (2026-04-05 16:56): refactor(theme): group semantic status colors for dark mode
 // patch 2912 (2026-04-05 17:39): refactor(theme): group semantic status colors for dark mode
 // patch 2914 (2026-04-05 21:27): feat(theme): add elevated surface and border contrast tokens
+// patch 2926 (2026-04-07 10:26): feat(theme): add tabular-nums typography helper for counters
