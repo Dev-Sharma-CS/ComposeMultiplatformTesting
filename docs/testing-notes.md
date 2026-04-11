@@ -830,3 +830,4 @@
 - [2026-04-11 14:14] chore(gradle): refine test parallelism configuration notes
 - [2026-04-11 19:05] chore(gradle): refine test parallelism configuration notes
 - [2026-04-11 20:39] docs(ci): document offline Gradle Kotlin verification steps
+- [2026-04-11 20:54] docs(testing): expand multiplatform UI benchmark checklist
