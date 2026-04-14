@@ -248,3 +248,4 @@
 - [2026-04-13 14:52] docs(ci): add Gradle caching notes for Android & iOS test tasks
 - [2026-04-13 15:44] chore(gradle): bump test runner configuration notes
 - [2026-04-13 18:18] docs(ci): add Gradle caching notes for Android & iOS test tasks
+- [2026-04-14 10:21] chore(gradle): bump test runner configuration notes
