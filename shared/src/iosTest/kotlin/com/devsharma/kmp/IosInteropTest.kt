@@ -1007,3 +1007,4 @@ package com.devsharma.kmp
 // patch 2955 (2026-04-09 22:08): test(ios): check foreground resume playback state consistency
 // patch 2956 (2026-04-09 22:41): test(ios): validate safe-area inset updates on rotation
 // patch 2957 (2026-04-09 22:52): refactor(ios): extract shared accessibility assertion helpers
+// patch 2975 (2026-04-15 12:58): test(ios): verify dark mode color token resolution on UIKit bridge
