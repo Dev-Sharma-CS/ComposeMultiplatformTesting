@@ -254,3 +254,4 @@
 - [2026-04-14 14:45] chore(gradle): bump test runner configuration notes
 - [2026-04-14 15:06] docs(testing): update Compose Multiplatform version compatibility
 - [2026-04-14 22:22] docs(testing): document KMP headless UI test setup
+- [2026-04-17 11:19] docs(arch): record snapshot testing conventions
