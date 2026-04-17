@@ -257,3 +257,4 @@
 - [2026-04-17 11:19] docs(arch): record snapshot testing conventions
 - [2026-04-17 12:09] docs(arch): record snapshot testing conventions
 - [2026-04-17 15:07] docs(testing): update Compose Multiplatform version compatibility
+- [2026-04-17 15:21] docs(testing): update Compose Multiplatform version compatibility
