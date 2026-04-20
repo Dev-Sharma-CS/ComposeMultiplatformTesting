@@ -398,3 +398,4 @@ package com.devsharma.kmp
 // rev 2633 (2026-04-20 15:21): fix(list): resolve scroll offset assertion flakiness
 // rev 2634 (2026-04-20 15:28): test(list): add pull-to-refresh state transition checks
 // rev 2636 (2026-04-20 17:47): perf(list): benchmark LazyColumn recomposition counts
+// rev 2639 (2026-04-20 19:04): perf(list): benchmark LazyColumn recomposition counts
