@@ -363,3 +363,4 @@ package com.devsharma.kmp
 // rev 2656 (2026-04-22 14:30): test(state): verify StateFlow debounce under rapid user input
 // rev 2657 (2026-04-22 15:18): test(state): verify StateFlow debounce under rapid user input
 // rev 2658 (2026-04-22 16:33): test(state): cover pagination edge cases on empty last page
+// rev 2662 (2026-04-22 18:55): feat(state): add reusable Turbine flow assertion helpers
