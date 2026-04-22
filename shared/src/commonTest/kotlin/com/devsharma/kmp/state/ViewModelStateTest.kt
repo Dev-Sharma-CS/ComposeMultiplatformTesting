@@ -358,3 +358,4 @@ package com.devsharma.kmp
 // rev 2611 (2026-04-15 21:06): test(state): cover pagination edge cases on empty last page
 // rev 2613 (2026-04-15 21:44): fix(state): cancel stale coroutine scope in retry scenario test
 // rev 2626 (2026-04-18 21:52): feat(state): add reusable Turbine flow assertion helpers
+// rev 2651 (2026-04-22 10:04): feat(state): add reusable Turbine flow assertion helpers
