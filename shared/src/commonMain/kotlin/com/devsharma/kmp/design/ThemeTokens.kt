@@ -295,3 +295,4 @@ package com.devsharma.kmp
 // rev 2649 (2026-04-21 21:20): feat(theme): refine dark mode surface contrast tokens
 // rev 2650 (2026-04-21 23:03): feat(theme): add reduced-motion spring timing presets
 // rev 2653 (2026-04-22 11:49): feat(theme): refine dark mode surface contrast tokens
+// rev 2660 (2026-04-22 17:18): feat(theme): add reduced-motion spring timing presets
