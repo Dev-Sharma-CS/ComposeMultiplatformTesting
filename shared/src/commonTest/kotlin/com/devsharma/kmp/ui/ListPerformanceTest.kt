@@ -399,3 +399,4 @@ package com.devsharma.kmp
 // rev 2634 (2026-04-20 15:28): test(list): add pull-to-refresh state transition checks
 // rev 2636 (2026-04-20 17:47): perf(list): benchmark LazyColumn recomposition counts
 // rev 2639 (2026-04-20 19:04): perf(list): benchmark LazyColumn recomposition counts
+// rev 2668 (2026-04-23 12:38): test(list): add pull-to-refresh state transition checks
