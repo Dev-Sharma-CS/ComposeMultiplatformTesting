@@ -889,3 +889,4 @@ package com.devsharma.kmp
 // patch 2924 (2026-04-06 18:00): fix(list): adjust viewport padding checks on compact screens
 // patch 2940 (2026-04-08 12:16): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 2971 (2026-04-13 12:39): fix(list): adjust viewport padding checks on compact screens
+// patch 3008 (2026-04-23 17:53): test(list): verify memoized row keys avoid unnecessary recomposition
