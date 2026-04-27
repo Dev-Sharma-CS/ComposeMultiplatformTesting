@@ -994,3 +994,4 @@ package com.devsharma.kmp
 // patch 3009 (2026-04-23 23:03): test(android): verify WindowInsetsController hides system bars in fullscreen
 // patch 3010 (2026-04-24 12:59): fix(android): ensure system nav restores cleanly on activity pause
 // patch 3015 (2026-04-27 09:46): test(android): verify WindowInsetsController hides system bars in fullscreen
+// patch 3016 (2026-04-27 11:31): fix(android): ensure system nav restores cleanly on activity pause
