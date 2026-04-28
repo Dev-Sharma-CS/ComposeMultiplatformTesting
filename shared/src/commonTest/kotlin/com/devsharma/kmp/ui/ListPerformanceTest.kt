@@ -403,3 +403,4 @@ package com.devsharma.kmp
 // rev 2669 (2026-04-23 12:52): perf(list): benchmark LazyColumn recomposition counts
 // rev 2671 (2026-04-23 15:15): fix(list): resolve scroll offset assertion flakiness
 // rev 2686 (2026-04-28 11:48): test(list): add pull-to-refresh state transition checks
+// rev 2687 (2026-04-28 12:15): refactor(list): parameterize viewport sizes in UI tests
