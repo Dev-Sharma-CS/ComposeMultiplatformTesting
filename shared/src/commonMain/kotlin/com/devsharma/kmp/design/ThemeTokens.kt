@@ -914,3 +914,4 @@ package com.devsharma.kmp
 // patch 3036 (2026-04-30 10:42): refactor(theme): group semantic status colors for dark mode
 // patch 3039 (2026-04-30 13:03): refactor(theme): group semantic status colors for dark mode
 // patch 3041 (2026-04-30 16:30): fix(theme): tighten card elevation shadow values across targets
+// patch 3043 (2026-04-30 18:51): refactor(theme): group semantic status colors for dark mode
