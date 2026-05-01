@@ -1016,3 +1016,4 @@ package com.devsharma.kmp
 // patch 3051 (2026-05-01 12:13): perf(android): optimize video surface teardown between test cases
 // patch 3052 (2026-05-01 12:48): fix(android): ensure system nav restores cleanly on activity pause
 // patch 3053 (2026-05-01 12:56): test(android): verify slim scrubber drag precision and preview chip
+// patch 3054 (2026-05-01 14:36): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
