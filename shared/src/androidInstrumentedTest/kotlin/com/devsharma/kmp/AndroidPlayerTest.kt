@@ -1018,3 +1018,4 @@ package com.devsharma.kmp
 // patch 3053 (2026-05-01 12:56): test(android): verify slim scrubber drag precision and preview chip
 // patch 3054 (2026-05-01 14:36): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
 // patch 3055 (2026-05-01 15:29): test(android): verify slim scrubber drag precision and preview chip
+// patch 3056 (2026-05-01 15:46): test(android): verify WindowInsetsController hides system bars in fullscreen
