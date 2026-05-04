@@ -1023,3 +1023,4 @@ package com.devsharma.kmp
 // patch 3058 (2026-05-01 16:59): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
 // patch 3059 (2026-05-01 18:51): test(android): verify slim scrubber drag precision and preview chip
 // patch 3060 (2026-05-04 10:03): fix(android): ensure system nav restores cleanly on activity pause
+// patch 3061 (2026-05-04 10:09): fix(android): ensure system nav restores cleanly on activity pause
