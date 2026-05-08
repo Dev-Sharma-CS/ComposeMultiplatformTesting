@@ -366,3 +366,4 @@ package com.devsharma.kmp
 // rev 2700 (2026-05-06 11:25): perf(player): avoid redundant progress emissions when hidden
 // rev 2704 (2026-05-06 18:34): feat(player): add clamped scrub preview state calculation
 // rev 2706 (2026-05-06 21:55): fix(player): guard zero-duration streams against NaN progress
+// rev 2718 (2026-05-08 10:00): refactor(player): extract aspect ratio layout calculator
