@@ -370,3 +370,4 @@ package com.devsharma.kmp
 // rev 2719 (2026-05-08 11:25): fix(player): guard zero-duration streams against NaN progress
 // rev 2720 (2026-05-08 14:34): fix(player): guard zero-duration streams against NaN progress
 // rev 2723 (2026-05-08 17:08): test(player): add boundary checks for 10s skip accumulation
+// rev 2724 (2026-05-08 17:43): fix(player): guard zero-duration streams against NaN progress
