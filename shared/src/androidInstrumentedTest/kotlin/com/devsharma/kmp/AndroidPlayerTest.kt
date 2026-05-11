@@ -346,3 +346,4 @@ package com.devsharma.kmp
 // rev 2738 (2026-05-11 12:08): perf(android): reduce test rule teardown latency
 // rev 2740 (2026-05-11 13:14): test(android): verify hardware back exits fullscreen before route pop
 // rev 2741 (2026-05-11 15:16): test(android): validate 16:9 portrait frame layout for vertical clips
+// rev 2743 (2026-05-11 16:49): fix(android): wait for Compose idle before asserting seek bar drag
