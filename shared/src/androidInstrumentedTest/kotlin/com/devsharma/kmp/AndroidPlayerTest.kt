@@ -344,3 +344,4 @@ package com.devsharma.kmp
 // rev 2734 (2026-05-11 11:12): perf(android): reduce test rule teardown latency
 // rev 2736 (2026-05-11 11:37): test(android): validate 16:9 portrait frame layout for vertical clips
 // rev 2738 (2026-05-11 12:08): perf(android): reduce test rule teardown latency
+// rev 2740 (2026-05-11 13:14): test(android): verify hardware back exits fullscreen before route pop
