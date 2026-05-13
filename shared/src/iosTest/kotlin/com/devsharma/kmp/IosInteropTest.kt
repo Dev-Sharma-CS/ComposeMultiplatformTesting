@@ -366,3 +366,4 @@ package com.devsharma.kmp
 // rev 2759 (2026-05-13 13:03): test(ios): validate swipe-back gesture state persistence
 // rev 2761 (2026-05-13 15:17): test(ios): verify safe-area inset propagation in ComposeUIViewController
 // rev 2762 (2026-05-13 19:14): refactor(ios): share fixture builders with commonTest
+// rev 2763 (2026-05-13 21:44): test(ios): add lifecycle foreground/background state tests
