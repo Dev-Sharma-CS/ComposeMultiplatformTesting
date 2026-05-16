@@ -383,3 +383,4 @@ package com.devsharma.kmp
 // rev 2780 (2026-05-15 11:35): refactor(player): extract aspect ratio layout calculator
 // rev 2782 (2026-05-15 14:59): refactor(player): extract aspect ratio layout calculator
 // rev 2785 (2026-05-16 17:54): refactor(player): extract aspect ratio layout calculator
+// rev 2786 (2026-05-16 19:14): perf(player): avoid redundant progress emissions when hidden
