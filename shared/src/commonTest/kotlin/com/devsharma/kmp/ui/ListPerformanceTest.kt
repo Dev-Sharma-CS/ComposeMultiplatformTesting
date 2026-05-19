@@ -418,3 +418,4 @@ package com.devsharma.kmp
 // rev 2800 (2026-05-19 17:28): test(list): add pull-to-refresh state transition checks
 // rev 2802 (2026-05-19 17:59): test(list): add pull-to-refresh state transition checks
 // rev 2803 (2026-05-19 18:50): test(list): verify stable item keys prevent flicker on prepend
+// rev 2805 (2026-05-19 19:04): test(list): add pull-to-refresh state transition checks
