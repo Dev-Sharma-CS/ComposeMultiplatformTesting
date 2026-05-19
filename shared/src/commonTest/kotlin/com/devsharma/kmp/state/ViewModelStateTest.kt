@@ -909,3 +909,4 @@ package com.devsharma.kmp
 // patch 3002 (2026-04-21 22:43): test(state): validate cache invalidation after mutation
 // patch 3109 (2026-05-19 13:13): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 3110 (2026-05-19 14:32): refactor(state): simplify pagination cursor assertions
+// patch 3115 (2026-05-19 19:21): test(state): assert retry backoff resets after recovery
