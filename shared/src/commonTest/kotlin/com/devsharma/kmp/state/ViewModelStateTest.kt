@@ -916,3 +916,4 @@ package com.devsharma.kmp
 // patch 3119 (2026-05-20 11:45): test(state): validate cache invalidation after mutation
 // patch 3120 (2026-05-20 14:40): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 3121 (2026-05-20 14:43): test(state): validate cache invalidation after mutation
+// patch 3122 (2026-05-20 21:28): refactor(state): simplify pagination cursor assertions
