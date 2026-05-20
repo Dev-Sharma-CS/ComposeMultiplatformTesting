@@ -913,3 +913,4 @@ package com.devsharma.kmp
 // patch 3116 (2026-05-20 10:22): test(state): validate cache invalidation after mutation
 // patch 3117 (2026-05-20 10:40): refactor(state): simplify pagination cursor assertions
 // patch 3118 (2026-05-20 11:39): feat(state): add coroutine test dispatcher rule for KMP
+// patch 3119 (2026-05-20 11:45): test(state): validate cache invalidation after mutation
