@@ -911,3 +911,4 @@ package com.devsharma.kmp
 // patch 3110 (2026-05-19 14:32): refactor(state): simplify pagination cursor assertions
 // patch 3115 (2026-05-19 19:21): test(state): assert retry backoff resets after recovery
 // patch 3116 (2026-05-20 10:22): test(state): validate cache invalidation after mutation
+// patch 3117 (2026-05-20 10:40): refactor(state): simplify pagination cursor assertions
