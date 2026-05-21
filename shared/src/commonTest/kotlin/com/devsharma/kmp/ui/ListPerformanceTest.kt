@@ -421,3 +421,4 @@ package com.devsharma.kmp
 // rev 2805 (2026-05-19 19:04): test(list): add pull-to-refresh state transition checks
 // rev 2819 (2026-05-21 11:00): fix(list): resolve scroll offset assertion flakiness
 // rev 2822 (2026-05-21 11:34): refactor(list): parameterize viewport sizes in UI tests
+// rev 2824 (2026-05-21 11:47): test(list): verify stable item keys prevent flicker on prepend
