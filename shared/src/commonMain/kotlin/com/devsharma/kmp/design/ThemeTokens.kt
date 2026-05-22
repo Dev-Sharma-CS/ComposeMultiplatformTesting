@@ -325,3 +325,4 @@ package com.devsharma.kmp
 // rev 2838 (2026-05-22 10:31): feat(theme): add reduced-motion spring timing presets
 // rev 2840 (2026-05-22 14:38): feat(theme): refine dark mode surface contrast tokens
 // rev 2841 (2026-05-22 15:53): refactor(theme): consolidate typography roles for KMP targets
+// rev 2842 (2026-05-22 15:56): refactor(theme): consolidate typography roles for KMP targets
