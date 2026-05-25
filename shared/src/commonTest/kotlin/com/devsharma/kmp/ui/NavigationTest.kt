@@ -340,3 +340,4 @@ package com.devsharma.kmp
 // rev 2858 (2026-05-25 13:08): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 2859 (2026-05-25 15:01): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 2860 (2026-05-25 16:07): fix(nav): stabilize transition timing assertions on multiplatform
+// rev 2861 (2026-05-25 16:24): refactor(nav): extract shared test harness for route graphs
