@@ -350,3 +350,4 @@ package com.devsharma.kmp
 // rev 2872 (2026-05-26 11:51): test(nav): assert bottom bar selection indicator bounds
 // rev 2873 (2026-05-26 12:57): test(nav): assert bottom bar selection indicator bounds
 // rev 2880 (2026-05-26 16:11): test(nav): verify back-stack state restoration across tabs
+// rev 2883 (2026-05-26 18:03): test(nav): assert bottom bar selection indicator bounds
