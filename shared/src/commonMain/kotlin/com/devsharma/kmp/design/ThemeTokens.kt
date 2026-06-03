@@ -925,3 +925,4 @@ package com.devsharma.kmp
 // patch 3185 (2026-06-03 15:11): refactor(theme): group semantic status colors for dark mode
 // patch 3187 (2026-06-03 16:11): refactor(theme): group semantic status colors for dark mode
 // patch 3188 (2026-06-03 16:36): feat(theme): add elevated surface and border contrast tokens
+// patch 3191 (2026-06-03 17:06): fix(theme): tighten card elevation shadow values across targets
