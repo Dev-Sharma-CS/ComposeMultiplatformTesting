@@ -1032,3 +1032,4 @@ package com.devsharma.kmp
 // patch 3112 (2026-05-19 16:22): test(android): verify WindowInsetsController hides system bars in fullscreen
 // patch 3113 (2026-05-19 17:01): perf(android): optimize video surface teardown between test cases
 // patch 3214 (2026-06-05 12:06): perf(android): optimize video surface teardown between test cases
+// patch 3216 (2026-06-05 15:52): test(android): verify slim scrubber drag precision and preview chip
