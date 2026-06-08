@@ -935,3 +935,4 @@ package com.devsharma.kmp
 // patch 3209 (2026-06-04 22:17): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 3210 (2026-06-04 23:01): test(list): cover empty-to-populated state transitions
 // patch 3231 (2026-06-08 10:55): refactor(list): extract reusable list scroll helper
+// patch 3235 (2026-06-08 14:39): test(list): cover empty-to-populated state transitions
