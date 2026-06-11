@@ -966,3 +966,4 @@ package com.devsharma.kmp
 // patch 3266 (2026-06-11 12:19): feat(player): support smooth scrub preview clamping at edges
 // patch 3267 (2026-06-11 12:32): perf(player): throttle progress UI commits while controls hidden
 // patch 3268 (2026-06-11 16:36): feat(player): support smooth scrub preview clamping at edges
+// patch 3269 (2026-06-11 17:20): perf(player): throttle progress UI commits while controls hidden
