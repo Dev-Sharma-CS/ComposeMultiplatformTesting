@@ -943,3 +943,4 @@ package com.devsharma.kmp
 // patch 3245 (2026-06-09 17:46): perf(list): measure frame stability during fast LazyColumn fling
 // patch 3277 (2026-06-12 11:52): test(list): cover empty-to-populated state transitions
 // patch 3280 (2026-06-12 17:36): test(list): cover empty-to-populated state transitions
+// patch 3282 (2026-06-12 19:40): refactor(list): extract reusable list scroll helper
