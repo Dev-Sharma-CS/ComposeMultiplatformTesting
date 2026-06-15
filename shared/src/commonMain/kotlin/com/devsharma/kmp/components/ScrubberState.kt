@@ -977,3 +977,4 @@ package com.devsharma.kmp
 // patch 3304 (2026-06-15 11:07): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 3306 (2026-06-15 13:30): fix(player): handle NaN duration gracefully in timeline math
 // patch 3307 (2026-06-15 15:14): perf(player): throttle progress UI commits while controls hidden
+// patch 3308 (2026-06-15 16:20): feat(player): support smooth scrub preview clamping at edges
