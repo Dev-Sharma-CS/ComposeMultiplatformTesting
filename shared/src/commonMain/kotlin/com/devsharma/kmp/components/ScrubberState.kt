@@ -974,3 +974,4 @@ package com.devsharma.kmp
 // patch 3274 (2026-06-11 21:29): test(player): verify sequential 10s skip bounds at clip edges
 // patch 3275 (2026-06-11 23:23): perf(player): throttle progress UI commits while controls hidden
 // patch 3302 (2026-06-15 10:54): fix(player): handle NaN duration gracefully in timeline math
+// patch 3304 (2026-06-15 11:07): refactor(player): separate aspect ratio lock from fullscreen sizing
