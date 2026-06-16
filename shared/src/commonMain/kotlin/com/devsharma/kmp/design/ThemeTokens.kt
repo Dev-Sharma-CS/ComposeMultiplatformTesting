@@ -339,3 +339,4 @@ package com.devsharma.kmp
 // rev 2948 (2026-06-15 13:00): feat(theme): add reduced-motion spring timing presets
 // rev 2950 (2026-06-16 11:36): fix(theme): align spacing scale on compact screen widths
 // rev 2952 (2026-06-16 14:38): feat(theme): refine dark mode surface contrast tokens
+// rev 2955 (2026-06-16 22:08): fix(theme): ensure AA contrast ratio on secondary labels
