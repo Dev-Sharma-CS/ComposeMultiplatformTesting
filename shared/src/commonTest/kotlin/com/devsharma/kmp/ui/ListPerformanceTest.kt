@@ -446,3 +446,4 @@ package com.devsharma.kmp
 // rev 2979 (2026-06-18 11:33): test(list): verify stable item keys prevent flicker on prepend
 // rev 2983 (2026-06-18 12:47): refactor(list): parameterize viewport sizes in UI tests
 // rev 2985 (2026-06-18 16:59): test(list): add pull-to-refresh state transition checks
+// rev 2986 (2026-06-18 17:27): perf(list): benchmark LazyColumn recomposition counts
