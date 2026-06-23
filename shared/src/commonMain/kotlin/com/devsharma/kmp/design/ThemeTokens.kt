@@ -345,3 +345,4 @@ package com.devsharma.kmp
 // rev 3032 (2026-06-23 11:35): fix(theme): ensure AA contrast ratio on secondary labels
 // rev 3033 (2026-06-23 14:45): fix(theme): ensure AA contrast ratio on secondary labels
 // rev 3034 (2026-06-23 14:56): fix(theme): align spacing scale on compact screen widths
+// rev 3035 (2026-06-23 16:28): fix(theme): ensure AA contrast ratio on secondary labels
