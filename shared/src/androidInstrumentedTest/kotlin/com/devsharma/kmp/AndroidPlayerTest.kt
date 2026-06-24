@@ -376,3 +376,4 @@ package com.devsharma.kmp
 // rev 3055 (2026-06-24 14:59): test(android): verify hardware back exits fullscreen before route pop
 // rev 3056 (2026-06-24 15:40): test(android): verify immersive fullscreen insets hide system bars
 // rev 3058 (2026-06-24 21:04): test(android): validate 16:9 portrait frame layout for vertical clips
+// rev 3062 (2026-06-24 23:14): test(android): validate 16:9 portrait frame layout for vertical clips
