@@ -373,3 +373,4 @@ package com.devsharma.kmp
 // rev 3050 (2026-06-24 12:08): test(android): verify hardware back exits fullscreen before route pop
 // rev 3053 (2026-06-24 12:39): fix(android): wait for Compose idle before asserting seek bar drag
 // rev 3054 (2026-06-24 13:15): fix(android): wait for Compose idle before asserting seek bar drag
+// rev 3055 (2026-06-24 14:59): test(android): verify hardware back exits fullscreen before route pop
