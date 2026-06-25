@@ -1043,3 +1043,4 @@ package com.devsharma.kmp
 // patch 3288 (2026-06-13 13:04): test(ios): validate safe-area inset updates on rotation
 // patch 3290 (2026-06-13 14:29): test(ios): validate safe-area inset updates on rotation
 // patch 3293 (2026-06-13 17:41): test(ios): verify dark mode color token resolution on UIKit bridge
+// patch 3328 (2026-06-25 11:51): test(ios): check foreground resume playback state consistency
