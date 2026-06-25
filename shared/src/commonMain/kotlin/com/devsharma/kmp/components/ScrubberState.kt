@@ -441,3 +441,4 @@ package com.devsharma.kmp
 // rev 3023 (2026-06-22 18:04): fix(player): guard zero-duration streams against NaN progress
 // rev 3063 (2026-06-25 10:01): fix(player): guard zero-duration streams against NaN progress
 // rev 3066 (2026-06-25 11:23): perf(player): avoid redundant progress emissions when hidden
+// rev 3067 (2026-06-25 12:06): fix(player): guard zero-duration streams against NaN progress
