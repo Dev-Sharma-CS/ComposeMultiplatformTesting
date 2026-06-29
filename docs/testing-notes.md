@@ -891,3 +891,4 @@
 - [2026-06-29 11:54] docs(arch): document shared media layout invariants
 - [2026-06-29 12:27] docs(arch): document shared media layout invariants
 - [2026-06-29 14:57] docs(ci): document offline Gradle Kotlin verification steps
+- [2026-06-29 17:11] docs(testing): expand multiplatform UI benchmark checklist
