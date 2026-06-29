@@ -860,3 +860,4 @@ package com.devsharma.kmp
 // patch 3373 (2026-06-29 16:44): fix(nav): stabilize deep-link cold-start route assertions
 // patch 3376 (2026-06-29 21:19): test(nav): cover hardware back stack exit conditions
 // patch 3378 (2026-06-29 21:37): test(nav): verify nested tab restoration after process death
+// patch 3379 (2026-06-29 21:41): refactor(nav): unify route graph test fixtures
