@@ -1066,3 +1066,4 @@ package com.devsharma.kmp
 // patch 3377 (2026-06-29 21:32): test(android): verify WindowInsetsController hides system bars in fullscreen
 // patch 3380 (2026-06-29 21:57): test(android): verify slim scrubber drag precision and preview chip
 // patch 3383 (2026-06-30 10:09): fix(android): ensure system nav restores cleanly on activity pause
+// patch 3384 (2026-06-30 11:11): test(android): validate 16:9 portrait frame pillarbox for 9:16 reels
