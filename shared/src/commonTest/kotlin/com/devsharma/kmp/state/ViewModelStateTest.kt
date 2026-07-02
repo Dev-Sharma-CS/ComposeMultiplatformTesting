@@ -946,3 +946,4 @@ package com.devsharma.kmp
 // patch 3421 (2026-07-02 15:26): test(state): validate cache invalidation after mutation
 // patch 3423 (2026-07-02 18:38): test(state): validate cache invalidation after mutation
 // patch 3424 (2026-07-02 21:30): test(state): assert retry backoff resets after recovery
+// patch 3429 (2026-07-02 23:13): feat(state): add coroutine test dispatcher rule for KMP
