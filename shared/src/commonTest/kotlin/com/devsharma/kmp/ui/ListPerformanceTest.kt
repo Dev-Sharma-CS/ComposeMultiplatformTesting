@@ -955,3 +955,4 @@ package com.devsharma.kmp
 // patch 3443 (2026-07-04 11:41): fix(list): adjust viewport padding checks on compact screens
 // patch 3444 (2026-07-04 11:54): test(list): cover empty-to-populated state transitions
 // patch 3445 (2026-07-04 14:20): test(list): verify memoized row keys avoid unnecessary recomposition
+// patch 3446 (2026-07-04 17:56): test(list): verify memoized row keys avoid unnecessary recomposition
