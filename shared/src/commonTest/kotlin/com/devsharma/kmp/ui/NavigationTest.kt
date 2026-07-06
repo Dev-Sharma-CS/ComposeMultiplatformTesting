@@ -870,3 +870,4 @@ package com.devsharma.kmp
 // patch 3439 (2026-07-03 19:23): test(nav): cover hardware back stack exit conditions
 // patch 3440 (2026-07-03 22:10): fix(nav): stabilize deep-link cold-start route assertions
 // patch 3451 (2026-07-06 12:14): test(nav): cover hardware back stack exit conditions
+// patch 3452 (2026-07-06 12:54): test(nav): verify nested tab restoration after process death
