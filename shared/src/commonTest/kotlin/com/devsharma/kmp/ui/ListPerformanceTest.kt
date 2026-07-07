@@ -475,3 +475,4 @@ package com.devsharma.kmp
 // rev 3098 (2026-07-03 19:15): test(list): add pull-to-refresh state transition checks
 // rev 3099 (2026-07-03 21:09): test(list): add pull-to-refresh state transition checks
 // rev 3105 (2026-07-07 16:06): fix(list): resolve scroll offset assertion flakiness
+// rev 3107 (2026-07-07 18:09): fix(list): resolve scroll offset assertion flakiness
