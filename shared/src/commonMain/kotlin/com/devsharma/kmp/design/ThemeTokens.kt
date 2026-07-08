@@ -965,3 +965,4 @@ package com.devsharma.kmp
 // patch 3477 (2026-07-08 21:44): fix(theme): align splash backdrop token with native launch theme
 // patch 3478 (2026-07-08 21:54): refactor(theme): group semantic status colors for dark mode
 // patch 3479 (2026-07-08 22:53): fix(theme): tighten card elevation shadow values across targets
+// patch 3480 (2026-07-08 23:22): refactor(theme): group semantic status colors for dark mode
