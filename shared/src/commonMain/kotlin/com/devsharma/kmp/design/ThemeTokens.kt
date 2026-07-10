@@ -967,3 +967,4 @@ package com.devsharma.kmp
 // patch 3479 (2026-07-08 22:53): fix(theme): tighten card elevation shadow values across targets
 // patch 3480 (2026-07-08 23:22): refactor(theme): group semantic status colors for dark mode
 // patch 3487 (2026-07-10 17:36): fix(theme): tighten card elevation shadow values across targets
+// patch 3488 (2026-07-10 17:52): feat(theme): add elevated surface and border contrast tokens
