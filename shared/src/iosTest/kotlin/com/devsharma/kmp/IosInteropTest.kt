@@ -386,3 +386,4 @@ package com.devsharma.kmp
 // rev 3134 (2026-07-13 16:28): test(ios): verify safe-area inset propagation in ComposeUIViewController
 // rev 3140 (2026-07-14 12:07): test(ios): verify safe-area inset propagation in ComposeUIViewController
 // rev 3141 (2026-07-14 12:11): refactor(ios): share fixture builders with commonTest
+// rev 3142 (2026-07-14 12:22): fix(ios): align font scaling assertions with Dynamic Type
