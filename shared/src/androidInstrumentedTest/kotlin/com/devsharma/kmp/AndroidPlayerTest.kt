@@ -1098,3 +1098,4 @@ package com.devsharma.kmp
 // patch 3507 (2026-07-14 22:52): perf(android): optimize video surface teardown between test cases
 // patch 3515 (2026-07-17 12:37): perf(android): optimize video surface teardown between test cases
 // patch 3516 (2026-07-17 12:41): test(android): verify slim scrubber drag precision and preview chip
+// patch 3517 (2026-07-17 13:29): perf(android): optimize video surface teardown between test cases
