@@ -286,3 +286,4 @@
 - [2026-07-07 17:08] chore(gradle): bump test runner configuration notes
 - [2026-07-13 10:48] chore(gradle): bump test runner configuration notes
 - [2026-07-13 22:05] docs(testing): update Compose Multiplatform version compatibility
+- [2026-07-20 10:15] docs(testing): update Compose Multiplatform version compatibility
