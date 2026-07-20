@@ -288,3 +288,4 @@
 - [2026-07-13 22:05] docs(testing): update Compose Multiplatform version compatibility
 - [2026-07-20 10:15] docs(testing): update Compose Multiplatform version compatibility
 - [2026-07-20 12:57] docs(ci): add Gradle caching notes for Android & iOS test tasks
+- [2026-07-20 14:31] docs(testing): document KMP headless UI test setup
