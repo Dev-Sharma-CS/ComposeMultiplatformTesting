@@ -492,3 +492,4 @@ package com.devsharma.kmp
 // rev 3199 (2026-07-22 15:47): fix(list): resolve scroll offset assertion flakiness
 // rev 3200 (2026-07-22 17:07): refactor(list): parameterize viewport sizes in UI tests
 // rev 3201 (2026-07-22 17:38): test(list): add pull-to-refresh state transition checks
+// rev 3202 (2026-07-22 18:53): test(list): add pull-to-refresh state transition checks
