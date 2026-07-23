@@ -500,3 +500,4 @@ package com.devsharma.kmp
 // rev 3207 (2026-07-22 22:48): refactor(list): parameterize viewport sizes in UI tests
 // rev 3208 (2026-07-22 23:18): perf(list): benchmark LazyColumn recomposition counts
 // rev 3210 (2026-07-23 11:36): perf(list): benchmark LazyColumn recomposition counts
+// rev 3214 (2026-07-23 15:57): refactor(list): parameterize viewport sizes in UI tests
