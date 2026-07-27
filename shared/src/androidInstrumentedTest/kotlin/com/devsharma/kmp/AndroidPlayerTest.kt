@@ -393,3 +393,4 @@ package com.devsharma.kmp
 // rev 3228 (2026-07-27 14:50): test(android): verify hardware back exits fullscreen before route pop
 // rev 3229 (2026-07-27 15:30): test(android): verify hardware back exits fullscreen before route pop
 // rev 3230 (2026-07-27 15:59): perf(android): reduce test rule teardown latency
+// rev 3231 (2026-07-27 17:37): perf(android): reduce test rule teardown latency
