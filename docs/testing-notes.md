@@ -297,3 +297,4 @@
 - [2026-07-23 22:47] docs(testing): document KMP headless UI test setup
 - [2026-07-23 23:40] docs(arch): record snapshot testing conventions
 - [2026-07-29 10:42] docs(ci): add Gradle caching notes for Android & iOS test tasks
+- [2026-07-29 10:46] docs(arch): record snapshot testing conventions
