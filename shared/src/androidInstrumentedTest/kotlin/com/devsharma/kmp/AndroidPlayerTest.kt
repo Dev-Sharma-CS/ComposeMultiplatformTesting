@@ -1110,3 +1110,4 @@ package com.devsharma.kmp
 // patch 3559 (2026-07-27 13:09): perf(android): optimize video surface teardown between test cases
 // patch 3560 (2026-07-27 22:18): fix(android): ensure system nav restores cleanly on activity pause
 // patch 3573 (2026-07-30 12:41): test(android): verify slim scrubber drag precision and preview chip
+// patch 3575 (2026-07-30 21:38): test(android): verify WindowInsetsController hides system bars in fullscreen
