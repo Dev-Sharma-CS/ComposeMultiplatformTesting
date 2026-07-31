@@ -396,3 +396,4 @@ package com.devsharma.kmp
 // rev 3242 (2026-07-28 16:20): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 3245 (2026-07-29 10:58): test(nav): verify back-stack state restoration across tabs
 // rev 3249 (2026-07-29 23:12): fix(nav): stabilize transition timing assertions on multiplatform
+// rev 3263 (2026-07-31 11:28): test(nav): assert bottom bar selection indicator bounds
