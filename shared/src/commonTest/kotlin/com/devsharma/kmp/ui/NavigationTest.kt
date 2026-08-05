@@ -408,3 +408,4 @@ package com.devsharma.kmp
 // rev 3290 (2026-08-05 12:17): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 3291 (2026-08-05 13:08): test(nav): cover deep-link route resolution in commonTest
 // rev 3292 (2026-08-05 15:25): fix(nav): stabilize transition timing assertions on multiplatform
+// rev 3293 (2026-08-05 16:03): test(nav): assert bottom bar selection indicator bounds
