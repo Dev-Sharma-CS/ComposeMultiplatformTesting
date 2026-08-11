@@ -1002,3 +1002,4 @@ package com.devsharma.kmp
 // patch 3612 (2026-08-09 12:48): fix(player): handle NaN duration gracefully in timeline math
 // patch 3615 (2026-08-09 22:39): fix(player): handle NaN duration gracefully in timeline math
 // patch 3616 (2026-08-11 10:50): test(player): verify sequential 10s skip bounds at clip edges
+// patch 3618 (2026-08-11 13:05): fix(player): handle NaN duration gracefully in timeline math
