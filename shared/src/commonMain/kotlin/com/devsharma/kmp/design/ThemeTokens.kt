@@ -998,3 +998,4 @@ package com.devsharma.kmp
 // patch 3641 (2026-08-14 18:19): feat(theme): add elevated surface and border contrast tokens
 // patch 3648 (2026-08-17 10:56): feat(theme): add tabular-nums typography helper for counters
 // patch 3649 (2026-08-17 11:39): feat(theme): add tabular-nums typography helper for counters
+// patch 3651 (2026-08-17 13:11): feat(theme): add tabular-nums typography helper for counters
