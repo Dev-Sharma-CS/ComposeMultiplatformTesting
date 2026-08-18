@@ -986,3 +986,4 @@ package com.devsharma.kmp
 // patch 3628 (2026-08-13 09:53): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 3630 (2026-08-13 16:04): perf(list): measure frame stability during fast LazyColumn fling
 // patch 3643 (2026-08-16 11:46): fix(list): adjust viewport padding checks on compact screens
+// patch 3656 (2026-08-18 12:43): fix(list): adjust viewport padding checks on compact screens
