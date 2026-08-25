@@ -471,3 +471,4 @@ package com.devsharma.kmp
 // rev 3368 (2026-08-24 16:25): refactor(player): extract aspect ratio layout calculator
 // rev 3370 (2026-08-24 18:23): test(player): add boundary checks for 10s skip accumulation
 // rev 3371 (2026-08-24 18:28): perf(player): avoid redundant progress emissions when hidden
+// rev 3373 (2026-08-25 10:31): feat(player): add clamped scrub preview state calculation
