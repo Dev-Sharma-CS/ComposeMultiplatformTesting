@@ -390,3 +390,4 @@ package com.devsharma.kmp
 // rev 3366 (2026-08-24 12:32): refactor(theme): consolidate typography roles for KMP targets
 // rev 3369 (2026-08-24 18:00): refactor(theme): consolidate typography roles for KMP targets
 // rev 3384 (2026-08-26 10:34): feat(theme): add reduced-motion spring timing presets
+// rev 3385 (2026-08-26 12:31): fix(theme): ensure AA contrast ratio on secondary labels
