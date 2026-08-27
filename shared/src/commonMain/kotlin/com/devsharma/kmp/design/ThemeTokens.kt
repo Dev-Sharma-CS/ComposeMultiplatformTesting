@@ -1007,3 +1007,4 @@ package com.devsharma.kmp
 // patch 3697 (2026-08-24 14:57): feat(theme): add elevated surface and border contrast tokens
 // patch 3700 (2026-08-24 19:33): feat(theme): add elevated surface and border contrast tokens
 // patch 3706 (2026-08-27 15:57): refactor(theme): group semantic status colors for dark mode
+// patch 3707 (2026-08-27 16:55): refactor(theme): group semantic status colors for dark mode
