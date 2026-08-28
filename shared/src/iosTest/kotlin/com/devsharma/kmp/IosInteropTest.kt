@@ -421,3 +421,4 @@ package com.devsharma.kmp
 // rev 3284 (2026-08-04 16:29): refactor(ios): share fixture builders with commonTest
 // rev 3285 (2026-08-04 17:20): refactor(ios): share fixture builders with commonTest
 // rev 3336 (2026-08-12 23:19): test(ios): add lifecycle foreground/background state tests
+// rev 3409 (2026-08-28 10:14): refactor(ios): share fixture builders with commonTest
