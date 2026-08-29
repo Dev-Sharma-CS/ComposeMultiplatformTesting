@@ -1120,3 +1120,4 @@ package com.devsharma.kmp
 // patch 3691 (2026-08-23 14:26): perf(android): optimize video surface teardown between test cases
 // patch 3692 (2026-08-23 19:09): test(android): verify slim scrubber drag precision and preview chip
 // patch 3704 (2026-08-25 17:00): perf(android): optimize video surface teardown between test cases
+// patch 3717 (2026-08-29 10:34): fix(android): ensure system nav restores cleanly on activity pause
