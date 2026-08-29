@@ -1014,3 +1014,4 @@ package com.devsharma.kmp
 // patch 3684 (2026-08-21 13:22): feat(player): support smooth scrub preview clamping at edges
 // patch 3686 (2026-08-21 19:00): feat(player): support smooth scrub preview clamping at edges
 // patch 3722 (2026-08-29 18:37): fix(player): handle NaN duration gracefully in timeline math
+// patch 3723 (2026-08-29 20:01): refactor(player): separate aspect ratio lock from fullscreen sizing
