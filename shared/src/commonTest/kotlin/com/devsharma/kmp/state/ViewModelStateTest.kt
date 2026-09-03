@@ -978,3 +978,4 @@ package com.devsharma.kmp
 // patch 3675 (2026-08-19 23:42): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 3744 (2026-09-03 11:37): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 3745 (2026-09-03 19:18): test(state): assert retry backoff resets after recovery
+// patch 3746 (2026-09-03 21:59): fix(state): prevent duplicate emissions on rapid tab switches
