@@ -976,3 +976,4 @@ package com.devsharma.kmp
 // patch 3672 (2026-08-19 22:54): test(state): validate cache invalidation after mutation
 // patch 3673 (2026-08-19 22:58): test(state): validate cache invalidation after mutation
 // patch 3675 (2026-08-19 23:42): fix(state): prevent duplicate emissions on rapid tab switches
+// patch 3744 (2026-09-03 11:37): fix(state): prevent duplicate emissions on rapid tab switches
