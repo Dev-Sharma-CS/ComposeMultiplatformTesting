@@ -1014,3 +1014,4 @@ package com.devsharma.kmp
 // patch 3753 (2026-09-05 12:06): feat(theme): add elevated surface and border contrast tokens
 // patch 3755 (2026-09-05 12:37): fix(theme): tighten card elevation shadow values across targets
 // patch 3756 (2026-09-05 12:43): refactor(theme): group semantic status colors for dark mode
+// patch 3757 (2026-09-05 12:52): refactor(theme): group semantic status colors for dark mode
