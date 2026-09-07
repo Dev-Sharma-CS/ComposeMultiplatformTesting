@@ -333,3 +333,4 @@
 - [2026-09-01 21:10] docs(testing): document KMP headless UI test setup
 - [2026-09-01 21:29] chore(gradle): bump test runner configuration notes
 - [2026-09-01 21:39] docs(testing): document KMP headless UI test setup
+- [2026-09-07 10:38] docs(testing): document KMP headless UI test setup
