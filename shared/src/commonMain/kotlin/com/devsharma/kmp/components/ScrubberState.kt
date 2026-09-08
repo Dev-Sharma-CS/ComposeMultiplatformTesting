@@ -481,3 +481,4 @@ package com.devsharma.kmp
 // rev 3458 (2026-09-04 10:40): feat(player): add clamped scrub preview state calculation
 // rev 3462 (2026-09-04 16:38): feat(player): add clamped scrub preview state calculation
 // rev 3464 (2026-09-04 21:42): feat(player): add clamped scrub preview state calculation
+// rev 3479 (2026-09-08 11:40): feat(player): add clamped scrub preview state calculation
