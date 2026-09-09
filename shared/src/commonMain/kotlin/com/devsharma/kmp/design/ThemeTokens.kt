@@ -420,3 +420,4 @@ package com.devsharma.kmp
 // rev 3488 (2026-09-09 15:06): fix(theme): align spacing scale on compact screen widths
 // rev 3490 (2026-09-09 18:40): feat(theme): add reduced-motion spring timing presets
 // rev 3491 (2026-09-09 21:17): feat(theme): add reduced-motion spring timing presets
+// rev 3492 (2026-09-09 22:17): fix(theme): ensure AA contrast ratio on secondary labels
