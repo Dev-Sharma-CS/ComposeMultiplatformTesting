@@ -983,3 +983,4 @@ package com.devsharma.kmp
 // patch 3761 (2026-09-08 12:32): test(state): validate cache invalidation after mutation
 // patch 3767 (2026-09-08 22:08): test(state): validate cache invalidation after mutation
 // patch 3780 (2026-09-11 12:48): test(state): validate cache invalidation after mutation
+// patch 3781 (2026-09-11 12:52): test(state): assert retry backoff resets after recovery
