@@ -898,3 +898,4 @@ package com.devsharma.kmp
 // patch 3758 (2026-09-05 13:54): test(nav): assert liquid indicator bounds across screen widths
 // patch 3769 (2026-09-09 12:11): test(nav): cover hardware back stack exit conditions
 // patch 3774 (2026-09-09 19:42): refactor(nav): unify route graph test fixtures
+// patch 3779 (2026-09-11 10:33): test(nav): verify nested tab restoration after process death
