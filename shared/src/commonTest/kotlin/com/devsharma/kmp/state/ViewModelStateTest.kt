@@ -455,3 +455,4 @@ package com.devsharma.kmp
 // rev 3448 (2026-09-03 11:25): test(state): cover pagination edge cases on empty last page
 // rev 3449 (2026-09-03 11:32): test(state): verify StateFlow debounce under rapid user input
 // rev 3451 (2026-09-03 11:58): test(state): verify StateFlow debounce under rapid user input
+// rev 3505 (2026-09-11 15:50): test(state): verify StateFlow debounce under rapid user input
