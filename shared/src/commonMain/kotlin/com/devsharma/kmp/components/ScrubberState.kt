@@ -1024,3 +1024,4 @@ package com.devsharma.kmp
 // patch 3792 (2026-09-13 11:16): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 3793 (2026-09-13 13:58): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 3794 (2026-09-13 14:25): refactor(player): separate aspect ratio lock from fullscreen sizing
+// patch 3795 (2026-09-13 20:21): feat(player): support smooth scrub preview clamping at edges
