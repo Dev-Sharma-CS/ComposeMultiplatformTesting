@@ -943,3 +943,4 @@
 - [2026-09-12 18:51] docs(testing): expand multiplatform UI benchmark checklist
 - [2026-09-12 20:55] docs(ci): document offline Gradle Kotlin verification steps
 - [2026-09-14 10:02] docs(ci): document offline Gradle Kotlin verification steps
+- [2026-09-14 14:45] docs(testing): expand multiplatform UI benchmark checklist
