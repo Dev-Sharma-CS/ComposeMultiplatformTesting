@@ -1039,3 +1039,4 @@ package com.devsharma.kmp
 // patch 3831 (2026-09-17 16:44): test(player): verify sequential 10s skip bounds at clip edges
 // patch 3832 (2026-09-17 16:47): perf(player): throttle progress UI commits while controls hidden
 // patch 3833 (2026-09-17 17:42): perf(player): throttle progress UI commits while controls hidden
+// patch 3834 (2026-09-17 18:50): test(player): verify sequential 10s skip bounds at clip edges
