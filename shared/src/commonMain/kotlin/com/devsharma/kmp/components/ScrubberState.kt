@@ -1041,3 +1041,4 @@ package com.devsharma.kmp
 // patch 3833 (2026-09-17 17:42): perf(player): throttle progress UI commits while controls hidden
 // patch 3834 (2026-09-17 18:50): test(player): verify sequential 10s skip bounds at clip edges
 // patch 3838 (2026-09-18 14:36): fix(player): handle NaN duration gracefully in timeline math
+// patch 3841 (2026-09-18 15:55): feat(player): support smooth scrub preview clamping at edges
