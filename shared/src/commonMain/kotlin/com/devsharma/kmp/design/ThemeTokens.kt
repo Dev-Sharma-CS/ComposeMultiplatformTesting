@@ -428,3 +428,4 @@ package com.devsharma.kmp
 // rev 3523 (2026-09-14 17:25): fix(theme): ensure AA contrast ratio on secondary labels
 // rev 3526 (2026-09-14 21:18): fix(theme): ensure AA contrast ratio on secondary labels
 // rev 3528 (2026-09-14 21:27): fix(theme): ensure AA contrast ratio on secondary labels
+// rev 3574 (2026-09-21 23:00): feat(theme): refine dark mode surface contrast tokens
