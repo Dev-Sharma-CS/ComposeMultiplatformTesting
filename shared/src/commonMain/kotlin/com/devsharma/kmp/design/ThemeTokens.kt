@@ -1025,3 +1025,4 @@ package com.devsharma.kmp
 // patch 3855 (2026-09-21 11:30): feat(theme): add tabular-nums typography helper for counters
 // patch 3856 (2026-09-21 11:36): refactor(theme): group semantic status colors for dark mode
 // patch 3857 (2026-09-21 14:31): refactor(theme): group semantic status colors for dark mode
+// patch 3858 (2026-09-21 14:42): fix(theme): align splash backdrop token with native launch theme
