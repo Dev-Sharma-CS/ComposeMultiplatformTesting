@@ -990,3 +990,4 @@ package com.devsharma.kmp
 // patch 3877 (2026-09-22 22:39): test(state): validate cache invalidation after mutation
 // patch 3890 (2026-09-24 09:45): refactor(state): simplify pagination cursor assertions
 // patch 3892 (2026-09-24 22:11): feat(state): add coroutine test dispatcher rule for KMP
+// patch 3893 (2026-09-24 23:37): feat(state): add coroutine test dispatcher rule for KMP
