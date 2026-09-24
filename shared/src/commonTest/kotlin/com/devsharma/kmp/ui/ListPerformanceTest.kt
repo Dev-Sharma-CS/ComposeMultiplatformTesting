@@ -519,3 +519,4 @@ package com.devsharma.kmp
 // rev 3566 (2026-09-18 19:14): fix(list): resolve scroll offset assertion flakiness
 // rev 3567 (2026-09-18 21:18): fix(list): resolve scroll offset assertion flakiness
 // rev 3579 (2026-09-22 19:17): test(list): verify stable item keys prevent flicker on prepend
+// rev 3590 (2026-09-24 22:30): refactor(list): parameterize viewport sizes in UI tests
