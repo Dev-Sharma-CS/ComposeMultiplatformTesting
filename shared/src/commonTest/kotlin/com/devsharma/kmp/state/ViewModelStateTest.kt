@@ -993,3 +993,4 @@ package com.devsharma.kmp
 // patch 3893 (2026-09-24 23:37): feat(state): add coroutine test dispatcher rule for KMP
 // patch 3907 (2026-09-27 12:42): refactor(state): simplify pagination cursor assertions
 // patch 3908 (2026-09-27 14:17): fix(state): prevent duplicate emissions on rapid tab switches
+// patch 3909 (2026-09-27 17:16): feat(state): add coroutine test dispatcher rule for KMP
