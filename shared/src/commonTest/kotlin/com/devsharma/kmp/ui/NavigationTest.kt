@@ -900,3 +900,4 @@ package com.devsharma.kmp
 // patch 3774 (2026-09-09 19:42): refactor(nav): unify route graph test fixtures
 // patch 3779 (2026-09-11 10:33): test(nav): verify nested tab restoration after process death
 // patch 3783 (2026-09-11 18:07): fix(nav): stabilize deep-link cold-start route assertions
+// patch 3918 (2026-10-01 21:27): test(nav): verify nested tab restoration after process death
