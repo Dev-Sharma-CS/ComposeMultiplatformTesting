@@ -457,3 +457,4 @@ package com.devsharma.kmp
 // rev 3655 (2026-10-05 11:21): fix(ios): align font scaling assertions with Dynamic Type
 // rev 3656 (2026-10-05 11:40): refactor(ios): share fixture builders with commonTest
 // rev 3658 (2026-10-05 12:37): test(ios): add lifecycle foreground/background state tests
+// rev 3659 (2026-10-05 15:43): test(ios): add lifecycle foreground/background state tests
