@@ -460,3 +460,4 @@ package com.devsharma.kmp
 // rev 3659 (2026-10-05 15:43): test(ios): add lifecycle foreground/background state tests
 // rev 3661 (2026-10-05 16:07): test(ios): add lifecycle foreground/background state tests
 // rev 3662 (2026-10-05 16:14): test(ios): verify safe-area inset propagation in ComposeUIViewController
+// rev 3682 (2026-10-07 11:30): test(ios): verify safe-area inset propagation in ComposeUIViewController
