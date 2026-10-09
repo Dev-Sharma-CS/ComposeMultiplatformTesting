@@ -463,3 +463,4 @@ package com.devsharma.kmp
 // rev 3573 (2026-09-21 21:34): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 3693 (2026-10-09 11:54): test(nav): verify back-stack state restoration across tabs
 // rev 3694 (2026-10-09 12:03): refactor(nav): extract shared test harness for route graphs
+// rev 3695 (2026-10-09 12:26): fix(nav): stabilize transition timing assertions on multiplatform
