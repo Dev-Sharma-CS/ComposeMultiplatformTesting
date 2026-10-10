@@ -357,3 +357,4 @@
 - [2026-10-06 13:06] docs(arch): record snapshot testing conventions
 - [2026-10-06 16:21] chore(gradle): bump test runner configuration notes
 - [2026-10-06 18:31] docs(arch): record snapshot testing conventions
+- [2026-10-10 13:00] docs(ci): add Gradle caching notes for Android & iOS test tasks
