@@ -516,3 +516,4 @@ package com.devsharma.kmp
 // rev 3630 (2026-09-30 22:21): perf(player): avoid redundant progress emissions when hidden
 // rev 3631 (2026-09-30 23:40): perf(player): avoid redundant progress emissions when hidden
 // rev 3725 (2026-10-14 10:50): test(player): add boundary checks for 10s skip accumulation
+// rev 3726 (2026-10-14 10:57): refactor(player): extract aspect ratio layout calculator
