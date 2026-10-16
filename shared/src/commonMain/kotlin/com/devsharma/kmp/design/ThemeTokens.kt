@@ -1052,3 +1052,4 @@ package com.devsharma.kmp
 // patch 3934 (2026-10-11 18:04): feat(theme): add tabular-nums typography helper for counters
 // patch 3941 (2026-10-16 09:59): feat(theme): add tabular-nums typography helper for counters
 // patch 3942 (2026-10-16 11:56): feat(theme): add elevated surface and border contrast tokens
+// patch 3943 (2026-10-16 13:30): fix(theme): tighten card elevation shadow values across targets
