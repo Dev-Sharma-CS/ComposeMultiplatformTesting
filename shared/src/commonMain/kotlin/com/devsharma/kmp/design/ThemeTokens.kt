@@ -461,3 +461,4 @@ package com.devsharma.kmp
 // rev 3737 (2026-10-15 15:12): refactor(theme): consolidate typography roles for KMP targets
 // rev 3755 (2026-10-20 10:16): refactor(theme): consolidate typography roles for KMP targets
 // rev 3756 (2026-10-20 10:59): fix(theme): align spacing scale on compact screen widths
+// rev 3757 (2026-10-20 11:22): feat(theme): refine dark mode surface contrast tokens
