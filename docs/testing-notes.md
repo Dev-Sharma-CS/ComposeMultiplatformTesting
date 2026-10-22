@@ -382,3 +382,4 @@
 - [2026-10-22 14:42] docs(arch): record snapshot testing conventions
 - [2026-10-22 15:45] docs(testing): document KMP headless UI test setup
 - [2026-10-22 21:36] chore(gradle): bump test runner configuration notes
+- [2026-10-22 21:57] chore(gradle): bump test runner configuration notes
