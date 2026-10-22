@@ -971,3 +971,4 @@
 - [2026-10-22 10:08] chore(gradle): refine test parallelism configuration notes
 - [2026-10-22 10:58] chore(gradle): refine test parallelism configuration notes
 - [2026-10-22 18:11] docs(testing): add accessibility & dark mode test matrix
+- [2026-10-22 18:34] docs(testing): expand multiplatform UI benchmark checklist
