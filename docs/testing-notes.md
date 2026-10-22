@@ -377,3 +377,4 @@
 - [2026-10-19 18:32] docs(testing): update Compose Multiplatform version compatibility
 - [2026-10-21 10:44] docs(testing): update Compose Multiplatform version compatibility
 - [2026-10-21 17:46] docs(arch): record snapshot testing conventions
+- [2026-10-22 10:48] chore(gradle): bump test runner configuration notes
