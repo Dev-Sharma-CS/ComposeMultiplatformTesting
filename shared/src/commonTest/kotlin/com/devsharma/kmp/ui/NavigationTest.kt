@@ -904,3 +904,4 @@ package com.devsharma.kmp
 // patch 3930 (2026-10-11 13:50): fix(nav): stabilize deep-link cold-start route assertions
 // patch 3931 (2026-10-11 14:15): test(nav): cover hardware back stack exit conditions
 // patch 3983 (2026-10-25 10:32): refactor(nav): unify route graph test fixtures
+// patch 3987 (2026-10-25 19:21): refactor(nav): unify route graph test fixtures
