@@ -527,3 +527,4 @@ package com.devsharma.kmp
 // rev 3802 (2026-10-26 11:14): test(player): add boundary checks for 10s skip accumulation
 // rev 3807 (2026-10-26 12:42): test(player): add boundary checks for 10s skip accumulation
 // rev 3808 (2026-10-26 12:46): perf(player): avoid redundant progress emissions when hidden
+// rev 3813 (2026-10-27 13:09): refactor(player): extract aspect ratio layout calculator
