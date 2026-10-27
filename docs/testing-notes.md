@@ -386,3 +386,4 @@
 - [2026-10-27 10:14] docs(ci): add Gradle caching notes for Android & iOS test tasks
 - [2026-10-27 10:24] docs(arch): record snapshot testing conventions
 - [2026-10-27 10:39] docs(testing): update Compose Multiplatform version compatibility
+- [2026-10-27 17:31] docs(testing): document KMP headless UI test setup
