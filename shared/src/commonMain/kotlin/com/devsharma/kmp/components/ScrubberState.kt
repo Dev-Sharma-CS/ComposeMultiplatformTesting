@@ -535,3 +535,4 @@ package com.devsharma.kmp
 // rev 3822 (2026-10-27 22:21): test(player): add boundary checks for 10s skip accumulation
 // rev 3823 (2026-10-27 23:03): fix(player): guard zero-duration streams against NaN progress
 // rev 3826 (2026-10-28 10:12): feat(player): add clamped scrub preview state calculation
+// rev 3827 (2026-10-28 10:20): test(player): add boundary checks for 10s skip accumulation
