@@ -544,3 +544,4 @@ package com.devsharma.kmp
 // rev 3833 (2026-10-28 17:09): perf(player): avoid redundant progress emissions when hidden
 // rev 3834 (2026-10-28 19:20): feat(player): add clamped scrub preview state calculation
 // rev 3835 (2026-10-28 21:15): perf(player): avoid redundant progress emissions when hidden
+// rev 3836 (2026-10-28 21:35): test(player): add boundary checks for 10s skip accumulation
