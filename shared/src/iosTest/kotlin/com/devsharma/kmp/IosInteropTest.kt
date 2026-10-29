@@ -480,3 +480,4 @@ package com.devsharma.kmp
 // rev 3850 (2026-10-29 19:08): test(ios): add lifecycle foreground/background state tests
 // rev 3851 (2026-10-29 21:12): test(ios): add lifecycle foreground/background state tests
 // rev 3852 (2026-10-29 21:21): test(ios): add lifecycle foreground/background state tests
+// rev 3853 (2026-10-29 22:02): test(ios): add lifecycle foreground/background state tests
