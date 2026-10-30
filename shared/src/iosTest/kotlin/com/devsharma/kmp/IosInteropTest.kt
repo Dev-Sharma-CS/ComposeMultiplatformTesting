@@ -482,3 +482,4 @@ package com.devsharma.kmp
 // rev 3852 (2026-10-29 21:21): test(ios): add lifecycle foreground/background state tests
 // rev 3853 (2026-10-29 22:02): test(ios): add lifecycle foreground/background state tests
 // rev 3859 (2026-10-30 10:35): test(ios): add lifecycle foreground/background state tests
+// rev 3863 (2026-10-30 12:40): refactor(ios): share fixture builders with commonTest
