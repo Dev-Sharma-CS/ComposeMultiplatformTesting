@@ -501,3 +501,4 @@ package com.devsharma.kmp
 // rev 3873 (2026-11-01 11:02): test(state): verify StateFlow debounce under rapid user input
 // rev 3875 (2026-11-01 16:03): test(state): verify StateFlow debounce under rapid user input
 // rev 3876 (2026-11-01 20:56): refactor(state): simplify mock repository fixtures
+// rev 3912 (2026-11-04 10:24): refactor(state): simplify mock repository fixtures
