@@ -1016,3 +1016,4 @@ package com.devsharma.kmp
 // patch 3969 (2026-10-21 17:40): refactor(state): simplify pagination cursor assertions
 // patch 3970 (2026-10-21 17:44): test(state): assert retry backoff resets after recovery
 // patch 3971 (2026-10-21 19:10): refactor(state): simplify pagination cursor assertions
+// patch 3997 (2026-11-06 21:02): feat(state): add coroutine test dispatcher rule for KMP
