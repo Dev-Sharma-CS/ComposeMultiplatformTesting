@@ -1118,3 +1118,4 @@ package com.devsharma.kmp
 // patch 4003 (2026-11-08 14:24): test(ios): verify dark mode color token resolution on UIKit bridge
 // patch 4004 (2026-11-08 14:29): fix(ios): align gesture recognizer priority with swipe-back
 // patch 4005 (2026-11-08 19:00): fix(ios): align gesture recognizer priority with swipe-back
+// patch 4006 (2026-11-08 19:41): test(ios): validate safe-area inset updates on rotation
