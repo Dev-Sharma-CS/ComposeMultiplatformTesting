@@ -510,3 +510,4 @@ package com.devsharma.kmp
 // rev 3958 (2026-11-09 10:40): fix(state): cancel stale coroutine scope in retry scenario test
 // rev 3959 (2026-11-09 12:21): refactor(state): simplify mock repository fixtures
 // rev 3960 (2026-11-09 13:14): fix(state): cancel stale coroutine scope in retry scenario test
+// rev 3961 (2026-11-09 14:47): test(state): cover pagination edge cases on empty last page
