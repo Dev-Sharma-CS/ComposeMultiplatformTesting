@@ -913,3 +913,4 @@ package com.devsharma.kmp
 // patch 4019 (2026-11-10 13:25): refactor(nav): unify route graph test fixtures
 // patch 4020 (2026-11-10 13:29): test(nav): assert liquid indicator bounds across screen widths
 // patch 4024 (2026-11-10 17:56): fix(nav): stabilize deep-link cold-start route assertions
+// patch 4028 (2026-11-10 23:24): test(nav): cover hardware back stack exit conditions
