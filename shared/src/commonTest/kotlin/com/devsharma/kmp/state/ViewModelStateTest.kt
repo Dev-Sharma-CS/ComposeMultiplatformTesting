@@ -1019,3 +1019,4 @@ package com.devsharma.kmp
 // patch 3997 (2026-11-06 21:02): feat(state): add coroutine test dispatcher rule for KMP
 // patch 4030 (2026-11-11 11:02): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 4032 (2026-11-11 11:37): feat(state): add coroutine test dispatcher rule for KMP
+// patch 4037 (2026-11-11 15:54): feat(state): add coroutine test dispatcher rule for KMP
