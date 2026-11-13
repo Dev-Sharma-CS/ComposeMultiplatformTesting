@@ -1026,3 +1026,4 @@ package com.devsharma.kmp
 // patch 4041 (2026-11-11 19:29): feat(state): add coroutine test dispatcher rule for KMP
 // patch 4051 (2026-11-13 13:18): test(state): assert retry backoff resets after recovery
 // patch 4052 (2026-11-13 15:31): refactor(state): simplify pagination cursor assertions
+// patch 4053 (2026-11-13 16:22): feat(state): add coroutine test dispatcher rule for KMP
