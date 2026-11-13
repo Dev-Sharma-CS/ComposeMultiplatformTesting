@@ -1025,3 +1025,4 @@ package com.devsharma.kmp
 // patch 4040 (2026-11-11 19:03): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 4041 (2026-11-11 19:29): feat(state): add coroutine test dispatcher rule for KMP
 // patch 4051 (2026-11-13 13:18): test(state): assert retry backoff resets after recovery
+// patch 4052 (2026-11-13 15:31): refactor(state): simplify pagination cursor assertions
