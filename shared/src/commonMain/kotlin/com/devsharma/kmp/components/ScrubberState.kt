@@ -573,3 +573,4 @@ package com.devsharma.kmp
 // rev 3974 (2026-11-11 18:59): fix(player): guard zero-duration streams against NaN progress
 // rev 3975 (2026-11-11 22:31): fix(player): guard zero-duration streams against NaN progress
 // rev 3982 (2026-11-13 10:45): fix(player): guard zero-duration streams against NaN progress
+// rev 3983 (2026-11-13 13:12): refactor(player): extract aspect ratio layout calculator
