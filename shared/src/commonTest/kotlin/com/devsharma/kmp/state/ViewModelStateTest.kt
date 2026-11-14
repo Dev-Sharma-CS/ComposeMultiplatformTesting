@@ -1031,3 +1031,4 @@ package com.devsharma.kmp
 // patch 4055 (2026-11-13 16:56): test(state): validate cache invalidation after mutation
 // patch 4056 (2026-11-13 17:07): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 4057 (2026-11-14 10:38): fix(state): prevent duplicate emissions on rapid tab switches
+// patch 4058 (2026-11-14 11:22): feat(state): add coroutine test dispatcher rule for KMP
