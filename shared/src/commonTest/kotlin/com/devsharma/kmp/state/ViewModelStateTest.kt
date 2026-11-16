@@ -513,3 +513,4 @@ package com.devsharma.kmp
 // rev 3961 (2026-11-09 14:47): test(state): cover pagination edge cases on empty last page
 // rev 3963 (2026-11-09 18:56): test(state): cover pagination edge cases on empty last page
 // rev 3987 (2026-11-16 10:27): test(state): verify StateFlow debounce under rapid user input
+// rev 3988 (2026-11-16 10:55): refactor(state): simplify mock repository fixtures
