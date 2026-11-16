@@ -513,3 +513,4 @@ package com.devsharma.kmp
 // rev 3980 (2026-11-12 18:05): test(ios): validate swipe-back gesture state persistence
 // rev 3981 (2026-11-12 18:52): test(ios): validate swipe-back gesture state persistence
 // rev 3986 (2026-11-16 10:10): refactor(ios): share fixture builders with commonTest
+// rev 3989 (2026-11-16 12:48): refactor(ios): share fixture builders with commonTest
