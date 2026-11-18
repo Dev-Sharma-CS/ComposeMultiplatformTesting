@@ -1085,3 +1085,4 @@ package com.devsharma.kmp
 // patch 4026 (2026-11-10 22:15): fix(theme): tighten card elevation shadow values across targets
 // patch 4076 (2026-11-18 09:51): feat(theme): add tabular-nums typography helper for counters
 // patch 4077 (2026-11-18 11:47): fix(theme): align splash backdrop token with native launch theme
+// patch 4078 (2026-11-18 16:21): fix(theme): tighten card elevation shadow values across targets
