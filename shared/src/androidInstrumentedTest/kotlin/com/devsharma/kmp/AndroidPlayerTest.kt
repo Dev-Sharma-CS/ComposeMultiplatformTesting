@@ -484,3 +484,4 @@ package com.devsharma.kmp
 // rev 4011 (2026-11-18 21:18): fix(android): wait for Compose idle before asserting seek bar drag
 // rev 4015 (2026-11-19 10:09): perf(android): reduce test rule teardown latency
 // rev 4016 (2026-11-19 10:23): perf(android): reduce test rule teardown latency
+// rev 4018 (2026-11-19 11:25): fix(android): wait for Compose idle before asserting seek bar drag
