@@ -1037,3 +1037,4 @@ package com.devsharma.kmp
 // patch 4061 (2026-11-14 13:34): fix(state): prevent duplicate emissions on rapid tab switches
 // patch 4062 (2026-11-14 21:27): test(state): validate cache invalidation after mutation
 // patch 4063 (2026-11-14 21:53): test(state): assert retry backoff resets after recovery
+// patch 4085 (2026-11-21 11:24): refactor(state): simplify pagination cursor assertions
