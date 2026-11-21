@@ -979,3 +979,4 @@
 - [2026-10-24 18:55] docs(testing): add accessibility & dark mode test matrix
 - [2026-10-24 19:02] docs(testing): add accessibility & dark mode test matrix
 - [2026-10-24 19:10] docs(arch): document shared media layout invariants
+- [2026-11-21 10:43] docs(arch): document shared media layout invariants
