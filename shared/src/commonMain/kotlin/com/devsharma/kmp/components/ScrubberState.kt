@@ -1057,3 +1057,4 @@ package com.devsharma.kmp
 // patch 4046 (2026-11-12 16:35): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 4047 (2026-11-12 17:34): refactor(player): separate aspect ratio lock from fullscreen sizing
 // patch 4086 (2026-11-21 14:06): fix(player): handle NaN duration gracefully in timeline math
+// patch 4087 (2026-11-21 21:35): fix(player): handle NaN duration gracefully in timeline math
