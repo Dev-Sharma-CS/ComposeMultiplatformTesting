@@ -577,3 +577,4 @@ package com.devsharma.kmp
 // rev 4054 (2026-11-24 10:38): perf(list): benchmark LazyColumn recomposition counts
 // rev 4057 (2026-11-24 15:12): test(list): verify stable item keys prevent flicker on prepend
 // rev 4058 (2026-11-24 16:43): fix(list): resolve scroll offset assertion flakiness
+// rev 4059 (2026-11-24 18:01): fix(list): resolve scroll offset assertion flakiness
