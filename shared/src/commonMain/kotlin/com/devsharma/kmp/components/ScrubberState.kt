@@ -1072,3 +1072,4 @@ package com.devsharma.kmp
 // patch 4109 (2026-11-25 15:22): feat(player): support smooth scrub preview clamping at edges
 // patch 4110 (2026-11-25 15:33): test(player): verify sequential 10s skip bounds at clip edges
 // patch 4111 (2026-11-25 16:16): feat(player): support smooth scrub preview clamping at edges
+// patch 4112 (2026-11-25 16:52): test(player): verify sequential 10s skip bounds at clip edges
