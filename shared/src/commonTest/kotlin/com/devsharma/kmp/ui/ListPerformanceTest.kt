@@ -584,3 +584,4 @@ package com.devsharma.kmp
 // rev 4079 (2026-11-27 13:08): test(list): add pull-to-refresh state transition checks
 // rev 4081 (2026-11-27 14:43): test(list): verify stable item keys prevent flicker on prepend
 // rev 4082 (2026-11-27 14:52): perf(list): benchmark LazyColumn recomposition counts
+// rev 4083 (2026-11-27 16:06): fix(list): resolve scroll offset assertion flakiness
