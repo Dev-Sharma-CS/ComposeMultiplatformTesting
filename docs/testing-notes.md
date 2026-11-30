@@ -992,3 +992,4 @@
 - [2026-11-30 12:31] docs(ci): document offline Gradle Kotlin verification steps
 - [2026-11-30 13:18] docs(testing): expand multiplatform UI benchmark checklist
 - [2026-11-30 14:50] docs(testing): expand multiplatform UI benchmark checklist
+- [2026-11-30 17:53] chore(gradle): refine test parallelism configuration notes
