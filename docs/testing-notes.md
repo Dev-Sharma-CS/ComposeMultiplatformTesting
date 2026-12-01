@@ -420,3 +420,4 @@
 - [2026-12-01 16:04] docs(testing): document KMP headless UI test setup
 - [2026-12-01 16:56] docs(testing): document KMP headless UI test setup
 - [2026-12-01 17:37] docs(testing): document KMP headless UI test setup
+- [2026-12-01 23:08] chore(gradle): bump test runner configuration notes
