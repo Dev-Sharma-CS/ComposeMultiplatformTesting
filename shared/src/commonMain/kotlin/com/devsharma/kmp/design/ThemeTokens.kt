@@ -524,3 +524,4 @@ package com.devsharma.kmp
 // rev 4111 (2026-12-01 18:40): feat(theme): add reduced-motion spring timing presets
 // rev 4112 (2026-12-01 21:28): feat(theme): refine dark mode surface contrast tokens
 // rev 4113 (2026-12-01 21:45): feat(theme): refine dark mode surface contrast tokens
+// rev 4114 (2026-12-01 21:57): fix(theme): align spacing scale on compact screen widths
