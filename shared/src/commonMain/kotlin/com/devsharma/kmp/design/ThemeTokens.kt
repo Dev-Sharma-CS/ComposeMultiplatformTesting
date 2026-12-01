@@ -521,3 +521,4 @@ package com.devsharma.kmp
 // rev 4105 (2026-12-01 14:59): feat(theme): add reduced-motion spring timing presets
 // rev 4107 (2026-12-01 16:31): refactor(theme): consolidate typography roles for KMP targets
 // rev 4109 (2026-12-01 17:08): fix(theme): align spacing scale on compact screen widths
+// rev 4111 (2026-12-01 18:40): feat(theme): add reduced-motion spring timing presets
