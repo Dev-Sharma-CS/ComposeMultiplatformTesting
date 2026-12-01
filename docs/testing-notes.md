@@ -414,3 +414,4 @@
 - [2026-11-30 19:19] docs(testing): document KMP headless UI test setup
 - [2026-12-01 10:08] docs(testing): document KMP headless UI test setup
 - [2026-12-01 11:19] docs(testing): update Compose Multiplatform version compatibility
+- [2026-12-01 12:08] docs(arch): record snapshot testing conventions
