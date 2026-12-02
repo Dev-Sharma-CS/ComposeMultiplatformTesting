@@ -431,3 +431,4 @@
 - [2026-12-02 19:08] chore(gradle): bump test runner configuration notes
 - [2026-12-02 19:15] docs(arch): record snapshot testing conventions
 - [2026-12-02 21:13] docs(testing): update Compose Multiplatform version compatibility
+- [2026-12-02 21:50] docs(arch): record snapshot testing conventions
