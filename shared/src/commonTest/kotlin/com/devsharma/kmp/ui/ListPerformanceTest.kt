@@ -1037,3 +1037,4 @@ package com.devsharma.kmp
 // patch 4050 (2026-11-13 09:56): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 4089 (2026-11-22 11:19): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 4122 (2026-11-27 11:36): refactor(list): extract reusable list scroll helper
+// patch 4161 (2026-12-03 19:12): fix(list): adjust viewport padding checks on compact screens
