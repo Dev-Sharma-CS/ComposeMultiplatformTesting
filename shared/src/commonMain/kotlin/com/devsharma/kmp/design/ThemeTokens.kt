@@ -538,3 +538,4 @@ package com.devsharma.kmp
 // rev 4140 (2026-12-03 21:24): fix(theme): ensure AA contrast ratio on secondary labels
 // rev 4141 (2026-12-03 21:50): fix(theme): ensure AA contrast ratio on secondary labels
 // rev 4142 (2026-12-03 21:54): feat(theme): add reduced-motion spring timing presets
+// rev 4143 (2026-12-03 22:21): feat(theme): refine dark mode surface contrast tokens
