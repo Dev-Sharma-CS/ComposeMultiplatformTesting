@@ -579,3 +579,4 @@ package com.devsharma.kmp
 // rev 4080 (2026-11-27 14:39): perf(player): avoid redundant progress emissions when hidden
 // rev 4084 (2026-11-27 17:06): perf(player): avoid redundant progress emissions when hidden
 // rev 4149 (2026-12-05 11:52): refactor(player): extract aspect ratio layout calculator
+// rev 4150 (2026-12-05 12:35): perf(player): avoid redundant progress emissions when hidden
