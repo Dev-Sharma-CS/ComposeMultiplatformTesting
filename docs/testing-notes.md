@@ -998,3 +998,4 @@
 - [2026-12-02 13:06] docs(testing): add accessibility & dark mode test matrix
 - [2026-12-02 17:49] docs(ci): document offline Gradle Kotlin verification steps
 - [2026-12-16 12:04] docs(testing): expand multiplatform UI benchmark checklist
+- [2026-12-16 17:27] docs(arch): document shared media layout invariants
