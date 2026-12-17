@@ -484,3 +484,4 @@ package com.devsharma.kmp
 // rev 4213 (2026-12-15 10:09): test(nav): assert bottom bar selection indicator bounds
 // rev 4215 (2026-12-15 11:07): fix(nav): stabilize transition timing assertions on multiplatform
 // rev 4217 (2026-12-15 11:26): test(nav): assert bottom bar selection indicator bounds
+// rev 4231 (2026-12-17 10:29): test(nav): verify back-stack state restoration across tabs
