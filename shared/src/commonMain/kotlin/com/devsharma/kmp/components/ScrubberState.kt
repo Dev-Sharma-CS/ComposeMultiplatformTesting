@@ -1091,3 +1091,4 @@ package com.devsharma.kmp
 // patch 4179 (2026-12-11 15:07): feat(player): support smooth scrub preview clamping at edges
 // patch 4196 (2026-12-19 11:31): feat(player): support smooth scrub preview clamping at edges
 // patch 4197 (2026-12-19 12:37): feat(player): support smooth scrub preview clamping at edges
+// patch 4198 (2026-12-19 12:40): refactor(player): separate aspect ratio lock from fullscreen sizing
