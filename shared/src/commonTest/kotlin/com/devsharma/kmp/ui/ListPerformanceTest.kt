@@ -1051,3 +1051,4 @@ package com.devsharma.kmp
 // patch 4226 (2026-12-22 14:54): fix(list): adjust viewport padding checks on compact screens
 // patch 4227 (2026-12-22 16:14): perf(list): measure frame stability during fast LazyColumn fling
 // patch 4228 (2026-12-22 16:47): fix(list): adjust viewport padding checks on compact screens
+// patch 4229 (2026-12-22 17:12): perf(list): measure frame stability during fast LazyColumn fling
