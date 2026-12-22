@@ -1048,3 +1048,4 @@ package com.devsharma.kmp
 // patch 4223 (2026-12-22 11:51): test(list): cover empty-to-populated state transitions
 // patch 4224 (2026-12-22 12:49): test(list): verify memoized row keys avoid unnecessary recomposition
 // patch 4225 (2026-12-22 14:41): test(list): cover empty-to-populated state transitions
+// patch 4226 (2026-12-22 14:54): fix(list): adjust viewport padding checks on compact screens
