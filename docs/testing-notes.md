@@ -455,3 +455,4 @@
 - [2026-12-23 17:36] docs(arch): record snapshot testing conventions
 - [2026-12-23 21:30] chore(gradle): bump test runner configuration notes
 - [2026-12-23 21:54] docs(testing): update Compose Multiplatform version compatibility
+- [2026-12-23 23:09] docs(ci): add Gradle caching notes for Android & iOS test tasks
