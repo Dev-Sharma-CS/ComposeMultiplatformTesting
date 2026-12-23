@@ -445,3 +445,4 @@
 - [2026-12-23 10:15] chore(gradle): bump test runner configuration notes
 - [2026-12-23 10:44] docs(ci): add Gradle caching notes for Android & iOS test tasks
 - [2026-12-23 10:51] docs(ci): add Gradle caching notes for Android & iOS test tasks
+- [2026-12-23 11:31] docs(testing): document KMP headless UI test setup
