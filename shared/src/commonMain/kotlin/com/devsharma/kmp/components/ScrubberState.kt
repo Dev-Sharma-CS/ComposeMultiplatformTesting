@@ -1097,3 +1097,4 @@ package com.devsharma.kmp
 // patch 4201 (2026-12-19 13:48): feat(player): support smooth scrub preview clamping at edges
 // patch 4202 (2026-12-19 20:14): test(player): verify sequential 10s skip bounds at clip edges
 // patch 4203 (2026-12-19 20:22): feat(player): support smooth scrub preview clamping at edges
+// patch 4236 (2026-12-25 18:15): perf(player): throttle progress UI commits while controls hidden
