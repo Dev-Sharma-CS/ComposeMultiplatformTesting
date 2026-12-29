@@ -935,3 +935,4 @@ package com.devsharma.kmp
 // patch 4264 (2026-12-28 21:25): refactor(nav): unify route graph test fixtures
 // patch 4265 (2026-12-28 22:06): refactor(nav): unify route graph test fixtures
 // patch 4266 (2026-12-29 09:58): refactor(nav): unify route graph test fixtures
+// patch 4267 (2026-12-29 10:03): refactor(nav): unify route graph test fixtures
