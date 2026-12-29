@@ -941,3 +941,4 @@ package com.devsharma.kmp
 // patch 4270 (2026-12-29 12:21): test(nav): cover hardware back stack exit conditions
 // patch 4271 (2026-12-29 12:29): fix(nav): stabilize deep-link cold-start route assertions
 // patch 4272 (2026-12-29 15:34): test(nav): verify nested tab restoration after process death
+// patch 4273 (2026-12-29 17:11): test(nav): verify nested tab restoration after process death
