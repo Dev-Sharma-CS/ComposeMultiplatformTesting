@@ -937,3 +937,4 @@ package com.devsharma.kmp
 // patch 4266 (2026-12-29 09:58): refactor(nav): unify route graph test fixtures
 // patch 4267 (2026-12-29 10:03): refactor(nav): unify route graph test fixtures
 // patch 4268 (2026-12-29 11:20): refactor(nav): unify route graph test fixtures
+// patch 4269 (2026-12-29 11:26): test(nav): cover hardware back stack exit conditions
